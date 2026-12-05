@@ -1,7 +1,4 @@
 company,tech_stack,remote_type,salary_year_usd,visa_sponsorship,experience_level,job_role,company_industry,application_url,hn_id,timestamp
-Pond AI,"['TypeScript', 'Python']",ONSITE,,False,Senior,Fullstack,AI,https://joinpond.ai,49951635,1791100337
-Menlo Research,[],ONSITE,,False,Senior,Other,Robotics,https://jobs.ashbyhq.com/menlo/2a6e8b38-80c2-4886-b863-ef44cced0057,49945810,1791046153
-Mattermost,"['Go', 'React', 'TypeScript', 'PostgreSQL', 'Redis']",US_ONLY,,False,Mid,Fullstack,SaaS,,49946276,1791049927
 MaFi Games,['C#'],GLOBAL,,False,Senior,Other,Gaming,,49966852,1791217103
 Peregrine,[],ONSITE,,False,Unknown,Other,AI/Operations,,49966712,1791216391
 G-Research,[],ONSITE,,False,Mid,Other,Fintech,,49966427,1791215250
@@ -520,3 +517,7 @@ Taskade,[],GLOBAL,,False,Mid,Other,SaaS,https://www.taskade.com/jobs/ai-forward-
 FAVSTAR TECH,['ML'],UNKNOWN,,False,Junior,Fullstack,,,50753656,1796338433
 Kadoa,['Python'],GLOBAL,,False,Mid,Backend,Fintech,https://www.kadoa.com/careers/web-scraping-engineer,50744204,1796297861
 Evenstamp,"['Rust', 'TypeScript', 'Next.js', 'SQLite', 'eBPF', 'WebGPU', 'WASM', 'Axum']",UNKNOWN,,False,Mid,Backend,Cybersecurity,,50743521,1796293068
+DocsDocs Technologies,"['TypeScript', 'Node.js', 'PostgreSQL']",UNKNOWN,41600.0,False,Mid,Backend,Healthtech,https://docs-docs.com,50769237,1796434614
+Oscilar.com,['Java'],UNKNOWN,,False,Senior,Backend,Fintech,https://jobs.ashbyhq.com/oscilar?utm_source=HackerNews,50763415,1796403256
+LettrLabs,[],ONSITE,,False,Senior,Other,Manufacturing,https://job-boards.greenhouse.io/lettrlabs/jobs/4301732009?gh_src=xlw1ad439us,50769124,1796433418
+Braid Technologies,"['AWS', 'CloudFormation', 'VPC', 'VPN', 'Route 53', 'TLS', 'WAF', 'CloudFront', 'FortiGate', 'Java', 'Spring Boot', 'Python']",US_ONLY,122500.0,False,Senior,DevOps,Fintech,https://www.braidfi.com,50766939,1796418765
