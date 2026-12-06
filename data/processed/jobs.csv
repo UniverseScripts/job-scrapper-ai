@@ -1,25 +1,4 @@
 company,tech_stack,remote_type,salary_year_usd,visa_sponsorship,experience_level,job_role,company_industry,application_url,hn_id,timestamp
-MaFi Games,['C#'],GLOBAL,,False,Senior,Other,Gaming,,49966852,1791217103
-Peregrine,[],ONSITE,,False,Unknown,Other,AI/Operations,,49966712,1791216391
-G-Research,[],ONSITE,,False,Mid,Other,Fintech,,49966427,1791215250
-Better Stack,[],UNKNOWN,,False,Mid,Fullstack,SaaS,https://betterstack.com/careers/fullstack-engineer,49966033,1791213709
-InfoHawk,"['TypeScript', 'Node.js', 'SvelteKit', 'Postgres', 'Playwright']",ONSITE,,False,Mid,Backend,Security,,49963906,1791202930
-Reef Technologies,['Python'],GLOBAL,,False,Senior,Backend,Crypto,,49964196,1791204697
-Rentman,"['AWS', 'Terraform', 'Pulumi', 'CDK', 'Fargate', 'Kubernetes', 'Angular', 'AG-Grid']",ONSITE,,False,Senior,DevOps,SaaS,https://rentman.io/jobs/devops-engineer,49963937,1791203101
-Greenzie,"['C++', 'Python', 'ROS']",ONSITE,,False,Mid,Backend,Robotics,https://greenzie.applytojob.com/apply/UdRcDlWSzs/Robotics-Software-Engineer-Experienced,49964254,1791205045
-Axmed,"['Python', 'LangChain', 'LangGraph', 'LlamaIndex', 'CrewAI', 'LLM APIs', 'cloud infra', 'CI/CD']",UNKNOWN,,False,Mid,ML/AI,Healthtech,https://axmed.teamtailor.com/jobs/8175859-ai-engineer,49963332,1791198531
-Albert,[],GLOBAL,750000.0,False,Senior,Other,Fintech,,49964448,1791206108
-Elman (Deep Science Ventures),"['Python', 'Machine Learning', 'LLM']",GLOBAL,,False,Senior,ML/AI,Healthtech,https://elman.ai/hn,49962303,1791190450
-Sphinx Defense,[],US_ONLY,,False,Senior,Backend,Defense,https://grnh.se/kp0xwi9b8us,49967017,1791217787
-SingleStore,"['Go', 'Python', 'Kubernetes', 'Cloud Infrastructure', 'Distributed Systems', 'APIs', 'AI/ML']",UNKNOWN,,False,Mid,Backend,SaaS,,49962002,1791187710
-Opaxa,[],US_ONLY,200000.0,False,Senior,Fullstack,Hospitality,,49961408,1791182493
-Revieve Oy,"['Python', 'TensorFlow', 'PyTorch', 'React']",GLOBAL,,False,Senior,Product,Beautytech,,49962075,1791188274
-Comograph,[],GLOBAL,,False,Senior,Other,Crypto,,49961597,1791183989
-Tenki Cloud by Luxor Tech,[],GLOBAL,,False,Senior,Other,Crypto,https://tenki.cloud/,49965012,1791208802
-AssumeAI,"['Claude Code', 'Vercel', 'Supabase', 'Python', 'JavaScript', 'TypeScript', 'SQL', 'HTML', 'CSS', 'Bash']",UNKNOWN,,False,Senior,ML/AI,AI,https://assume-ai.com,49961551,1791183706
-Footprint,"['Rust', 'Postgres', 'Aurora', 'AWS', 'ECS', 'Fargate', 'Pulumi', 'Terraform', 'Datadog', 'OpenTelemetry']",ONSITE,220000.0,True,Senior,Backend,Fintech,,49956481,1791138330
-8X Energy,"['Python', 'Machine Learning', 'SaaS']",UNKNOWN,,False,Lead,ML/AI,Energytech,,49965266,1791210062
-Odoo,"['Python', 'PostgreSQL', 'JavaScript']",ONSITE,,True,Mid,Backend,SaaS,https://www.odoo.com/r/4zN,49957336,1791144545
 PostHog,"['Python', 'ClickHouse', 'AI/ML']",GLOBAL,,False,Mid,Other,SaaS,https://posthog.com/careers,49978570,1791294966
 Rivian Automotive,"['Python', 'Machine Learning']",GLOBAL,,False,Senior,ML/AI,Automotive,https://careers.rivian.com/careers-home/jobs/24737?lang=en-us,49976516,1791282233
 Comograph,[],GLOBAL,,False,Mid,Other,SaaS,,49976350,1791280889
@@ -521,3 +500,7 @@ DocsDocs Technologies,"['TypeScript', 'Node.js', 'PostgreSQL']",UNKNOWN,41600.0,
 Oscilar.com,['Java'],UNKNOWN,,False,Senior,Backend,Fintech,https://jobs.ashbyhq.com/oscilar?utm_source=HackerNews,50763415,1796403256
 LettrLabs,[],ONSITE,,False,Senior,Other,Manufacturing,https://job-boards.greenhouse.io/lettrlabs/jobs/4301732009?gh_src=xlw1ad439us,50769124,1796433418
 Braid Technologies,"['AWS', 'CloudFormation', 'VPC', 'VPN', 'Route 53', 'TLS', 'WAF', 'CloudFront', 'FortiGate', 'Java', 'Spring Boot', 'Python']",US_ONLY,122500.0,False,Senior,DevOps,Fintech,https://www.braidfi.com,50766939,1796418765
+AI Sound Lab,"['TypeScript', 'Next.js', 'React', 'Cloudflare Workers', 'Hono', 'PostgreSQL', 'RunPod']",UNKNOWN,36000.0,False,Senior,Fullstack,Musictech,,50785111,1796574702
+REX,[],EU_ONLY,,False,Senior,Backend,Fintech,https://www.rex.de/jobs/senior-platform-engineer,50783625,1796563507
+Sovrano AI,[],UNKNOWN,,False,Senior,Other,AI,https://clera-labs.com/projects/coding-expert-ai-trainer,50779278,1796514517
+Akademeia Technologies,"['React', 'TypeScript', 'Supabase', 'Postgres']",GLOBAL,,False,Senior,Fullstack,Nonprofit Tech,https://akademeiatech.com,50779805,1796519346
