@@ -1,20 +1,10 @@
 company,tech_stack,remote_type,salary_year_usd,visa_sponsorship,experience_level,job_role,company_industry,application_url,hn_id,timestamp
 Ojin,"['Python', 'CUDA', 'PyTorch', 'Docker', 'Kubernetes']",EU_ONLY,,False,Senior,Backend,AI,,50004401,1791457820
 ICEYE,"['Go', 'Python', 'Kubernetes', 'Terraform', 'OpenTofu', 'Istio', 'Vault', 'LGTM stack', 'OpenTelemetry']",GLOBAL,,False,Senior,DevOps,SpaceTech,https://jobs.ashbyhq.com/iceye/cf6ba0e9-a750-4ee7-9b0a-8cb519cb7c39,50002587,1791442662
-Mastra,['TypeScript'],GLOBAL,,False,Mid,ML/AI,SaaS,https://jobs.ashbyhq.com/mastra/531a3fe8-556f-4b83-bee7-20374f67f980,49995549,1791392367
 NetBird,['Go'],GLOBAL,,False,Senior,Backend,Cybersecurity,https://netbird.io/careers,50001801,1791433438
 ChainSecurity,[],UNKNOWN,,True,Intern,Other,Crypto,https://chainsecurity.com/,50003866,1791453453
 Superset,['TypeScript'],ONSITE,200000.0,False,Senior,Fullstack,SaaS,https://superset.sh/careers,50000038,1791414855
-,[],UNKNOWN,,False,Unknown,Other,,,49993917,1791385824
-Flowstate,"['TypeScript', 'React', 'Postgres', 'AI']",ONSITE,,False,Senior,Fullstack,AI,,49991656,1791375104
 Cleverbase,"['Scala', 'Cats', 'Cats-Effect', 'http4s', 'fs2', 'doobie', 'gRPC', 'Postgres', 'HSM', 'TypeScript', 'React', 'NestJS', 'oRPC', 'Drizzle', 'Playwright']",ONSITE,,False,Mid,Fullstack,Fintech,,49998400,1791405043
-BREAKFAST Studio (kinetic art),"['Embedded C', 'Linux']",GLOBAL,,False,Senior,Other,Creative Tech,,49994263,1791387096
-Coast,"['Python', 'React', 'Node.js', 'SQL']",GLOBAL,,False,Mid,Fullstack,Fintech,https://job-boards.greenhouse.io/coast/jobs/6215755004,49996333,1791395656
-Manifest,"['TypeScript', 'Node.js', 'Go', 'Python', 'MongoDB']",US_ONLY,180000.0,False,Senior,Backend,Cybersecurity,https://job-boards.greenhouse.io/manifest/jobs/4398657009,49987144,1791338977
-Buoyant,"['Go', 'Rust', 'gRPC', 'Kubernetes', 'Service Mesh', 'Networking']",GLOBAL,,False,Senior,Backend,Cloud Infrastructure,,49996914,1791397889
-Flow Traders,"['Python', 'Ray', 'numpy', 'PyTorch', 'pandas']",GLOBAL,,True,Senior,ML/AI,Fintech,https://www.flowtraders.com/careers/job-description/7431246,49986633,1791335558
-LiveKit,['webRTC'],UNKNOWN,,False,Mid,Other,SaaS,https://jobs.ashbyhq.com/livekit/463e2769-bb85-4429-96a3-3a175eb228cd?departmentId=3f867ed5-acad-4eee-bf8a-68d5af0be363&utm_source=1bpyr8q375,49997244,1791399351
-Freeform,[],ONSITE,,False,Mid,Other,Manufacturing,,49986260,1791333166
 Willow Education,[],US_ONLY,,False,Mid,Product,EdTech,https://willowed.org/careers/product-manager,50021373,1791557617
 Propel Labs,"['TypeScript', 'React', 'Python', 'PostgreSQL']",GLOBAL,,False,Staff,Fullstack,AI,https://propellabs.ai,50020012,1791551563
 SKIES,['Swift'],GLOBAL,130000.0,False,Mid,Mobile,Healthtech,,50014023,1791503100
@@ -493,3 +483,15 @@ Matcha.fm,[],GLOBAL,,False,Senior,Other,SaaS,https://matcha.fm/apply/fse,5079547
 Straitly,[],US_ONLY,,False,Mid,Other,AI/Tech,https://straitly.ai,50791313,1796619701
 buzzabout,[],UNKNOWN,,False,Mid,Backend,SaaS,,50797843,1796664352
 Memorang,[],ONSITE,,False,Staff,Other,EdTech,,50799046,1796670262
+TransCore,"['C#', '.NET', 'Azure', 'Angular', 'TypeScript', 'Kubernetes', 'Prometheus']",GLOBAL,,False,Mid,Fullstack,Mobility,https://recruiting2.ultipro.com/TRA1034TN,50813488,1796759079
+DataSF,"['SQL', 'Python', 'Terraform', 'CI/CD', 'dbt', 'Snowflake']",ONSITE,,False,Mid,Data,Public Sector,https://careers.sf.gov/role/?id=3743990017296046,50812696,1796756009
+Acquill,"['Electron', 'Windows Desktop Automation', 'AI']",UNKNOWN,102500.0,False,Senior,Other,Fintech,https://acquill.com/careers/accounting-product-specialist-cpa,50808083,1796737031
+N26,[],GLOBAL,,False,Senior,DevOps,Fintech,https://n26.com/en-eu/careers,50806211,1796723318
+Serendy,"['React Native', 'Expo', 'Supabase', 'Postgres']",UNKNOWN,,False,Senior,Mobile,Consumer App,,50807781,1796735550
+Stride,"['Python', 'Machine Learning']",ONSITE,,False,Lead,ML/AI,Healthtech,https://apply.workable.com/stride-health-1/j/57210414EC,50807923,1796736262
+Order Editing,[],UNKNOWN,,False,Senior,Fullstack,E-commerce SaaS,,50804501,1796706407
+Mercurius Advisory Services (Maspartner),"['QuickBooks Online', 'Xero', 'NetSuite']",ONSITE,,False,Mid,Other,Accounting,https://maspartner.com/en-us/careers/,50807236,1796732110
+,"['Python', 'Google Workspace']",ONSITE,,False,Mid,Backend,Fintech,,50802916,1796691488
+Kaveronix,"['React', 'Node.js', 'Python', 'Java', '.NET', 'TypeScript']",US_ONLY,,False,Mid,Fullstack,Tech,,50801938,1796684581
+Coders Collective,"['Python', 'TypeScript', 'React', 'PHP', 'Go', 'AI']",UNKNOWN,,False,Senior,Fullstack,Tech Services,,50802703,1796689960
+Sphinx Defense,[],ONSITE,,False,Senior,Backend,Defense Technology,https://grnh.se/z0jox39h8us,50801849,1796683929
