@@ -1,9 +1,4 @@
 company,tech_stack,remote_type,salary_year_usd,visa_sponsorship,experience_level,job_role,company_industry,application_url,hn_id,timestamp
-Irash Tech,"['Next.js', 'React', 'Node.js', 'React Native', 'Expo', 'Python', 'n8n']",GLOBAL,,False,Senior,Other,AI,https://www.irashtech.com/careers/business-development-manager,50068986,1791883879
-,['Swift'],UNKNOWN,,False,Senior,Mobile,,https://myportfilio-16732.web.app/,50066205,1791861657
-Sendery,"['Swift', 'SwiftUI', 'UIKit']",UNKNOWN,,False,Senior,Mobile,SaaS,,50066343,1791862830
-Estuary,[],GLOBAL,,False,Senior,Other,Data,https://estuary.dev/,50071142,1791896980
-Baserow,"['Airtable', 'n8n', 'APIs', 'databases', 'automation']",EU_ONLY,,False,Mid,Product,SaaS,https://baserow.io/jobs/product-specialist-baserow,50075162,1791911482
 GovStar,"['Python', 'React', 'TypeScript', 'Azure OpenAI', 'PostgreSQL', 'CosmosDB', 'Docker', 'Kubernetes', 'GitLab CI/CD', 'LLMs', 'RAG']",US_ONLY,,False,Senior,Fullstack,Government,,50090302,1791995188
 ,"['Rust', 'Python', 'PostgreSQL', 'MongoDB', 'Dagster', 'Terraform', 'AWS', 'GitHub Actions']",US_ONLY,190000.0,False,Senior,Backend,Healthtech,https://wellfound.com/jobs/48,50095921,1792014808
 3Gimbals,"['Python', 'React', 'TypeScript', 'CSS', 'REST APIs', 'SQL', 'PostgreSQL', 'AWS']",US_ONLY,140000.0,False,Mid,Fullstack,SaaS,https://www.linkedin.com/jobs/view/4477632187,50095249,1792011906
@@ -508,3 +503,8 @@ SumerSports,[],US_ONLY,185000.0,False,Senior,ML/AI,Sportstech,https://sumersport
 Stradem,"['TypeScript', 'React', 'Cloudflare Workers', 'Vitest', 'Playwright']",UNKNOWN,,False,Mid,Fullstack,SaaS,https://stradem.com,50862074,1797043556
 Habi Labs,[],US_ONLY,,False,Junior,Other,AI,https://habi-labs.com/,50880351,1797191463
 AgentHub,[],US_ONLY,,False,Mid,Other,SaaS,,50868109,1797100378
+SpendAi,[],ONSITE,,False,Senior,Other,Fintech,,50899456,1797295605
+InstaSupply,"['Supabase', 'PostgreSQL', 'Stripe', 'React Native', 'Expo']",UNKNOWN,,False,Senior,Backend,E-commerce,https://instasupply.ca,50899659,1797297166
+MANI,[],GLOBAL,,False,Senior,Other,Manufacturing Automation,,50895401,1797276277
+half radiation llc,"['Python', 'TypeScript', 'Next.js', 'PostgreSQL', 'Cloudflare Workers', 'Linux']",GLOBAL,,False,Senior,Other,Fintech,,50893107,1797268157
+Revieve,"['Python', 'Node.js']",GLOBAL,,False,Senior,DevOps,Beautytech,https://www.revieve.com/about/careers,50889573,1797254711
