@@ -1,5 +1,4 @@
 company,tech_stack,remote_type,salary_year_usd,visa_sponsorship,experience_level,job_role,company_industry,application_url,hn_id,timestamp
-Treat Health,"['Elixir', 'Phoenix', 'React', 'TypeScript', 'Tailwind', 'GCP', 'Cloudflare', 'Rust', 'Swift', 'Kotlin']",ONSITE,,False,Mid,Fullstack,Healthtech,,50104234,1792074658
 Oklo,[],US_ONLY,,False,Mid,Backend,Nuclear Energy,,50340584,1793641540
 Distru,['AI'],GLOBAL,,False,Mid,Product,Cannabis Tech,,50340600,1793641605
 Albs Labs,"['Python', 'PyTorch', 'TensorFlow', 'HuggingFace', 'RLHF', 'ASR', 'TTS', 'LLM', 'Synthetic Data']",ONSITE,,False,Staff,ML/AI,AI,https://albslabs.com/careers,50340560,1793641420
@@ -510,3 +509,6 @@ Starloom AI,"['Go', 'Temporal']",GLOBAL,,False,Senior,Backend,Fintech,,50905278,
 ,"['Python', 'SQL']",US_ONLY,120000.0,False,Mid,Fullstack,,,50904562,1797341349
 June,"['Spryker', 'PHP', 'TypeScript', 'React', 'AWS Lambda']",ONSITE,,False,Senior,Fullstack,AgriTech,,50906475,1797350186
 aboutGolf,"['C#', '.NET', 'JavaScript', 'TypeScript', 'Azure', 'Unreal Engine', 'Unity', 'Computer Vision', 'AI']",UNKNOWN,,False,Senior,Fullstack,Sports Tech,,50904448,1797340627
+Exponent,"['Ruby on Rails', 'Hotwire', 'PostgreSQL', 'Sidekiq', 'AWS']",UNKNOWN,182500.0,False,Senior,Fullstack,Fintech,https://exponentfi.com/careers,50922007,1797439074
+Ojin,"['TypeScript', 'Go', 'AWS']",EU_ONLY,,False,Staff,Backend,AI,https://ojin.ai,50919474,1797428339
+Osean Labs K.K.,"['Python', 'JavaScript', 'TypeScript', 'Go', 'Rust', 'Java', 'C++']",US_ONLY,,False,Mid,Fullstack,AI/ML,,50916734,1797411262
