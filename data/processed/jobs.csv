@@ -1,8 +1,4 @@
 company,tech_stack,remote_type,salary_year_usd,visa_sponsorship,experience_level,job_role,company_industry,application_url,hn_id,timestamp
-GovStar,"['Python', 'React', 'TypeScript', 'Azure OpenAI', 'PostgreSQL', 'CosmosDB', 'Docker', 'Kubernetes', 'GitLab CI/CD', 'LLMs', 'RAG']",US_ONLY,,False,Senior,Fullstack,Government,,50090302,1791995188
-,"['Rust', 'Python', 'PostgreSQL', 'MongoDB', 'Dagster', 'Terraform', 'AWS', 'GitHub Actions']",US_ONLY,190000.0,False,Senior,Backend,Healthtech,https://wellfound.com/jobs/48,50095921,1792014808
-3Gimbals,"['Python', 'React', 'TypeScript', 'CSS', 'REST APIs', 'SQL', 'PostgreSQL', 'AWS']",US_ONLY,140000.0,False,Mid,Fullstack,SaaS,https://www.linkedin.com/jobs/view/4477632187,50095249,1792011906
-exLabora AI,['AI'],UNKNOWN,,False,Mid,Other,Robotics,https://exlabora.com/open-roles.html,50091446,1791998892
 Treat Health,"['Elixir', 'Phoenix', 'React', 'TypeScript', 'Tailwind', 'GCP', 'Cloudflare', 'Rust', 'Swift', 'Kotlin']",ONSITE,,False,Mid,Fullstack,Healthtech,,50104234,1792074658
 Oklo,[],US_ONLY,,False,Mid,Backend,Nuclear Energy,,50340584,1793641540
 Distru,['AI'],GLOBAL,,False,Mid,Product,Cannabis Tech,,50340600,1793641605
@@ -508,3 +504,9 @@ InstaSupply,"['Supabase', 'PostgreSQL', 'Stripe', 'React Native', 'Expo']",UNKNO
 MANI,[],GLOBAL,,False,Senior,Other,Manufacturing Automation,,50895401,1797276277
 half radiation llc,"['Python', 'TypeScript', 'Next.js', 'PostgreSQL', 'Cloudflare Workers', 'Linux']",GLOBAL,,False,Senior,Other,Fintech,,50893107,1797268157
 Revieve,"['Python', 'Node.js']",GLOBAL,,False,Senior,DevOps,Beautytech,https://www.revieve.com/about/careers,50889573,1797254711
+SalesJack,"['TypeScript', 'React', 'Next.js', 'Node.js', 'PostgreSQL', 'BullMQ']",ONSITE,,False,Senior,Fullstack,SaaS,,50914156,1797389200
+New Lantern,"['Google Cloud', 'Kubernetes', 'Terraform', 'Python', 'Django']",ONSITE,220000.0,True,Senior,Backend,Healthtech,,50911461,1797372331
+Starloom AI,"['Go', 'Temporal']",GLOBAL,,False,Senior,Backend,Fintech,,50905278,1797344652
+,"['Python', 'SQL']",US_ONLY,120000.0,False,Mid,Fullstack,,,50904562,1797341349
+June,"['Spryker', 'PHP', 'TypeScript', 'React', 'AWS Lambda']",ONSITE,,False,Senior,Fullstack,AgriTech,,50906475,1797350186
+aboutGolf,"['C#', '.NET', 'JavaScript', 'TypeScript', 'Azure', 'Unreal Engine', 'Unity', 'Computer Vision', 'AI']",UNKNOWN,,False,Senior,Fullstack,Sports Tech,,50904448,1797340627
