@@ -1,514 +1,514 @@
-company,tech_stack,remote_type,salary_year_usd,visa_sponsorship,experience_level,job_role,company_industry,application_url,hn_id,timestamp
-Oklo,[],US_ONLY,,False,Mid,Backend,Nuclear Energy,,50340584,1793641540
-Distru,['AI'],GLOBAL,,False,Mid,Product,Cannabis Tech,,50340600,1793641605
-Albs Labs,"['Python', 'PyTorch', 'TensorFlow', 'HuggingFace', 'RLHF', 'ASR', 'TTS', 'LLM', 'Synthetic Data']",ONSITE,,False,Staff,ML/AI,AI,https://albslabs.com/careers,50340560,1793641420
-bracehealth,"['AWS', 'Kubernetes', 'React', 'Rust']",GLOBAL,,False,Mid,Fullstack,Healthtech,,50340480,1793641192
-Thunder Compute,['C++'],ONSITE,250000.0,True,Senior,Backend,Hardware,https://jobs.ashbyhq.com/thundercompute/2efae53b-817c-43e7-9da3-72694813f608,50340438,1793641045
-Mesmer,[],ONSITE,,True,Senior,Other,SaaS,,50340449,1793641095
-Helmsted,"['Python', 'ML/AI']",US_ONLY,180000.0,False,Senior,ML/AI,Fintech,https://helmsted.ai/careers/helmsted-founding-ai-engineer.pdf,50340551,1793641405
-Voluntas,['Rust'],UNKNOWN,,False,Mid,Backend,Fintech,,50340434,1793641028
-Pond AI,"['TypeScript', 'Python']",ONSITE,,False,Senior,Fullstack,AI,https://joinpond.ai,50339881,1793639018
-River,"['Elixir', 'GraphQL', 'Python', 'PyTorch', 'XGBoost', 'LLMs', 'React', 'React Native']",GLOBAL,225000.0,False,Staff,Fullstack,Crypto,https://jobs.ashbyhq.com/river?utm_source=Zp9nJyqvd4,50340101,1793639825
-Stream,['Go'],GLOBAL,,True,Staff,Backend,Video/Streaming,https://jobs.ashbyhq.com/stream/82b37457-3d54-4f7a-8a0e-ae52c0b67362?utm_source=5rrpvObp3r,50339750,1793638579
-Sidekick Labs,[],US_ONLY,200000.0,False,Senior,Product,Cybersecurity,,50340568,1793641466
-Peregrine,[],ONSITE,,False,Senior,Other,AI,https://grnh.se/h4368vl55us,50339454,1793637472
-Namespace,[],GLOBAL,,False,Mid,Other,SaaS,https://namespace.so/careers,50339735,1793638537
-Rune Labs,[],US_ONLY,,False,Senior,Backend,Healthtech,https://forms.gle/N57yNv7qgKJrmAVs6,50340242,1793640292
-Charly,[],ONSITE,,False,Unknown,Other,GovTech,https://hallocharly.de/en/careers/account-executive-govtech,50340113,1793639876
-Simple Analytics,"['Ansible', 'OpenTofu', 'Docker Compose', 'Grafana', 'GitHub Actions', 'TypeScript']",GLOBAL,,False,Mid,DevOps,SaaS,https://www.simpleanalytics.com/jobs/devops,50338732,1793635303
-Juro,"['TypeScript', 'Node.js', 'MongoDB', 'pgvector', 'AWS Bedrock', 'LiteLLM', 'Mastra', 'React']",UNKNOWN,,True,Senior,ML/AI,SaaS,,50339551,1793637835
-JPMorganChase,"['React', 'Angular', 'Java', 'Python', 'Oracle', 'Snowflake', 'Databricks']",ONSITE,,False,Senior,Fullstack,Finance,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800563,50340287,1793640408
-Equall,"['Python', 'Prefect', 'Postgres', 'Redis', 'Kubernetes', 'Go', 'Rust', 'Zig']",ONSITE,160000.0,False,Senior,Backend,Legaltech,https://jobs.ashbyhq.com/equall/48013ed1-8fab-4b49-b926-6d7e252c1086,50339511,1793637675
-PostHog,"['Python', 'ML/AI', 'Kubernetes', 'Docker']",GLOBAL,,False,Mid,Other,SaaS,https://posthog.com/careers,50338907,1793635788
-Mastra,['TypeScript'],US_ONLY,,False,Mid,Other,SaaS,,50339514,1793637704
-Tandem Health,[],ONSITE,,False,Mid,Other,Healthtech,https://tandemhealth.ai/about/careers,50339383,1793637210
-SwingVision,"['Python', 'TensorFlow', 'PyTorch', 'Swift']",ONSITE,,False,Mid,ML/AI,Sports Tech,https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-4c03-849e-d53e7567a3fd/overview,50339294,1793636982
-humans&,[],ONSITE,,False,Senior,Product,AI,,50339975,1793639326
-,"['LLM', 'AI', 'ML', 'Serverless']",ONSITE,,True,Senior,ML/AI,Industrial Services,https://zalvi.app,50339161,1793636537
-MONUMENTAL,[],ONSITE,,False,Senior,Other,Robotics,,50339468,1793637525
-FutureSearch,[],UNKNOWN,,False,Senior,Other,AI,https://futuresearch.ai/careers/,50339225,1793636733
-Starbridge,"['React', 'Typescript']",ONSITE,,False,Senior,Frontend,SaaS,https://starbridge.ai/careers,50339282,1793636933
-Lyra,[],US_ONLY,,False,Mid,Fullstack,SpaceTech,,50339441,1793637434
-NEO Holdings,"['Avalanche', 'On-chain contracts']",US_ONLY,200000.0,False,Senior,Backend,Crypto,,50338951,1793635934
-Shepherd,"['Python', 'React', 'Node.js']",GLOBAL,,False,Senior,Fullstack,Insurance,,50338792,1793635466
-Open Education Applications / Neon,"['Yjs', 'CRDT']",ONSITE,,False,Senior,Frontend,Educationtech,,50338775,1793635419
-We The Flywheel,[],UNKNOWN,,False,Mid,Other,Media,https://wetheflywheel.com/en/careers/brand-product-designer/,50338830,1793635601
-Better Stack,[],UNKNOWN,,False,Mid,Fullstack,SaaS,https://betterstack.com/careers/fullstack-engineer,50339853,1793638928
-CoVar,"['Python', 'Computer Vision', 'AI', 'ML']",ONSITE,,False,Mid,Fullstack,Defense,,50339364,1793637165
-Bridge AI Consulting,"['AI', 'Claude', 'Agents', 'Connectors', 'MCP']",US_ONLY,60000.0,True,Junior,ML/AI,AI Consulting,https://www.bridgeaiconsulting.com/careers?src=hn,50338809,1793635523
-Synteq,"['Proxmox', 'Ceph', 'Bare Metal', 'GPU', 'VPS', 'Storage', 'PaaS']",US_ONLY,,False,Mid,DevOps,SaaS,https://synteq.com/career/growth-lead,50338736,1793635313
-Kraus Hamdani Aerospace,"['TypeScript', 'C', 'C++', 'Rust']",US_ONLY,,False,Mid,Fullstack,Aerospace,,50339308,1793637026
-UMH,"['Benthos', 'Docker']",ONSITE,,False,Senior,Product,Manufacturing Tech,,50339895,1793639061
-myDataValue,[],ONSITE,,False,Senior,Fullstack,Travel Tech,https://www.mydatavalue.com/founding-product-engineer/,50339269,1793636881
-Opsin Security,[],US_ONLY,175000.0,True,Senior,Backend,Cybersecurity,https://www.opsinsecurity.com/jobs/backend-engineer,50340381,1793640840
-,"['C++', 'Python', 'PyTorch', 'TensorFlow', 'ONNX', 'TensorRT', 'Git']",GLOBAL,,False,Intern,ML/AI,AgTech,https://join.cnh.com/job/AI-Engineer-Intern/5686-en_US,50339641,1793638134
-ORFF Maestra,[],US_ONLY,,False,Mid,Frontend,Education Technology,https://orffmaestra.com,50339081,1793636305
-Kanmon,['TypeScript'],ONSITE,,False,Mid,Fullstack,Fintech,,50338943,1793635914
-Paramark,"['Python', 'ML']",US_ONLY,199000.0,False,Mid,Fullstack,MarketingTech,,50340419,1793640983
-Fusionality,"['Python', 'Machine Learning', 'Scientific Computing']",ONSITE,,False,Senior,Other,Energy,https://fusionality.com/careers/,50339036,1793636156
-CoreWeave,"['Kubernetes', 'Go', 'Rust']",GLOBAL,228500.0,False,Senior,DevOps,Cloud/AI Infrastructure,https://grnh.se/7j1kydde6us,50339042,1793636169
-University of Cambridge,[],ONSITE,,False,Intern,Other,Education,,50338768,1793635403
-Canopy Connect,[],US_ONLY,,False,Unknown,Other,SaaS,https://www.usecanopy.com/company/careers,50339835,1793638870
-United Risk,"['Python', 'SQL Server', 'Azure', 'Claude', 'OpenAI']",ONSITE,110000.0,False,Junior,Fullstack,Insurance,,50338822,1793635571
-Stratirus,"['Microsoft 365', 'Copilot', 'Copilot Studio', 'Gemini', 'Gemini Studio', 'Oracle OBI', 'systemd', 'Docker', 'Ubuntu']",US_ONLY,82500.0,False,Mid,Fullstack,AI/ML,,50340134,1793639944
-,"['Rust', 'Python', 'PyTorch', 'NumPy', 'Pandas', 'Flask', 'Django', 'Postgres', 'ClickHouse', 'Qdrant', 'Redis', 'Kafka', 'Docker', 'Kubernetes', 'vLLM', 'TensorRT', 'Ray', 'gRPC', 'Protobuf', 'Tokio', 'Axum', 'Actix', 'Polars', 'Arrow']",GLOBAL,,False,Senior,ML/AI,Fintech,,50339020,1793636124
-DigiKey,[],ONSITE,,False,Mid,Other,Electronics,https://digikey.wd5.myworkdayjobs.com/en-US/Digi-Key/details/Search-Experience-Manager_R6052-1,50353464,1793720903
-ControlPlane,['Go'],EU_ONLY,,False,Mid,Backend,Security,https://job-boards.eu.greenhouse.io/controlplane/jobs/5012527101,50353340,1793720295
-Clad,[],ONSITE,,False,Mid,Other,Construction Tech,https://www.ycombinator.com/companies/clad/jobs/YHGyRSf-software-engineer,50353098,1793719175
-Fly.io,[],GLOBAL,190000.0,False,Mid,Other,Cloud,,50342723,1793649324
-,"['Google Cloud Platform', 'Terraform', 'GitLab']",EU_ONLY,,False,Mid,DevOps,SaaS,,50352957,1793718489
-IMC Trading,"['PyTorch', 'CUDA', 'Python']",ONSITE,,False,Mid,ML/AI,Fintech,https://www.imc.com/eu/careers/jobs/4567047101,50352150,1793714762
-TheraPlug,"['React', 'Node.js', 'Swift', 'Kotlin', 'Python']",GLOBAL,,False,Senior,Fullstack,Healthtech,,50352937,1793718362
-Antithesis,[],UNKNOWN,,False,Mid,Other,AI,,50351981,1793713982
-RedSeal,['REST APIs'],UNKNOWN,,False,Senior,Other,Cybersecurity,https://redseal.applytojob.com/apply/GOBu1zg3ZL/Sales-Engineer?referrer=20261102192651LA30CQGIIEWOYH7X,50352541,1793716713
-EggAI,[],EU_ONLY,,False,Mid,Other,AI/ML,https://grnh.se/wr97lgu2teu,50351693,1793712296
-Encube,"['PyTorch', 'SkyPilot', 'MLflow']",ONSITE,,False,Mid,ML/AI,Hardware,https://www.getencube.com/ml-engineer-oct-2026,50349751,1793697284
-Proxima Fusion,"['Python', 'Linux', 'Kubernetes', 'Ray', 'Dask', 'CI/CD', 'IaC', 'Observability']",GLOBAL,,False,Senior,DevOps,Clean Energy,https://jobs.ashbyhq.com/proxima-fusion,50349037,1793690328
-Avoca,"['Python', 'React', 'Node.js']",ONSITE,,False,Mid,Fullstack,SaaS,https://www.avoca.ai/careers#open-roles,50352134,1793714706
-ProphetX,[],US_ONLY,,False,Senior,Other,Fintech,https://prophetexchange.pinpointhq.com/,50351346,1793709935
-Opsfleet,"['Python', 'AWS Bedrock', 'GCP Vertex AI', 'Strands Agents', 'LangChain', 'Agno', 'Deep Agents', 'Google ADK', 'Claude Agent SDK']",EU_ONLY,,False,Senior,ML/AI,AI,https://www.linkedin.com/jobs/view/4478769287/,50349129,1793691115
-Taxnova,[],ONSITE,,False,Senior,Other,Fintech,https://taxnova.notion.site/founding-product-engineer,50351794,1793712837
-AREO,['Ruby'],EU_ONLY,,False,Senior,Backend,Retail tech,https://goareo.com/,50351266,1793709477
-Proofline,"['Rust', 'Go', 'PostgreSQL', 'React', 'TypeScript', 'Terraform', 'AWS', 'GCP']",GLOBAL,,False,Staff,Fullstack,SaaS,https://proofline.sh/careers/founding-staff-principal-engineer/,50350810,1793706470
-Kanurra,"['Python', 'TypeScript', 'Postgres', 'GCP']",ONSITE,270000.0,False,Senior,Backend,Healthtech,https://www.kanurra.com/careers/founding-engineer,50344098,1793655147
-Zed Industries,[],GLOBAL,,False,Unknown,Other,SaaS,,50341570,1793645136
-Scento,"['Next.js', 'Medusa']",EU_ONLY,,False,Staff,Fullstack,E-commerce,https://www.scento.com/careers/staff-full-stack-engineer,50349294,1793692767
-Odoo,"['Python', 'PostgreSQL', 'JavaScript']",ONSITE,,True,Mid,Backend,SaaS,https://www.odoo.com/r/4zN,50348803,1793687963
-PlantingSpace,[],EU_ONLY,,False,Mid,Backend,Fintech,https://planting.space/joinus/,50350077,1793700416
-OpenRent,"['Python', 'React']",ONSITE,110000.0,False,Senior,Fullstack,Property Tech,https://www.openrent.co.uk/jobs,50349755,1793697312
-Splash Tech,"['AWS', 'Kubernetes', 'PostgreSQL', 'Trino', 'Flux', 'Terraform', 'GitHub Actions']",UNKNOWN,,False,Senior,DevOps,Gaming,https://splash.tech/,50348022,1793679671
-Marker Learning,"['TypeScript', 'React', 'Next.js']",US_ONLY,190000.0,False,Senior,Fullstack,Healthtech,,50350981,1793707656
-Charge Robotics,[],ONSITE,,False,Mid,Other,Renewable Energy,https://jobs.ashbyhq.com/charge-robotics,50347550,1793675391
-Modash.io,[],EU_ONLY,,False,Senior,Product,Marketing,https://modash.io,50349251,1793692328
-Beacon AI,[],GLOBAL,,False,Senior,Mobile,Aerospace/Defense,https://beaconai.co/careers,50345264,1793660334
-UNICEF,[],UNKNOWN,,False,Mid,Backend,Nonprofit,https://jobs.unicef.org/en-us/job/596538/consultancy-connectivity-credits-backend-software-engineering-consultantdigital-impact-divisiongeneva-ch6-months-remote,50349615,1793695910
-FusionAuth,['Java'],GLOBAL,185000.0,False,Senior,Backend,Auth/Identity,,50344646,1793657550
-Certara,"['CircleCI', 'Jenkins', 'AWS', 'Terraform', 'Chef']",US_ONLY,,False,Senior,DevOps,Life Sciences,https://careers.certara.com/jobs/2614/job,50347008,1793671010
-Enthought,['Python'],ONSITE,85000.0,False,Senior,DevOps,SaaS,https://careers.enthought.com/jobs/senior-infrastructure-engineer-2?utm_source=hackernews,50343313,1793651614
-Reddit,[],US_ONLY,,False,Staff,Fullstack,Social Media,https://job-boards.greenhouse.io/reddit/jobs/8180636,50347217,1793672858
-Sumble,"['Python', 'JavaScript']",GLOBAL,,False,Mid,Fullstack,SaaS,https://sumble-inc.workable.com,50342433,1793648222
-VIVA Finance,['React'],ONSITE,,False,Mid,Frontend,Fintech,,50340983,1793643003
-Return,[],ONSITE,,False,Senior,Other,Energytech,https://return.energy,50341447,1793644703
-Spanish National Cancer Research Centre (CNIO),"['Linux', 'Windows', 'Active Directory', 'M365', 'Bash', 'Python', 'PowerShell', 'Enterprise Storage', 'Backup', 'Tape', 'Virtualisation', 'Config Management', 'ENS', 'ISO 27001']",ONSITE,,False,Mid,DevOps,Healthtech,https://www.cnio.es/empleo/systems-administrator-infrastructure-storage-and-backup-for-the-it-scientific-com,50341371,1793644428
-SadServers,"['Django', 'Python', 'Node.js', 'React', 'Vite']",UNKNOWN,,False,Mid,Fullstack,SaaS,,50341345,1793644320
-America First Policy Institute,[],ONSITE,,False,Mid,Other,Public Policy,https://www.americafirstpolicy.com/careers,50345953,1793663437
-VALIS (Valis Insights),[],US_ONLY,140000.0,False,Mid,Data,Recycling,,50348145,1793680767
-Quantum Rise,"['Python', 'Machine Learning']",GLOBAL,,False,Mid,ML/AI,Consulting,https://www.quantumrise.com/,50344480,1793656886
-Memorang,"['TypeScript', 'React', 'React Native', 'Node.js', 'AWS Lambda', 'Postgres', 'Neo4j']",US_ONLY,,False,Mid,Fullstack,EdTech,,50340985,1793643007
-Enclave,[],GLOBAL,,False,Mid,Other,Cybersecurity,https://enclave.io/careers/technical-content-community-lead/,50350397,1793703302
-Diffusion,[],ONSITE,,False,Unknown,ML/AI,AI,,50349005,1793689927
-Justworks,[],ONSITE,,False,Senior,Other,HRtech,https://www.justworks.com/careers,50346890,1793669979
-GovStar,"['Python', 'SQL', 'PostgreSQL', 'CI/CD', 'Git', 'Docker', 'Snowflake', 'Databricks', 'AWS', 'Azure', 'GCP', 'IAM', 'RBAC', 'encryption', 'SIEM', 'vulnerability management', 'incident response', 'ATO', 'NIST 800-53', 'FedRAMP', 'FISMA']",US_ONLY,,False,Mid,Other,Government,,50346358,1793665997
-KSC Trading,"['Java', 'Google Cloud Platform', 'Postgres']",US_ONLY,225000.0,False,Senior,Backend,Fintech,,50347792,1793677503
-DigitalTolk,[],UNKNOWN,,False,Senior,Other,SaaS,https://talent.digitaltolk.com/candidate/jobs/senior-software-engineering-manager-remote,50349601,1793695756
-Odoo,"['Python', 'JavaScript']",ONSITE,,False,Junior,Backend,SaaS,https://www.odoo.com/r/zbNF,50341895,1793646249
-Hestus,"['Python', 'ML']",ONSITE,150000.0,False,Mid,ML/AI,Hardware,https://www.hestus.co/careers,50342280,1793647644
-Tech Mahindra,"['AWS', 'Azure', 'GCP', 'SRE', 'SecOps', 'FinOps', 'AI']",UNKNOWN,,False,Senior,Other,Cloud Services,,50348055,1793679961
-Flow Traders,"['Python', 'Ray', 'numpy', 'PyTorch', 'pandas']",GLOBAL,,True,Senior,ML/AI,Fintech,https://www.flowtraders.com/careers/job-description/7431246,50347596,1793675902
-Spade,[],GLOBAL,,False,Unknown,Other,Fintech,https://spade.com/careers/,50345424,1793660967
-Curai,"['Python', 'React', 'Node.js']",US_ONLY,192500.0,False,Senior,Fullstack,Healthtech,https://jobs.lever.co/curai/46e0dd2f-c1dd-4ca2-9095-5b45f477b656,50342579,1793648693
-Silkline,"['TypeScript', 'React', 'Next.js', 'GraphQL', 'Trigger.dev']",ONSITE,187500.0,False,Senior,Fullstack,SpaceTech,https://jobs.gem.com/silkline/am9icG9zdDrLwsEQTKKa02Ut_F9kgz,50344816,1793658263
-Mozilla,"['C++', 'Rust']",US_ONLY,,False,Senior,Backend,Browser,https://job-boards.greenhouse.io/mozilla/jobs/8265116,50340840,1793642461
-Curiosity Studio,"['C#', '.NET']",ONSITE,,True,Senior,DevOps,Industrial Tech,,50342797,1793649606
-Datadog,"['Go', 'Java', 'Python', 'Typescript', 'React']",ONSITE,,False,Mid,Backend,SaaS,https://dtdg.co/hnwhoshiring,50342996,1793650366
-Rootly,[],GLOBAL,,False,Unknown,Other,SaaS,https://rootly.com/careers,50343048,1793650599
-Scholarly,[],ONSITE,175000.0,False,Mid,Product,HR Tech,https://jobs.ashbyhq.com/Scholarly/1762c64d-6a6b-4f13-9267-c2b414295bd1,50343939,1793654464
-Fredrin,[],US_ONLY,130000.0,False,Mid,Other,SaaS,https://www.fredrin.com/careers/gtm-engineer?utm_source=hackernews&utm_medium=jobs&utm_campaign=whos-hiring-2026-11,50341328,1793644235
-Paradromics,"['Rust', 'Typescript', 'Bash', 'Yocto']",ONSITE,,False,Senior,Other,Healthtech,,50341026,1793643166
-Uncountable,[],ONSITE,175000.0,False,Mid,Fullstack,SaaS,https://www.uncountable.com/hiring/hn,50341284,1793644084
-Sudowrite,['React'],US_ONLY,170000.0,False,Senior,Mobile,AI,https://sudowrite.com/jobs/mobile,50342430,1793648211
-Telescope Partners,"['Python', 'Data Science', 'ML/AI']",US_ONLY,,False,Senior,Data,VC,,50346665,1793668114
-Jump,[],GLOBAL,150000.0,False,Mid,Other,Manufacturing/AI,https://jumpscientific.com/careers,50340958,1793642916
-Ledgebrook,['AWS'],UNKNOWN,,False,Senior,Fullstack,InsuranceTech,https://www.ledgebrook.com/careers,50340892,1793642693
-REVNODE,[],US_ONLY,,False,Mid,Other,SaaS,,50342365,1793647973
-Virtusan,"['Python', 'Machine Learning']",EU_ONLY,,False,Lead,ML/AI,Healthtech,https://join.com/companies/virtusan/16904650-ai-tech-lead-remote-based-in-europe,50343555,1793652776
-Mechanize,[],GLOBAL,300000.0,False,Junior,Other,AI/Software,https://www.mechanize.work/apply/,50346820,1793669405
-Postscript,['Rust'],US_ONLY,180000.0,False,Senior,Fullstack,MarketingTech,https://www.ycombinator.com/companies/postscript/jobs/ktOBqUe-senior-software-engineer-full-stack,50340820,1793642414
-yeet,[],UNKNOWN,,False,Mid,Other,Tech,,50344773,1793658111
-Vohuman,[],ONSITE,200000.0,False,Mid,Other,AI,https://agentastic.ai/careers,50347501,1793675075
-CreativeLens,[],US_ONLY,,False,Senior,Other,MarketingTech,,50342626,1793648919
-Stealth,[],ONSITE,,False,Unknown,Other,Insurance,,50350986,1793707704
-Data Micro Technologies,"['SONiC', 'Edgecore DCS202', 'SSE-C4632', 'Linux', 'GitOps', 'Proxmox SDN', 'Kubernetes', 'Allen-Bradley']",ONSITE,105000.0,False,Senior,Other,Industrial Automation,,50341800,1793645936
-Hatch,"['Java', 'Spring Boot', 'Python', 'AWS', 'MySQL', 'Ansible', 'Jenkins', 'ELK', 'Graphite', 'Docker']",US_ONLY,,False,Staff,Backend,Healthtech,https://hatch.co,50346184,1793664727
-eventfirst,"['Typescript', 'React', 'Next.js', 'Tailwind', 'Drizzle', 'Neon', 'Vercel', 'trigger.dev']",UNKNOWN,,False,Senior,Fullstack,EventTech,,50341824,1793646007
-Eleshop,['PHP'],GLOBAL,,False,Senior,Fullstack,Manufacturing,https://www.eleshop.nl/vacatures.html,50343534,1793652687
-Reducto,[],GLOBAL,200000.0,False,Senior,Other,AI,https://reducto.ai,50341662,1793645431
-Vivral (Nair Engineering),"['PyTorch', 'LLMs', 'CUDA', 'Triton', 'FPGA', 'C', 'C++']",ONSITE,,False,Junior,ML/AI,Healthtech,https://forms.gle/PrewX9oGEj7fCMR46,50344410,1793656570
-Sendery,"['Swift', 'SwiftUI', 'UIKit']",UNKNOWN,,False,Senior,Mobile,SaaS,,50345770,1793662549
-Middesk,[],ONSITE,148000.0,False,Mid,Backend,Fintech,https://jobs.ashbyhq.com/middesk/a72b1048-1001-49b1-92bd-9c44574f939b,50342990,1793650344
-SerpApi,"['Ruby', 'Rails', 'MongoDB', 'React']",GLOBAL,165000.0,False,Mid,Fullstack,SaaS,https://serpapi.com/careers,50342697,1793649204
-Blackbird,"['TypeScript', 'React', 'Postgres', 'AWS']",US_ONLY,,False,Senior,Fullstack,SaaS,,50342576,1793648679
-Perry,"['AI', 'Figma']",ONSITE,,False,Mid,Other,Fintech,https://useperry.com/career/,50349660,1793696326
-Baton,[],GLOBAL,305000.0,False,Staff,Backend,Logistics,https://grnh.se/55wbfa9g7us,50348423,1793683443
-telli,[],ONSITE,,False,Unknown,Other,,https://www.telli.com/careers,50349443,1793694197
-Relevant Healthcare,"['Rails', 'Typescript', 'Go', 'React', 'GraphQL', 'd3']",US_ONLY,,False,Senior,Fullstack,Healthcare,,50343258,1793651408
-Nivelo,[],US_ONLY,150000.0,False,Senior,Backend,Fintech,https://nivelo.io/careers,50343014,1793650442
-,['ROS 2'],US_ONLY,,False,Mid,Other,Robotics,https://tally.so/r/BzrbN7?source=hn,50342858,1793649847
-StudyTurtle,[],GLOBAL,,False,Mid,Other,Edutainment,,50344341,1793656255
-Strello Health,[],ONSITE,,False,Mid,Other,Healthtech,https://strello.health,50341753,1793645732
-DuckDuckGo,[],GLOBAL,,False,Senior,Other,Internet Security,https://jobs.ashbyhq.com/duck-duck-go/a447e823-fd8f-438f-909,50341745,1793645720
-Baserow,"['Airtable', 'n8n', 'APIs', 'Databases', 'Automation']",EU_ONLY,,False,Mid,Product,SaaS,https://baserow.io/jobs/product-specialist-baserow,50345251,1793660267
-Blockrotate,"['Rust', 'Tokio', 'Axum', 'Protobuf', 'WebSocket', 'SQLite']",UNKNOWN,150000.0,False,Senior,Backend,Crypto,,50349000,1793689888
-Rapiscan Systems,[],UNKNOWN,,False,Unknown,Other,,,50346871,1793669730
-Duranta,"['Python', 'OpenCV', 'TensorFlow']",ONSITE,,False,Mid,ML/AI,SaaS,https://jobs.lever.co/getduranta/141a5866-7c0e-40d3-b876-d1c3a4840956,50340942,1793642857
-Subimage,['Python'],ONSITE,200000.0,False,Senior,Backend,Security,https://subimage.io,50343546,1793652738
-Evaboot,"['Python', 'AWS', 'Langfuse']",GLOBAL,90000.0,False,Mid,Backend,SaaS,,50341833,1793646038
-Aloe,[],ONSITE,,False,Mid,ML/AI,AI/ML,https://aloe.inc/careers,50348566,1793685222
-ArtCraft,[],GLOBAL,200000.0,False,Senior,Other,SaaS,https://getartcraft.com,50342041,1793646862
-Credit Genie,[],ONSITE,,False,Senior,Other,Fintech,https://jobs.ashbyhq.com/creditgenie/2385c5a6-7f15-483e-9a30-2b8f66eb4a90,50344047,1793654929
-,[],UNKNOWN,,False,Unknown,Other,,,50350417,1793703453
-MixRank,"['Python', 'Rust', 'SQL', 'JavaScript']",GLOBAL,,False,Unknown,Backend,SaaS,,50339013,1793636114
-,['Python'],US_ONLY,,False,Mid,Backend,Consulting,,50343929,1793654423
-Kaveronix,"['Python', 'SQL', 'Apache Spark', 'Snowflake', 'AWS', 'Azure', 'Google Cloud', 'Databricks']",GLOBAL,90000.0,False,Senior,Data,SaaS,,50344339,1793656251
-Meta,[],US_ONLY,,False,Staff,Other,Social Media,https://www.metacareers.com/profile/job_details/1407457964247914/?env=prod,50344968,1793658839
-,"['C#', '.NET', 'TypeScript', 'React', 'PostgreSQL', 'Linux']",UNKNOWN,,False,Mid,Fullstack,SaaS,,50344555,1793657190
-Railway,"['AWS', 'Kubernetes', 'Docker', 'Virtio', 'Edge Proxy', 'IAM']",GLOBAL,,False,Senior,DevOps,SaaS,https://railway.com/careers,50345025,1793659045
-,"['Ruby on Rails', 'Python', 'FastAPI', 'TypeScript', 'Node.js', 'Go', 'PostgreSQL', 'AWS', 'Hotwire']",GLOBAL,,False,Senior,Fullstack,Healthtech,,50349800,1793697795
-Search Atlas,"['Python', 'TypeScript', 'SQL', 'Django', 'React', 'Next.js']",GLOBAL,,False,Mid,Product,SaaS,https://careers.searchatlas.com/jobs/599248-product-engineer-pm,50365279,1793799088
-Bubblehouse,"['Go', 'JavaScript']",GLOBAL,225000.0,False,Senior,Backend,SaaS,https://jobs.bubblehouse.com/principal-engineer/,50363483,1793787246
-Bikky,"['Data Engineering', 'AI', 'Analytics']",UNKNOWN,,False,Senior,Other,Fintech,https://jobs.gem.com/bikky/am9icG9zdDrig2-gSSfERF_im4MwYESW,50363693,1793788838
-Cocient,[],GLOBAL,,False,Senior,Other,AI/ML,https://work.cocient.com/opportunities,50357754,1793737844
-Radar Labs,"['Rust', 'TypeScript', 'Python', 'Scala', 'Terraform']",US_ONLY,,False,Mid,Fullstack,SaaS,,50357486,1793736599
-Coder,[],UNKNOWN,,False,Mid,Other,AI,,50360244,1793753338
-Solution Street,"['Java', 'Spring', 'Hibernate', 'Kubernetes', 'Helm', 'Javascript', 'WebdriverIO']",US_ONLY,,False,Mid,Fullstack,Consulting,https://solutionstreet.com/join.php,50356544,1793732441
-DealVectorAI,[],UNKNOWN,,False,Unknown,Other,Fintech,,50361287,1793763932
-ThreatMark,"['Python', 'TypeScript', 'Rust', 'Redis', 'PostgreSQL', 'AWS', 'Terraform']",GLOBAL,,False,Mid,Other,Fintech,,50353951,1793722776
-Exponent,"['Rails', 'Postgres', 'Sidekiq', 'TypeScript']",ONSITE,160000.0,False,Senior,Backend,Fintech,,50354142,1793723572
-Keet,"['JavaScript', 'React']",GLOBAL,,False,Senior,Fullstack,Messaging,https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-12,50355834,1793729708
-Thankly,"['React', 'Vite', 'Express', 'TypeScript', 'Supabase', 'Postgres']",US_ONLY,,False,Mid,Fullstack,Ecommerce,https://thankly.ai/careers/founding-engineer,50357360,1793736075
-Apollo Research,[],UNKNOWN,,False,Unknown,Other,,,50357728,1793737729
-Lumen Labs,"['ROS2', 'LiDAR', 'Depth', 'IMU', 'Encoders']",GLOBAL,175000.0,False,Mid,Other,Robotics,https://lumenresearch.co,50361229,1793763251
-Special,[],ONSITE,250000.0,False,Senior,Other,AI,special.co/careers,50353641,1793721604
-Sphinx Defense,[],US_ONLY,,False,Mid,Backend,Defense,,50359595,1793748134
-Estuary,['Rust'],GLOBAL,,False,Senior,Backend,Data,https://estuary.dev/,50356058,1793730519
-,"['TypeScript', 'React', 'Next.js', 'Node.js', 'Fastify', 'React Native', 'PostgreSQL', 'Prisma', 'Supabase', 'Anthropic SDK', 'LLM pipelines', 'Vitest', 'Jest', 'CI/CD']",UNKNOWN,,False,Senior,Fullstack,Crypto,,50353980,1793722908
-VictoriaMetrics,[],GLOBAL,,False,Senior,Other,Observability,https://careers.victoriametrics.com/,50380208,1793891988
-ChainSecurity,[],UNKNOWN,,True,Intern,Other,Crypto,https://chainsecurity.com/,50380439,1793892947
-N26,"['SRE', 'Networking', 'Data Platform']",GLOBAL,,True,Senior,DevOps,Fintech,https://n26.com/en-eu/careers,50377000,1793870408
-ICEYE,"['Go', 'Python', 'Kubernetes', 'Terraform', 'Istio', 'Vault', 'OpenTelemetry']",GLOBAL,,False,Senior,DevOps,SpaceTech,https://jobs.ashbyhq.com/iceye/cf6ba0e9-a750-4ee7-9b0a-8cb519cb7c39,50376253,1793864144
-"COi Rubber Products, Inc.",[],US_ONLY,,False,Mid,Other,Industrial Manufacturing,,50377145,1793871445
-Furtim Modus,"['Java', 'Aeron', 'Artio', 'Agrona', 'Hydra']",ONSITE,150000.0,False,Mid,Backend,Fintech,https://www.furtimmodus.com/software-engineer,50372966,1793835539
-Matcha.fm,"['Python', 'Node.js']",GLOBAL,,False,Senior,Fullstack,SaaS,https://matcha.fm/apply/fse,50369728,1793817529
-Oscilar.com,"['Java', 'JavaScript', 'SQL']",UNKNOWN,,False,Senior,Backend,Fintech,https://jobs.ashbyhq.com/oscilar?utm_source=HackerNews,50369581,1793816882
-Kaida,['AI'],UNKNOWN,,False,Senior,Frontend,AI,,50370710,1793822366
-,[],GLOBAL,750000.0,False,Mid,Fullstack,Fintech,,50373706,1793840783
-SentiLink,"['Python', 'Go', 'Rust', 'Scala', 'PostgreSQL', 'Snowflake', 'Kafka', 'Redis', 'Terraform', 'Kubernetes', 'XGBoost', 'PyTorch']",GLOBAL,,False,Senior,Backend,Fintech,https://jobs.ashbyhq.com/sentilink?utm_source=hacker_news,50370932,1793823622
-Machine Age,[],GLOBAL,,False,Senior,Other,Robotics,,50393239,1793977687
-NetBird,"['Go', 'WireGuard']",GLOBAL,,False,Senior,Backend,Cybersecurity,https://netbird.io/careers,50392398,1793973732
-Zefr,"['CI/CD', 'Observability']",ONSITE,115000.0,False,Mid,DevOps,Marketing Tech,https://zefr.com,50386884,1793927253
-Piramidal,[],ONSITE,250000.0,False,Senior,Backend,Healthtech,https://grnh.se/uwaqx1xc9us,50384764,1793914472
-"iCallidus, Inc.","['AI', 'Azure', 'Microsoft Intune']",US_ONLY,145000.0,False,Mid,DevOps,Government IT,https://devitjobs.com/jobs/iCallidus-Azure-Intune-Engineer,50389352,1793951100
-,"['React', 'Next.js', 'TypeScript', 'Node.js', 'Python', 'PostgreSQL', 'MongoDB']",UNKNOWN,,False,Mid,Fullstack,Other,,50388471,1793941889
-,"['React', 'Next.js', 'TypeScript', 'Node.js', 'Python', 'PostgreSQL', 'MongoDB', 'Docker', 'LLM']",GLOBAL,,False,Mid,Fullstack,,,50382899,1793904894
-,[],ONSITE,,False,Mid,Other,Healthtech,https://docs.google.com/document/d/1KQbZwdXM0luk4z-cRHPG7oXY90F9Kf0G/edit?usp=sharing&ouid=108916183801110194164&rtpof=true&sd=true,50387346,1793931821
-Sortrace,"['Python', 'PyTorch', 'TensorFlow', 'TypeScript', 'React', 'Tailwind', 'Git']",GLOBAL,,False,Mid,Other,Cleantech,https://sortrace.com,50384008,1793910323
-Odette Technologies,['Python'],UNKNOWN,,False,Senior,ML/AI,Defense,https://odettetechnologies.com,50385049,1793915855
-Nirvana Robotics,[],ONSITE,260000.0,False,Senior,Other,Robotics,https://app.niuro.io/source/H4yYHesP?ref=ps_EBRp88zU7jcdRZm8VJc8s6Wt_yVsmnoS1d4y2CMGR1k&utm_source=hacker-news&utm_medium=job-board&utm_campaign=mechanical-engineer-newyork-onsite&utm_content=hn-whoishiring-202611,50383984,1793910224
-BCDRPulse,[],GLOBAL,,False,Senior,Other,SaaS,https://bcdrpulse.com,50402383,1794035822
-,"['React', 'Vue', 'Next.js', 'Nuxt.js', 'TypeScript', 'SCSS', 'CSS3', 'Tailwind CSS', 'Redux', 'Zustand']",UNKNOWN,,False,Senior,Frontend,,,50403646,1794051358
-Prior Labs,"['Python', 'FastAPI', 'React', 'TypeScript', 'Slurm', 'GCP']",ONSITE,,False,Mid,Fullstack,AI/ML,https://priorlabs.ai,50398420,1793998621
-3ive,"['Python', 'TypeScript', 'React', 'AI Agents']",EU_ONLY,,False,Senior,Backend,AI/Engineering,,50398466,1793998870
-Sparcle,[],UNKNOWN,,False,Mid,Other,AI,,50398375,1793998418
-BuildQ,"['Rails', 'Python', 'React', 'TypeScript', 'Postgres', 'AWS']",UNKNOWN,140000.0,False,Senior,Fullstack,Fintech,https://buildq.ai/careers/founding-engineer,50396245,1793989582
-Epsilon,[],ONSITE,150000.0,False,Lead,Backend,,https://careers.publicisgroupe.com/epsilon/jobs/151072?lang=en-us,50441512,1794323517
-LiveKit,"['VoiceAI', 'webRTC']",UNKNOWN,,False,Mid,Other,SaaS,https://jobs.ashbyhq.com/livekit/63cec43b-4627-4494-b70d-cb7f8041a4b1?utm_source=1bpyr8q375,50433727,1794266106
-Tecla IO,[],GLOBAL,,False,Mid,Other,SaaS,,50427828,1794241832
-AetherGrid,[],GLOBAL,,False,Senior,Other,AI,,50423766,1794220709
-Sunsave,[],ONSITE,,False,Senior,Fullstack,Renewable Energy,,50427924,1794242173
-Polymath,"['TypeScript', 'React', 'Python', 'FastAPI', 'AWS', 'GCP', 'Terraform', 'CloudFormation', 'Kubernetes', 'ECS', 'Auth0', 'Stripe']",ONSITE,160000.0,False,Senior,Fullstack,Manufacturing,https://polymathmade.com,50432950,1794262059
-OpenTrain AI,"['Python', 'Java', 'Node.js', 'Go', 'Rust', 'TypeScript', 'C++']",US_ONLY,,False,Mid,Backend,AI/ML,,50420399,1794192487
-Seal (YC S20),[],ONSITE,,False,Mid,Fullstack,Healthtech,https://docs.google.com/forms/d/e/1FAIpQLSfcS1I3eaCac9aV7F3ntA_vXPWoz0DIzraqvRCTPRiPV3Qjww/viewform,50424162,1794223892
-Collabify,"['TypeScript', 'React', 'Next.js', 'Node.js', 'PostgreSQL']",GLOBAL,42000.0,False,Senior,Fullstack,SaaS,https://forms.gle/yJAabKvLKtJmfz21A,50428062,1794242780
-Amodo Design,[],ONSITE,,False,Lead,DevOps,Hardware,https://amododesign.com/career/compute-infrastructure-lead/,50426542,1794236334
-Stealth Health-Tech Startup,"['TypeScript', 'Next.js', 'AWS', 'Lambda', 'Aurora Postgres', 'SQS', 'Step Functions', 'CDK']",ONSITE,,False,Senior,Backend,Healthtech,https://forms.gle/N9U7zkz2zaUUtunV7,50429861,1794250431
-,"['TypeScript', 'Node.js', 'Go', 'Python', 'React', 'PostgreSQL', 'MongoDB', 'Redis', 'RabbitMQ', 'BullMQ', 'AWS', 'Docker', 'WebSockets', 'WebRTC', 'GraphQL', 'OpenAI', 'RAG', 'Vector DBs', 'ONNX Runtime', 'Grafana', 'Loki']",GLOBAL,,True,Senior,Backend,AI/Tech,,50430411,1794252285
-,[],GLOBAL,,False,Mid,Other,,,50437037,1794294572
-,"['NVIDIA', 'CUDA', 'ROCm', 'vLLM', 'Triton Inference Server', 'Llama', 'Mistral', 'GitHub Actions', 'GitLab CI', 'ArgoCD', 'Terraform', 'Pulumi', 'AWS', 'GCP', 'Azure']",ONSITE,,False,Mid,DevOps,AI/ML,,50425675,1794232629
-,"['Java', 'Python', 'C++', 'JavaScript', 'Spring Boot', 'Spring MVC', 'Spring Data JPA', 'Hibernate', 'FastAPI', 'PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'AWS', 'Docker', 'Nginx', 'Git', 'GitHub Actions', 'Kafka', 'Spring Security', 'JWT', 'OAuth2', 'Microservices', 'LangChain', 'LangGraph']",GLOBAL,,False,Mid,Backend,,,50454490,1794410470
-Makeshift Software,[],UNKNOWN,,False,Unknown,Other,Foodtech,https://gist.github.com/hjoseph96/50cdaf37cef7de91a84537cdaac1387d,50453290,1794404381
-Quaisr,[],ONSITE,,False,Mid,Other,Scientific Tech,https://quaisr.com/careers/devops-site-reliability-engineer-junior-mid-senior-m-f,50452319,1794397885
-RAIDS AI,"['Python', 'Django', 'FastAPI', 'React', 'TypeScript']",GLOBAL,,False,Senior,Fullstack,AI,https://www.linkedin.com/jobs/view/4483409995/,50451710,1794392224
-Odin,"['GCP', 'GKE', 'Postgres']",UNKNOWN,,False,Senior,DevOps,Construction Tech,https://job-boards.greenhouse.io/odinlabs/jobs/4451905009,50447035,1794348841
-Nevral Forensics Intelligence (NFI),[],GLOBAL,,False,Unknown,Other,Digital Forensics,,50449027,1794363184
-Native,[],UNKNOWN,,False,Mid,Other,SaaS,,50466168,1794486214
-Kroo,[],ONSITE,197500.0,False,Mid,Backend,Construction Tech,https://app.loxo.co/job/MTA5OTQtOXlxejM5ZG9lY3Y2MjF0NQ==,50460238,1794438437
-Landlord,[],GLOBAL,80000.0,False,Mid,ML/AI,Self-storage,,50461075,1794442914
-,"['Python', 'Data Analytics']",UNKNOWN,,False,Mid,Backend,Bioinformatics,,50456889,1794422468
-Foji,"['TypeScript', 'React', 'Node.js']",US_ONLY,110000.0,False,Mid,Fullstack,Healthtech,https://wellfound.com/company/fojisoft/jobs,50460895,1794441827
-Footprint,['Rust'],ONSITE,,False,Mid,Fullstack,Fintech,,50456061,1794418499
-Confidential Healthcare AI Startup,"['React', 'TypeScript', 'Python', 'FastAPI', 'Django']",ONSITE,180000.0,False,Senior,Fullstack,Healthtech,,50484305,1794581269
-Bechtel,[],GLOBAL,145000.0,False,Mid,Other,Construction,https://bechtel.jobs.hr.cloud.sap/job-invite/300797/,50483905,1794579707
-Elm AI,[],GLOBAL,,False,Mid,Fullstack,AI,,50481529,1794566615
-CERN,"['Python', 'PyTorch', 'TensorFlow', 'JAX', 'scikit-learn']",UNKNOWN,,False,Mid,ML/AI,Healthtech,,50480454,1794560678
-,"['React', 'TypeScript', 'Python', 'Kotlin', 'Spring Boot', 'GraphQL', 'FastAPI', 'Snowflake', 'C++']",UNKNOWN,,False,Senior,Fullstack,Fintech,,50479091,1794550646
-,[],GLOBAL,,False,Unknown,Other,,,50479794,1794556016
-Genentech,"['Python', 'PyTorch']",ONSITE,,False,Intern,Data,Healthcare,https://go.gene.com/PDD-SSF-DigitalAI-Intern,50477398,1794537451
-Alternative Payments,"['Go', 'TypeScript', 'Python', 'Postgres']",UNKNOWN,,False,Senior,Fullstack,Fintech,https://jobs.ashbyhq.com/alternativepayments/76a7a829-d08d-4a0f-9a88-7d471a5a1e49,50474550,1794518927
-,"['Next.js', 'TypeScript', 'Node.js', 'NestJS', 'Shopify', 'AI', 'WebGL', 'Three.js', 'GSAP']",GLOBAL,,False,Senior,Fullstack,SaaS,,50495944,1794653431
-Common Prefix,"['Rust', 'Go', 'TypeScript']",UNKNOWN,,False,Senior,Backend,Crypto,,50488627,1794598677
-Bonfire Analytics,"['Python', 'SQL', 'AI']",ONSITE,140000.0,False,Staff,Data,Healthtech,,50487397,1794593359
-Brain,"['Python', 'ML/AI']",ONSITE,175000.0,False,Mid,ML/AI,AI,https://www.linkedin.com/jobs/view/4488617935/,50487782,1794594864
-,"['Python', 'SQL']",US_ONLY,100000.0,False,Mid,Other,SaaS,,50500910,1794691040
-,[],ONSITE,,False,Mid,Other,Events,https://idealjob.app/jobs/outgoing/1?utm_source=hackernews&utm_campaign=whoishiring,50518905,1794844175
-,"['CSS', 'Tailwind', 'Bootstrap', 'HTML', 'HTMX', 'JS', 'Go', 'Python', 'Postgres', 'GraphQL', 'Supabase', 'GCP', 'Azure', 'AWS', 'Monolith', 'SPA', 'JWT']",UNKNOWN,,False,Senior,Fullstack,Fintech,,50508598,1794762707
-,"['Swift', 'Kotlin', 'TypeScript', 'Python', 'React', 'Next.js', 'Node.js', 'NestJS', 'Redis', 'YOLO', 'Core ML', 'TensorFlow Lite']",UNKNOWN,,False,Senior,Fullstack,Fintech,https://sobabear.com/career,50725362,1796188973
-,"['Go', 'Python', 'FastAPI', 'TypeScript', 'Node.js', 'React', 'Next.js', 'PostgreSQL', 'Redis', 'AWS', 'Terraform', 'Docker', 'Kubernetes', 'Supabase', 'OpenAI API', 'n8n', 'Make.com', 'Zapier']",UNKNOWN,,False,Mid,Backend,,,50725050,1796185941
-WorkWhile,"['Python', 'Postgres', 'GCP', 'React', 'React Native']",ONSITE,200000.0,False,Senior,Fullstack,HRTech,https://jobs.ashbyhq.com/workwhilejobs?departmentId=065f00c2-5d4c-44b4-8197-69b6ac7e7d53&utm_source=Zwk73d1EJQ,50724853,1796184227
-MONUMENTAL,[],ONSITE,,False,Senior,Other,Robotics,,50724935,1796184993
-Quiet Computing,[],ONSITE,,False,Mid,Other,Mobile,,50725019,1796185681
-Robo OI,"['Python', 'MATLAB', 'R']",GLOBAL,,False,Intern,Other,Biotech,https://robooi.bio/careers,50723980,1796176283
-Artefact,[],GLOBAL,,False,Mid,Other,Tech Consulting,,50723695,1796173990
-StarBox,[],ONSITE,,False,Junior,Other,Construction,,50724173,1796177962
-Sluicebox,"['Python', 'Postgres', 'TypeScript', 'React', 'Kubernetes', 'AWS']",US_ONLY,,False,Senior,Backend,Manufacturing,https://sluicebox.ai/careers/senior-ai-product-engineer,50722965,1796169499
-Covenant Biosciences,"['Machine Learning', 'Physics-based Modeling', 'Molecular Dynamics', 'Generative Chemistry', 'Protein Design', 'Drug Discovery']",US_ONLY,,False,Senior,ML/AI,Biotech,https://thecovenant.bio,50724170,1796177947
-Hand,"['Linux', 'VM', 'Networking']",ONSITE,,False,Senior,DevOps,Cloud,,50723179,1796170643
-,['Golang'],UNKNOWN,,False,Senior,Backend,,,50724367,1796179667
-ML6,"['Python', 'TensorFlow', 'PyTorch', 'GCP', 'AWS', 'Azure']",ONSITE,,False,Senior,ML/AI,AI/ML,,50722054,1796164598
-Grist Labs,"['TypeScript', 'Node.js', 'Python', 'SQL']",UNKNOWN,110000.0,False,Mid,Fullstack,SaaS,https://www.getgrist.com/job-software-engineer/,50716993,1796142307
-Radar Labs,"['Rust', 'TypeScript', 'Python', 'Scala', 'Terraform']",GLOBAL,,False,Mid,Fullstack,Tech,,50721824,1796163392
-Prophet Town LLC,"['Python', 'ML/AI']",GLOBAL,200000.0,False,Senior,ML/AI,Tech Agency,,50723126,1796170300
-AUREVIA,[],GLOBAL,,False,Mid,Other,AI,,50724032,1796176745
-CX2,"['DSP', 'Embedded C', 'FPGA', 'GPU']",ONSITE,165000.0,False,Senior,Other,Defense,https://jobs.lever.co/cx2/54e50140-ec8b-4e1d-913d-f3e7d4745a0b,50723336,1796171724
-Microcom Group,"['Python', 'SQL', 'PostgreSQL', 'pgvector']",UNKNOWN,,False,Mid,Backend,IT Services,,50723810,1796174753
-Clio,[],US_ONLY,,False,Senior,Other,Legaltech,https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Remote---USA/Senior-C--Developer_REQ-4797,50721944,1796163972
-PostHog,"['Python', 'Go', 'Kubernetes', 'Docker']",GLOBAL,,False,Mid,Other,SaaS,https://posthog.com/careers,50720459,1796156225
-Uncountable,[],ONSITE,140000.0,False,Mid,Fullstack,SaaS,https://www.uncountable.com/hiring/hn,50720042,1796154425
-Peregrine,[],ONSITE,,False,Senior,Other,AI/ML,https://grnh.se/h4368vl55us,50721870,1796163607
-SwingVision,"['Python', 'PyTorch', 'TensorFlow', 'OpenCV']",ONSITE,,False,Mid,ML/AI,Sports Tech,,50719309,1796151328
-,[],UNKNOWN,,False,Unknown,Other,,,50724790,1796183588
-Beacon AI,[],GLOBAL,,False,Senior,Mobile,Aerospace/Defense,https://beaconai.co/careers,50718089,1796146529
-SAF Group,"['TypeScript', 'Next.js', 'React', 'Prisma', 'PostgreSQL']",ONSITE,,False,Mid,Fullstack,Fintech,,50717132,1796142943
-Baton,"['Python', 'ML/AI']",GLOBAL,189000.0,False,Mid,ML/AI,Logistics,https://grnh.se/770pgzv17us,50717667,1796145015
-TrueBiz,"['Python', 'ML/AI']",GLOBAL,195000.0,False,Senior,ML/AI,Fintech,https://www.ycombinator.com/companies/truebiz/jobs/5bRPy5C-senior-applied-scientist,50717876,1796145818
-ClearWatt,"['TypeScript', 'React', 'Next.js', 'Python', 'PostgreSQL']",ONSITE,,False,Mid,Product,Automotive,https://clearwatt.co.uk,50717068,1796142678
-Distru,[],GLOBAL,,False,Mid,Other,Cannabis,,50718897,1796149588
-CoVar,"['Python', 'Machine Learning', 'Computer Vision']",ONSITE,,False,Mid,Fullstack,Defense,,50721436,1796161386
-FUTO,[],GLOBAL,,False,Senior,Backend,Decentralized Social,https://careers.futo.tech/jobs/harbor/senior-p2p-media-developer-harbor/,50717623,1796144823
-Hightouch,"['Python', 'Snowflake', 'Databricks', 'LLM']",US_ONLY,180000.0,False,Mid,Backend,SaaS,https://hightouch.com/careers/83b879e6-628e-41b4-a601-191e2dc69a54,50718533,1796148081
-Affitor,"['Python', 'JavaScript']",GLOBAL,,False,Intern,Other,Marketing Tech,https://affitor.com/careers/engineer-intern?utm_source=hn,50716810,1796141522
-Klara Systems,"['FreeBSD', 'OpenZFS', 'Unix']",UNKNOWN,,False,Senior,Other,Storage,,50717496,1796144371
-Thinkwell,"['Python', 'JavaScript', 'TypeScript', 'React', 'Node.js', 'Databases', 'APIs']",US_ONLY,,False,Mid,Other,AI Consulting,https://tally.so/r,50717205,1796143181
-We The Flywheel,[],GLOBAL,,False,Mid,Other,Tech,https://wetheflywheel.com/en/careers/agentic-qa-engineer/?utm_source=hackernews&utm_medium=whoishiring&utm_campaign=hn-2026-12,50716636,1796140973
-Dexa,[],ONSITE,100000.0,False,Senior,Other,Aerospace,https://www.linkedin.com/jobs/view/4491162732/,50716829,1796141577
-Prowork,"['AWS', 'Temporal']",ONSITE,,False,Senior,DevOps,Fintech,https://jobs.ashbyhq.com/prowork.ai/75141699-0666-4baa-b03f-1f12d5708e05,50716855,1796141663
-Mastra,['TypeScript'],GLOBAL,,False,Mid,Product,AI,https://jobs.ashbyhq.com/mastra/531a3fe8-556f-4b83-bee7-20374f67f980,50717119,1796142907
-Sumble,[],GLOBAL,,False,Mid,Fullstack,Data,https://sumble-inc.workable.com,50717821,1796145646
-Synteq,"['Arista', 'EVPN', 'VXLAN', 'BGP', 'Proxmox', 'Ceph', 'VPS', 'GPU', 'Bare-metal', 'Storage', 'PaaS']",US_ONLY,,False,Junior,Other,Infrastructure,synteq.com/career,50717722,1796145251
-Namespace,[],GLOBAL,,False,Mid,Other,SaaS,https://namespace.so/careers,50718432,1796147686
-Checkly,"['OpenTelemetry', 'Playwright']",UNKNOWN,,False,Senior,Product,SaaS,https://jobs.ashbyhq.com/checkly?utm_source=hn,50717885,1796145844
-Mesmer,[],ONSITE,,True,Senior,Other,SaaS,https://www.ycombinator.com/companies/mesmer/jobs/YaeucRb-founding-engineer,50716965,1796142187
-Shepherd,[],GLOBAL,,False,Senior,Fullstack,Insurance,,50716634,1796140969
-PlantingSpace,[],UNKNOWN,,False,Mid,Backend,Fintech,https://planting.space/joinus/,50717107,1796142873
-Brokurz,"['Next.js', 'TypeScript', 'PostgreSQL']",US_ONLY,,False,Senior,Fullstack,PropTech,,50717528,1796144489
-Tasig,['Python'],US_ONLY,,False,Senior,Backend,Fintech,,50716612,1796140920
-Applied Physics Laboratory University of Washington,"['C', 'C++']",ONSITE,,False,Mid,Other,Marine,https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1,50718667,1796148614
-Leny,"['Python', 'React']",ONSITE,,False,Senior,Fullstack,Fintech,https://leny.com/careers,50723260,1796171235
-Provectus,"['Python', 'TypeScript', 'AWS']",ONSITE,215000.0,False,Senior,Backend,Fintech,,50717006,1796142356
-Pond AI,"['TypeScript', 'Python']",ONSITE,,False,Senior,Fullstack,AI,https://joinpond.ai,50717643,1796144940
-Coveo,"['Python', 'HuggingFace', 'Pandas', 'Polars', 'MLFlow']",UNKNOWN,,False,Senior,ML/AI,SaaS,https://grnh.se/288mdz8m2us,50716639,1796140976
-Lyra,"['Python', 'React', 'Node.js']",US_ONLY,,False,Mid,Fullstack,SpaceTech,,50718427,1796147668
-qSpark,[],GLOBAL,,False,Mid,DevOps,Fintech,https://qspark.co/,50721524,1796161707
-,[],UNKNOWN,,False,Mid,Other,EventTech,https://idealjob.app/jobs/outgoing/1?utm_source=hackernews&utm_campaign=whoishiringdecember,50721228,1796160375
-InterviewSparrow,"['React', 'Node.js', 'MongoDB', 'Express', 'LangChain']",UNKNOWN,,False,Staff,Fullstack,Recruiting Tech,https://interviewsparrow.ai/careers/staff-software-engineer?utm_source=hackernews&utm_medium=job,50719210,1796150852
-BREAKFAST Studio,"['Python', 'Bash', 'C', 'AWS', 'Linux']",GLOBAL,185000.0,False,Senior,Backend,Arttech,https://theartistbreakfast.com,50716799,1796141499
-Kernal AI,['Python'],US_ONLY,,False,Mid,Backend,AI,,50716988,1796142267
-Polaron,"['Python', 'Machine Learning', 'Data Processing']",ONSITE,,False,Senior,Backend,Materials Science,https://polaron.ai/careers,50716990,1796142289
-Enthought,"['Python', 'AI']",ONSITE,,False,Senior,DevOps,Scientific Software,https://careers.enthought.com/jobs/senior-infrastructure-engineer-2?utm_source=hackernews,50717287,1796143514
-Eagle,[],ONSITE,,False,Staff,Other,Infrastructure,https://www.eagleeng.com/#careers,50720867,1796158371
-Furnace Direct,[],ONSITE,,False,Mid,Other,HVAC,https://hiring.furnace.direct/automation-engineer,50716976,1796142226
-WireScreen,"['Python', 'Django', 'Machine Learning', 'LLM']",GLOBAL,202000.0,False,Senior,Backend,Security,,50716658,1796141017
-,"['C#', '.NET', 'TypeScript', 'React', 'PostgreSQL', 'Linux', 'AI-assisted development']",UNKNOWN,,False,Mid,Fullstack,SaaS,,50722404,1796166761
-Pensa,"['AI', 'ML']",ONSITE,,False,Senior,ML/AI,Aerospace,,50716680,1796141092
-One Digital Solution,"['Next.js', 'React', 'React Native', 'TypeScript', 'Node.js', 'Supabase', 'PostgreSQL', 'WordPress', 'OpenAI']",UNKNOWN,,False,Mid,Fullstack,SaaS,,50723353,1796171813
-Mary & Pip,"['Node.js', 'React Native', 'AWS', 'Postgres', 'Plaid', 'Alpaca', 'Clerk']",US_ONLY,,False,Mid,Fullstack,Fintech,https://maryandpip.com/careers/full-stack-engineer,50722370,1796166540
-Newtyn Management,"['Python', 'TypeScript']",ONSITE,200000.0,False,Senior,ML/AI,Fintech,https://www.linkedin.com/jobs/view/4496615516/,50717457,1796144177
-Qualcomm,"['C', 'C++', 'Rust']",UNKNOWN,,False,Junior,Backend,Semiconductors,https://qualcomm.wd12.myworkday.com/,50716653,1796141007
-The Smyth Group,"['React', 'Redux', 'TypeScript', 'Node.js', 'Express', 'AWS', 'Lambda', 'API Gateway', 'SQS', 'SNS', 'DynamoDB', 'Cognito', 'PostgreSQL', 'GitHub Actions']",US_ONLY,165000.0,False,Senior,Fullstack,Healthtech,https://hire.thesmythgroup.com/careers/sr-fullstack-software-engineer,50718246,1796147073
-Starbridge,"['React', 'TypeScript', 'Python']",ONSITE,,False,Senior,Fullstack,AI,https://starbridge.ai/,50716888,1796141817
-"Fairstone Bank, N.A.","['Kubernetes', 'Terraform', 'CI/CD']",GLOBAL,200000.0,False,Senior,DevOps,Fintech,https://fairstonebank.us/en/careers/devops-sre.html,50717072,1796142688
-DuckDuckGo,[],GLOBAL,,False,Senior,Other,Internet,https://jobs.ashbyhq.com/duck-duck-go/12b7b49c-ee06-4d70-8504-657343ebe4d0?utm_source=1DKZJgG9d9,50720036,1796154396
-Sidekick Labs,[],US_ONLY,170000.0,False,Senior,Product,Cybersecurity,,50718784,1796149120
-Bit Complete,[],UNKNOWN,,False,Senior,Other,SaaS,https://hiringloop.net/jobs/bitcomplete/engineering-manager-2c666201ed33?src=hackernews,50717033,1796142499
-,"['Agents', 'RAG', 'Knowledge Graphs', 'LLMs', 'TypeScript', 'React']",UNKNOWN,,False,Senior,ML/AI,AI/ML,,50717524,1796144474
-Middesk,[],UNKNOWN,,False,Mid,Other,Fintech,,50719566,1796152352
-Pagyz,"['React', 'TypeScript', 'Supabase', 'Postgres', 'pgvector', 'edge functions', 'GROBID', 'OpenAlex', 'Crossref', 'LLM']",ONSITE,,False,Senior,Fullstack,SaaS,https://pagyz.com/join-team,50716875,1796141763
-Paramark,[],US_ONLY,199000.0,False,Mid,ML/AI,MarketingTech,,50718847,1796149347
-,['Python'],US_ONLY,,False,Mid,Backend,Consulting,,50722686,1796168062
-Plainwork Studio,"['React', 'JavaScript', 'Vite', 'Node.js', 'REST APIs', 'Claude API', 'OpenAI', 'Redis', 'Vercel', 'GitHub', 'MapLibre', 'AI integration', 'multilingual applications']",GLOBAL,,False,Senior,Fullstack,SaaS,https://www.plainwork.website/,50717278,1796143480
-,[],EU_ONLY,120000.0,False,Senior,Other,SaaS,https://pastebin.com/KkmCaebJ,50720857,1796158301
-,"['Python', 'Rust', 'SQL', 'PyTorch', 'Anthropic/OpenAI APIs', 'MCP', 'open-weight LLMs', 'Postgres', 'Kafka', 'Spark', 'Databricks', 'Airflow', 'Prefect', 'FastAPI', 'Docker', 'Kubernetes', 'Terraform', 'Pulumi', 'Azure', 'GCP']",UNKNOWN,,False,Senior,Data,AI,,50718717,1796148826
-,"['Java', 'Python', 'AWS', 'Kafka', 'PostgreSQL', 'Docker', 'Kubernetes', 'Terraform', 'RAG Architecture', 'AI Agents', 'llamaindex', 'langchain', 'langgraph']",GLOBAL,,False,Senior,Backend,,,50716744,1796141320
-Literal Labs,[],EU_ONLY,,False,Mid,Fullstack,AI,https://www.literal-labs.ai/careers/,50743008,1796289592
-Odoo,"['Python', 'JavaScript']",UNKNOWN,,True,Mid,Fullstack,SaaS,https://www.odoo.com/r/hgt,50742971,1796289334
-LINKIT,"['Kubernetes', 'IaC', 'GitOps']",ONSITE,,False,Mid,DevOps,IT Services,https://careers.linkit.nl/o/platform-engineer,50742494,1796286036
-Artificial Analysis,"['Typescript', 'Node.js', 'React', 'Python']",ONSITE,,False,Mid,Fullstack,AI,,50738834,1796257495
-StaysUp,"['Go', 'TypeScript', 'React']",UNKNOWN,,False,Mid,Fullstack,AI,https://staysup.io/apply,50742258,1796284472
-Phaselaw,[],GLOBAL,,False,Mid,Other,LegalTech,https://jobs.ashbyhq.com/Pear-VC/fc578cd2-471b-4ca8-82ab-0d1822ff36cc?departmentId=f9f1244a-95a6-481d-bfd2-699a6552f43f,50741856,1796281545
-Tether,['Node.js'],GLOBAL,,False,Senior,Backend,Crypto,https://careers.tether.io/o/senior-nodejs-software-engineer-holepunch-100-remote-worldwide,50718487,1796147904
-Artificial Analysis,"['TypeScript', 'React', 'Next.js', 'Node.js', 'Python']",ONSITE,,False,Senior,Fullstack,AI/ML,https://artificialanalysis.ai,50740289,1796267935
-Cribl,[],US_ONLY,,False,Staff,ML/AI,SaaS,,50740610,1796270724
-Thunder Compute,['C++'],ONSITE,287500.0,True,Senior,Backend,Cloud,https://jobs.ashbyhq.com/thundercompute/2efae53b-817c-43e7-9da3-72694813f608,50732431,1796232691
-Opendoor,"['Ruby on Rails', 'Go', 'Python']",ONSITE,,False,Mid,Backend,Real Estate,,50740032,1796265961
-Pump Up,['n8n'],UNKNOWN,,False,Mid,Other,SaaS,,50739801,1796263934
-Axelar,"['Rust', 'Go', 'TypeScript']",UNKNOWN,,False,Senior,Backend,Crypto,,50728350,1796215441
-Runway,[],GLOBAL,,False,Mid,Other,AI,,50734057,1796238200
-Charge Robotics,[],ONSITE,,False,Mid,Other,Renewable Energy,https://jobs.ashbyhq.com/charge-robotics,50735055,1796241624
-Bantor,[],ONSITE,,False,Senior,Fullstack,Healthtech,,50735147,1796241936
-Tutor Intelligence,[],ONSITE,,False,Unknown,Other,Robotics/Manufacturing,https://tutorintelligence.com/jobs/8038158d-8875-4dbd-a2b1-d7bec224a82b,50739298,1796260755
-Channable,[],ONSITE,,False,Unknown,Other,SaaS,https://jobs.channable.com/o/senior-engineering-manager-core,50727317,1796206635
-Scripbox,"['Elixir', 'Ruby']",ONSITE,,False,Mid,Backend,Fintech,https://scripbox.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b001248e13fd?from=all&utm_source=hackernews&utm_medium=job_board,50739101,1796259432
-Relativity Space,"['React', 'Go', 'Postgres']",ONSITE,,False,Unknown,Fullstack,Aerospace,https://www.relativityspace.com/jobs?gh_jid=8949325002,50737828,1796252498
-CLASSIC.COM,"['TypeScript', 'Node.js', 'Elixir', 'Phoenix', 'GraphQL']",US_ONLY,,False,Mid,Fullstack,Automotive,https://www.classic.com,50737149,1796249482
-Stellar Science,"['AI/ML', 'Computer Vision', 'Image Processing', 'High Performance Computing', 'Computer-Aided Design']",ONSITE,,False,Senior,Other,Scientific Software,https://www.stellarscience.com,50736914,1796248584
-46elks,"['Linux', 'API', 'SMS', 'Voice', 'AI']",ONSITE,,False,Mid,DevOps,Telecom,https://46elks.se/jobb/drifttekniker,50735329,1796242501
-Scorecard,"['TypeScript', 'Node.js']",ONSITE,,False,Senior,Backend,AI/ML,https://www.scorecard.io/careers/software-engineer,50734973,1796241331
-Springshare,"['Python', 'Docker', 'Podman', 'Linux', 'AWS']",GLOBAL,,False,Mid,ML/AI,SaaS,,50737649,1796251702
-Buildforce,['Typescript'],ONSITE,,False,Mid,Fullstack,Construction Tech,,50737380,1796250550
-NX1 Capital,[],ONSITE,215000.0,False,Senior,ML/AI,Finance,,50737644,1796251685
-Rho,[],ONSITE,220000.0,False,Senior,Fullstack,Fintech,https://jobs.ashbyhq.com/rho/6a9e17f7-7239-44f8-afc0-3988a237d8d4?utm_source=1kod3ZGGpq,50734347,1796239108
-"XENOPS Manufacturing Technologies, Inc.",[],ONSITE,,False,Senior,Fullstack,Manufacturing,,50739384,1796261371
-OpenRent,"['Python', 'Django', 'React', 'Node.js']",ONSITE,110000.0,False,Senior,Fullstack,Property Tech,https://www.openrent.co.uk/jobs,50726705,1796200928
-Proofline,"['Rust', 'Terraform', 'Kubernetes', 'AWS', 'Google Cloud', 'Python', 'TypeScript']",GLOBAL,,False,Senior,Backend,SaaS,,50730705,1796226614
-Perpetual Automata,"['ML', 'AI', 'Graph Neural Networks', 'MLOps', 'Linux', 'macOS', 'Security', 'Compliance']",ONSITE,300000.0,False,Mid,Other,AI Research,https://perpetualautomata.com/careers,50718260,1796147118
-AREO,"['Ruby', 'Rails']",EU_ONLY,,False,Senior,Backend,SaaS,,50736551,1796247090
-FutureSearch,[],GLOBAL,,False,Senior,ML/AI,AI,https://futuresearch.ai/careers/,50734886,1796241071
-via-agentic.io,"['Python', 'TypeScript', 'n8n']",ONSITE,190000.0,False,Senior,Backend,Real Estate Tech,https://via-agentic.io,50740373,1796268664
-Grafana Labs,"['Golang', 'Typescript', 'Kubernetes']",US_ONLY,,False,Senior,Fullstack,SaaS,https://job-boards.greenhouse.io/grafanalabs/jobs/6226999004,50726835,1796202168
-Rangeview,['Linux'],ONSITE,115000.0,False,Junior,DevOps,Manufacturing,https://grnh.se/8z0r0j1g9us,50734621,1796240077
-Relevant Healthcare,"['Rails', 'Typescript', 'Go', 'React', 'GraphQL', 'd3']",US_ONLY,,False,Senior,Fullstack,Healthcare,https://relevant.healthcare/jobs/,50732638,1796233526
-ArtCraft,[],GLOBAL,227500.0,False,Senior,Backend,Tech,https://getartcraft.com,50741134,1796275838
-,"['C#', '.NET', 'LLM API']",GLOBAL,110000.0,False,Senior,Backend,Healthtech,,50725637,1796191211
-Desana,['Python'],UNKNOWN,,False,Mid,Backend,Real Estate Tech,https://desana.notion.site/Intermediate-Software-Developer-Business-Ops-Automation-429db9ccf63f8011b7f0f2ed29aacaee,50726196,1796196193
-Odoo,"['Python', 'JavaScript']",ONSITE,,False,Junior,Backend,SaaS,https://www.odoo.com/r/zbNF,50726907,1796202853
-Seeing Systems,"['OCaml', 'Python', 'TypeScript']",ONSITE,,False,Intern,Fullstack,Robotics,https://www.ycombinator.com/companies/seeing-systems/jobs/pBZFivv-software-engineering-intern,50725947,1796193875
-Immersive Gamebox,"['Astro', 'TypeScript', 'GitHub', 'Cloudflare', 'AWS']",UNKNOWN,,False,Mid,Fullstack,Gaming,https://www.immersivegamebox.com,50731465,1796229193
-SpruceID,[],GLOBAL,,False,Mid,Other,Identity & Access Management,,50735422,1796242813
-Marker Learning,"['TypeScript', 'React', 'Next.js']",US_ONLY,200000.0,False,Senior,Fullstack,Healthtech,,50735998,1796244828
-Autodesk,[],ONSITE,,False,Senior,Other,Software,https://jobs.autodesk.com/careers/job/1443153857731,50737585,1796251429
-,"['Next.js', 'React', 'TypeScript', 'Mapbox', 'H3', 'tRPC', 'GraphQL', 'Prisma', 'PostgreSQL', 'Python', 'FastAPI', 'Strawberry GraphQL', 'BigQuery', 'Apache Beam', 'Dataflow', 'dbt', 'Airflow', 'Google Workflows', 'Batch', 'SQL']",GLOBAL,,False,Senior,Fullstack,Geospatial SaaS,,50732742,1796233983
-Silkline,"['TypeScript', 'React', 'Next.js', 'GraphQL', 'Trigger.dev']",ONSITE,200000.0,False,Senior,Fullstack,Aerospace,https://jobs.gem.com/silkline/am9icG9zdDrLwsEQTKKa02Ut_F9kgz,50735983,1796244750
-Prior Labs,"['Python', 'PyTorch', 'TensorFlow', 'GCP', 'Slurm']",ONSITE,,False,Senior,ML/AI,Healthtech,,50729361,1796221289
-yeet,[],UNKNOWN,,False,Mid,Other,Tech,,50734402,1796239314
-VENNE,"['Python', 'ML/AI']",ONSITE,,False,Senior,Other,Fintech,https://careers.venne.tech/,50734772,1796240641
-Sustaind,[],UNKNOWN,,False,Senior,Product,LegalTech,https://join.com/companies/sustaindde/16980867-senior-product-engineer,50727692,1796209950
-StudyTurtle,[],GLOBAL,,False,Mid,Other,Edutainment,,50729012,1796219482
-Perry Street Software,['Ruby'],GLOBAL,,False,Senior,Backend,Dating / Social,https://www.perrystreet.com/careers,50733390,1796236298
-Virtusan,"['Python', 'FastAPI', 'LangGraph', 'Azure']",EU_ONLY,,False,Senior,ML/AI,Healthtech,,50727185,1796205528
-Trivium China,['AWS'],GLOBAL,,False,Senior,Fullstack,Consulting,,50729251,1796220691
-Baserow,"['Airtable', 'n8n', 'API', 'Database']",EU_ONLY,,False,Mid,Product,SaaS,https://baserow.io/jobs/product-specialist-baserow,50737541,1796251200
-"ClickHouse, Inc.","['ClickHouse', 'Kubernetes', 'Cassandra', 'etcd']",UNKNOWN,,False,Senior,Backend,SaaS,,50733954,1796237806
-,"['TypeScript', 'Python', 'Ruby', 'Go', 'SQL', 'Postgres', 'AWS', 'GCP', 'Kafka', 'Kubernetes', 'React']",US_ONLY,,False,Mid,Backend,AI,,50729097,1796219957
-Ajax,"['React', 'Python']",ONSITE,210000.0,False,Mid,Fullstack,LegalTech,,50729452,1796221768
-Tuneping,[],GLOBAL,,False,Unknown,Other,Musictech,https://tuneping.com,50728622,1796217145
-Pulse,[],US_ONLY,,False,Mid,Other,Fintech,https://faint-sandal-65qf.here.now/,50724841,1796184119
-Tapelark,[],GLOBAL,,False,Unknown,Other,Software,https://tapelark.com,50728576,1796216869
-,"['Python', 'PyTorch', 'Scikit-learn', 'OpenAI API', 'LlamaIndex', 'LangChain', 'RAG', 'AI agents', 'Qdrant', 'YOLO', 'OpenCV', 'FastAPI', 'PostgreSQL', 'Docker', 'AWS', 'TypeScript', 'React', 'GitHub Actions']",GLOBAL,,False,Mid,ML/AI,Tech,,50762690,1796400447
-Intrinio,"['Ruby', '.NET Core', 'Python', 'Vue', 'Postgres', 'Redis', 'Snowflake', 'S3', 'GitHub Actions', 'CircleCI']",US_ONLY,,False,Senior,Fullstack,Fintech,https://intrinio.com,50761026,1796393516
-GovStar,"['Python', 'SQL', 'PostgreSQL', 'Git', 'CI/CD', 'Docker', 'Snowflake', 'Databricks', 'AWS', 'Azure', 'Qlik']",US_ONLY,,False,Senior,Data,Government,,50760453,1796390951
-Enveritas,"['Python', 'PostgreSQL', 'PostGIS', 'Docker', 'AWS', 'Terraform']",GLOBAL,145000.0,False,Mid,Backend,AgriTech,https://enveritas.org/jobs/backend-software-eng/#10d7adef8us,50759755,1796386497
-Axion Lab,[],EU_ONLY,,False,Senior,Fullstack,Sustainability Tech,https://axionlab.notion.site/founding-product-engineer,50757835,1796371621
-CORTEX,"['Distributed Systems', 'AI Infrastructure', 'Model Training', 'Security', 'Maps', 'Graphs', 'Collaborative Documents']",GLOBAL,,False,Staff,Other,Defense Tech,https://www.cortex-labs.ai,50759507,1796384661
-Eureka DevSecOps,[],UNKNOWN,,False,Senior,Other,Security,https://www.eurekadevsecops.com/about/founding-head-of-growth-marketing?utm_source=hackernews&utm_medium=community&utm_campaign=hiring_growth,50758564,1796377034
-Agoda,"['IAM', 'SSO', 'PAM', 'DLP', 'Cloud Security']",ONSITE,,True,Senior,Other,Travel,,50756161,1796355812
-Tilt Rips,[],ONSITE,230000.0,False,Senior,Fullstack,Gaming,https://tiltrips.com,50756745,1796361575
-Nova Credit,"['Node.js', 'React', 'TypeScript', 'Python', 'PostgreSQL', 'AWS']",US_ONLY,,False,Senior,Fullstack,Fintech,https://job-boards.greenhouse.io/novacredit,50753328,1796336573
-Solution Street,"['Java', 'Spring', 'Hibernate', 'Kubernetes', 'Helm', 'C#', '.NET']",US_ONLY,,False,Mid,Fullstack,Consulting,https://solutionstreet.com/join.php,50752398,1796331582
-Somana,"['Security', 'Devices', 'OTA', 'Apps', 'Agent', '3D', 'Robotics', 'Perception', 'RL', 'Manipulation', 'PCB', 'High-speed']",ONSITE,,False,Staff,Other,Robotics,https://jobs.ashbyhq.com/somana.tech,50748914,1796317707
-Zoo,"['C++', 'Rust', 'TypeScript']",US_ONLY,,False,Senior,Fullstack,Hardware,https://zoo.dev/careers,50748231,1796315196
-WorldReplica,"['AWS', 'Terraform', 'Python']",GLOBAL,,False,Senior,Backend,AI,https://www.linkedin.com/jobs/view/4491049806/,50745427,1796304975
-Tandem Health,[],ONSITE,,False,Mid,Other,Healthtech,https://tandemhealth.ai/about/careers,50745014,1796303078
-Watershed,"['Python', 'ML/AI']",ONSITE,,False,Staff,ML/AI,ClimateTech,https://watershed.com/en-GB/careers/04da72b7-staff-software-engineer-ai-product,50744801,1796301901
-,[],UNKNOWN,,False,Unknown,Other,,,50743585,1796293583
-Root Managed Services,[],ONSITE,,False,Senior,Other,Cybersecurity,,50748366,1796315660
-Mokarran Industries,"['Python', 'numpy', 'Gymnasium', 'Stable-Baselines3']",US_ONLY,,False,Mid,ML/AI,Defense,,50753951,1796340210
-SentiLink,"['Python', 'Go', 'Rust', 'Scala', 'PostgreSQL', 'Snowflake', 'Kafka', 'Redis', 'Terraform', 'Kubernetes', 'XGBoost', 'PyTorch']",GLOBAL,,False,Senior,Fullstack,Fintech,https://jobs.ashbyhq.com/sentilink?utm_source=hacker_news,50749969,1796321357
-ARiA,"['Linux', 'HPC', 'Kubernetes', 'RKE2', 'GitLab', 'GPU', 'High-performance storage', 'Networking']",ONSITE,128000.0,False,Senior,DevOps,Scientific Research,,50750609,1796323889
-Fortech,['Python'],UNKNOWN,,False,Senior,Fullstack,Construction Tech,,50756603,1796359980
-UW Medicine IT Services,"['BGP', 'OSPF', 'Firewalls', 'VPN', 'Data Center Switching', 'Load Balancers', 'Palo Alto', 'Check Point', 'Juniper']",US_ONLY,158730.0,False,Senior,Other,Healthcare,https://uw.wd5.myworkdayjobs.com/uwhires/job/seattle-wa/network-engineer-3_req-0000138757-1,50751766,1796328927
-Topcalls,[],UNKNOWN,,False,Mid,Other,SaaS,,50748941,1796317779
-ChainSecurity,[],UNKNOWN,,True,Intern,Other,Crypto,https://chainsecurity.com/,50746669,1796309820
-Taskade,[],GLOBAL,,False,Mid,Other,SaaS,https://www.taskade.com/jobs/ai-forward-deployed-engineer,50746187,1796307994
-FAVSTAR TECH,['ML'],UNKNOWN,,False,Junior,Fullstack,,,50753656,1796338433
-Kadoa,['Python'],GLOBAL,,False,Mid,Backend,Fintech,https://www.kadoa.com/careers/web-scraping-engineer,50744204,1796297861
-Evenstamp,"['Rust', 'TypeScript', 'Next.js', 'SQLite', 'eBPF', 'WebGPU', 'WASM', 'Axum']",UNKNOWN,,False,Mid,Backend,Cybersecurity,,50743521,1796293068
-DocsDocs Technologies,"['TypeScript', 'Node.js', 'PostgreSQL']",UNKNOWN,41600.0,False,Mid,Backend,Healthtech,https://docs-docs.com,50769237,1796434614
-Oscilar.com,['Java'],UNKNOWN,,False,Senior,Backend,Fintech,https://jobs.ashbyhq.com/oscilar?utm_source=HackerNews,50763415,1796403256
-LettrLabs,[],ONSITE,,False,Senior,Other,Manufacturing,https://job-boards.greenhouse.io/lettrlabs/jobs/4301732009?gh_src=xlw1ad439us,50769124,1796433418
-Braid Technologies,"['AWS', 'CloudFormation', 'VPC', 'VPN', 'Route 53', 'TLS', 'WAF', 'CloudFront', 'FortiGate', 'Java', 'Spring Boot', 'Python']",US_ONLY,122500.0,False,Senior,DevOps,Fintech,https://www.braidfi.com,50766939,1796418765
-AI Sound Lab,"['TypeScript', 'Next.js', 'React', 'Cloudflare Workers', 'Hono', 'PostgreSQL', 'RunPod']",UNKNOWN,36000.0,False,Senior,Fullstack,Musictech,,50785111,1796574702
-REX,[],EU_ONLY,,False,Senior,Backend,Fintech,https://www.rex.de/jobs/senior-platform-engineer,50783625,1796563507
-Sovrano AI,[],UNKNOWN,,False,Senior,Other,AI,https://clera-labs.com/projects/coding-expert-ai-trainer,50779278,1796514517
-Akademeia Technologies,"['React', 'TypeScript', 'Supabase', 'Postgres']",GLOBAL,,False,Senior,Fullstack,Nonprofit Tech,https://akademeiatech.com,50779805,1796519346
-Veridue,[],ONSITE,,False,Senior,ML/AI,Climate Tech,https://veridue-careers.notion.site/AI-Product-Engineer-M-A-London-hybrid-Climate-Tech-42f64f55eb8580338055e345868b2a5c,50800554,1796676961
-Better Stack,"['JavaScript', 'React', 'Node.js']",UNKNOWN,,False,Mid,Fullstack,SaaS,https://betterstack.com/careers/fullstack-engineer,50798280,1796666609
-Coder,[],ONSITE,,False,Unknown,Other,AI,,50798459,1796667452
-LiveKit,"['VoiceAI', 'webRTC']",UNKNOWN,,False,Mid,Backend,SaaS,https://jobs.ashbyhq.com/livekit/63cec43b-4627-4494-b70d-cb7f8041a4b1?utm_source=1bpyr8q375,50798628,1796668215
-Aspire Fiber,[],ONSITE,,False,Mid,Fullstack,Telecom,,50797945,1796664869
-ZYAKU LLC,"['Machine Learning', 'AI', 'Bluetooth', 'Wi-Fi', 'Service Workers', 'Geospatial']",ONSITE,,False,Senior,Other,Media,https://zyaku.com/armenia/careers,50797863,1796664457
-Bitonic,[],ONSITE,,False,Mid,DevOps,Crypto,,50793973,1796643217
-Matcha.fm,[],GLOBAL,,False,Senior,Other,SaaS,https://matcha.fm/apply/fse,50795478,1796652905
-Straitly,[],US_ONLY,,False,Mid,Other,AI/Tech,https://straitly.ai,50791313,1796619701
-buzzabout,[],UNKNOWN,,False,Mid,Backend,SaaS,,50797843,1796664352
-Memorang,[],ONSITE,,False,Staff,Other,EdTech,,50799046,1796670262
-TransCore,"['C#', '.NET', 'Azure', 'Angular', 'TypeScript', 'Kubernetes', 'Prometheus']",GLOBAL,,False,Mid,Fullstack,Mobility,https://recruiting2.ultipro.com/TRA1034TN,50813488,1796759079
-DataSF,"['SQL', 'Python', 'Terraform', 'CI/CD', 'dbt', 'Snowflake']",ONSITE,,False,Mid,Data,Public Sector,https://careers.sf.gov/role/?id=3743990017296046,50812696,1796756009
-Acquill,"['Electron', 'Windows Desktop Automation', 'AI']",UNKNOWN,102500.0,False,Senior,Other,Fintech,https://acquill.com/careers/accounting-product-specialist-cpa,50808083,1796737031
-N26,[],GLOBAL,,False,Senior,DevOps,Fintech,https://n26.com/en-eu/careers,50806211,1796723318
-Serendy,"['React Native', 'Expo', 'Supabase', 'Postgres']",UNKNOWN,,False,Senior,Mobile,Consumer App,,50807781,1796735550
-Stride,"['Python', 'Machine Learning']",ONSITE,,False,Lead,ML/AI,Healthtech,https://apply.workable.com/stride-health-1/j/57210414EC,50807923,1796736262
-Order Editing,[],UNKNOWN,,False,Senior,Fullstack,E-commerce SaaS,,50804501,1796706407
-Mercurius Advisory Services (Maspartner),"['QuickBooks Online', 'Xero', 'NetSuite']",ONSITE,,False,Mid,Other,Accounting,https://maspartner.com/en-us/careers/,50807236,1796732110
-,"['Python', 'Google Workspace']",ONSITE,,False,Mid,Backend,Fintech,,50802916,1796691488
-Kaveronix,"['React', 'Node.js', 'Python', 'Java', '.NET', 'TypeScript']",US_ONLY,,False,Mid,Fullstack,Tech,,50801938,1796684581
-Coders Collective,"['Python', 'TypeScript', 'React', 'PHP', 'Go', 'AI']",UNKNOWN,,False,Senior,Fullstack,Tech Services,,50802703,1796689960
-Sphinx Defense,[],ONSITE,,False,Senior,Backend,Defense Technology,https://grnh.se/z0jox39h8us,50801849,1796683929
-,"['Python', 'TypeScript', 'React', 'Next.js', 'Fastify', 'SQL', 'Stripe', 'GitHub Actions']",UNKNOWN,,False,Senior,Fullstack,Translation/Localization,,50828528,1796849037
-NetBird,['Go'],EU_ONLY,,False,Senior,Backend,Cybersecurity,https://netbird.io/careers,50827860,1796846018
-Turquoise,"['Vue', 'Django', 'HTMX']",US_ONLY,200000.0,False,Senior,Other,Healthtech,,50823862,1796830434
-Machina,[],GLOBAL,400000.0,False,Senior,Other,AI/Engineering,https://machina.how/hiring,50828100,1796846891
-,"['Odoo', 'Python', 'Playwright', 'n8n', 'Flask', 'PostgreSQL', 'Supabase', 'REST APIs', 'Pandas', 'Excel', 'Linux', 'Google Apps Script', 'TypeScript', 'React']",UNKNOWN,,False,Mid,Backend,Fintech,,50826948,1796842441
-Vasona,"['Python', 'React']",ONSITE,225000.0,False,Senior,Fullstack,SaaS,https://hiringcafe.com/work-here/founding-engineer-product-fullstack,50821599,1796817971
-Defense Technology Institute (ETH Zurich),[],ONSITE,,False,Senior,ML/AI,Defense Technology,,50820279,1796806872
-CalibtOS,"['TypeScript', 'React', 'Node.js', 'NestJS', 'PostgreSQL']",UNKNOWN,,False,Mid,Fullstack,Software Consulting,,50824515,1796833135
-TalentGro Global,"['Next.js', 'React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Drizzle', 'Redis', 'AWS', 'Cloudflare', 'Docker', 'GitHub Actions', 'Turborepo', 'Claude Code', 'Anthropic', 'OpenAI APIs']",UNKNOWN,,False,Senior,Fullstack,Edtech,https://talentg.io,50818380,1796790265
-Director Of Coders,[],UNKNOWN,,False,Senior,Other,SaaS,,50814157,1796761943
-iodyne,[],GLOBAL,195000.0,False,Mid,Backend,Hardware,,50817850,1796785084
-Navi AI,[],ONSITE,,False,Senior,Backend,Aerospace/Defense,,50846955,1796949520
-Multifactor,['TypeScript'],ONSITE,,False,Senior,Fullstack,Cybersecurity,,50844602,1796937319
-,[],GLOBAL,750000.0,False,Junior,Other,Fintech,,50843259,1796931943
-Footprint,"['Rust', 'Python', 'Postgres', 'React', 'Typescript']",ONSITE,170000.0,False,Mid,Fullstack,Fintech,https://jobs.ashbyhq.com/footprint?utm_source=q45WkBQbbg,50842596,1796929515
-Taskdesk,"['TypeScript', 'Node.js', 'React', 'Electron', 'Swift', 'Kotlin', 'Linux']",GLOBAL,87000.0,False,Mid,Fullstack,SaaS,,50841946,1796926819
-Lucia Protocol,[],GLOBAL,,False,Unknown,Other,SaaS,,50837783,1796908434
-Pango.ai,[],ONSITE,,True,Mid,Fullstack,E-commerce,,50836431,1796900238
-Alternative Funding Group (AFG),"['Python', 'JavaScript', 'Supabase', 'Vercel', 'AWS', 'OpenAI', 'Claude']",GLOBAL,140000.0,False,Mid,Backend,Fintech,,50838670,1796912885
-MLT Business Consulting,[],GLOBAL,,False,Unknown,Other,Consulting,https://tally.so/r/Z96aMo,50838749,1796913232
-,"['React Native', 'Expo', 'EAS', 'TypeScript', 'React', 'Next.js', 'Tailwind', 'TanStack Query', 'Zod', 'Supabase', 'PostgreSQL', 'Firebase', 'Socket.IO', 'Paystack', 'Vitest', 'Sentry']",UNKNOWN,,False,Senior,Mobile,Fintech,,50835252,1796891182
-Stealth AI agents startup (Brazil),[],UNKNOWN,,False,Mid,Other,AI,https://muse.ai/s/concurso-agentes-de-ia-pagina-publica-xjh6xixixu1z1xar/0819h2sRW-U6cRBFRhU3uwBobY66XxeuLsNFCFBWK_c,50840520,1796920727
-,"['React Native', 'TypeScript', 'Swift', 'Kotlin', 'TanStack Query', 'Zustand', 'GraphQL', 'SQLite', 'Drizzle', 'EAS', 'Fastlane', 'OpenAI', 'Gemini']",GLOBAL,,False,Senior,Mobile,,,50833268,1796874667
-,[],UNKNOWN,,False,Mid,Other,Logistics,,50861456,1797037419
-,"['React', 'Next.js', 'Vue.js', 'Nuxt.js', 'TypeScript', 'Node.js', 'Tailwind CSS', 'SCSS', 'Redux', 'Zustand', 'Vitest', 'CI/CD']",GLOBAL,,False,Senior,Frontend,Gaming,,50856553,1797011603
-Global Development Incubator (GDI),[],GLOBAL,,False,Mid,Other,GovTech,,50858355,1797019002
-,"['Azure', 'SQL Server', 'PostgreSQL', 'Log Analytics (KQL)', 'Application Insights', 'PowerShell', 'Bash', 'Docker', 'Azure DevOps', 'GitHub Actions', 'Linux']",UNKNOWN,,False,Senior,DevOps,SaaS,,50858341,1797018950
-Kaida,[],UNKNOWN,,False,Mid,Other,AI,,50850868,1796983167
-,"['TypeScript', 'Cloudflare Workers', 'Postgres', 'Expo', 'React Native', 'Next.js']",ONSITE,,False,Senior,Fullstack,Social Media,,50854406,1797002945
-SumerSports,[],US_ONLY,185000.0,False,Senior,ML/AI,Sportstech,https://sumersports.com/careers/?jobId=65f3a402-7cba-40ac-aa47-d0e1a447fb1f,50848540,1796962865
-,"['SQL', 'Figma', 'Jira']",GLOBAL,,False,Junior,Product,E-commerce,,50848537,1796962841
-,"['React Native', 'React', 'Node.js']",UNKNOWN,,False,Senior,Fullstack,Fintech,,50849380,1796970474
-,"['React', 'Next.js', 'TypeScript', 'JavaScript', 'Python', 'Flask', 'SQL', 'Cloudflare Workers', 'Cloudflare D1', 'REST APIs']",GLOBAL,,False,Intern,Fullstack,Healthtech,,50865310,1797081087
-Stradem,"['TypeScript', 'React', 'Cloudflare Workers', 'Vitest', 'Playwright']",UNKNOWN,,False,Mid,Fullstack,SaaS,https://stradem.com,50862074,1797043556
-Habi Labs,[],US_ONLY,,False,Junior,Other,AI,https://habi-labs.com/,50880351,1797191463
-AgentHub,[],US_ONLY,,False,Mid,Other,SaaS,,50868109,1797100378
-SpendAi,[],ONSITE,,False,Senior,Other,Fintech,,50899456,1797295605
-InstaSupply,"['Supabase', 'PostgreSQL', 'Stripe', 'React Native', 'Expo']",UNKNOWN,,False,Senior,Backend,E-commerce,https://instasupply.ca,50899659,1797297166
-MANI,[],GLOBAL,,False,Senior,Other,Manufacturing Automation,,50895401,1797276277
-half radiation llc,"['Python', 'TypeScript', 'Next.js', 'PostgreSQL', 'Cloudflare Workers', 'Linux']",GLOBAL,,False,Senior,Other,Fintech,,50893107,1797268157
-Revieve,"['Python', 'Node.js']",GLOBAL,,False,Senior,DevOps,Beautytech,https://www.revieve.com/about/careers,50889573,1797254711
-SalesJack,"['TypeScript', 'React', 'Next.js', 'Node.js', 'PostgreSQL', 'BullMQ']",ONSITE,,False,Senior,Fullstack,SaaS,,50914156,1797389200
-New Lantern,"['Google Cloud', 'Kubernetes', 'Terraform', 'Python', 'Django']",ONSITE,220000.0,True,Senior,Backend,Healthtech,,50911461,1797372331
-Starloom AI,"['Go', 'Temporal']",GLOBAL,,False,Senior,Backend,Fintech,,50905278,1797344652
-,"['Python', 'SQL']",US_ONLY,120000.0,False,Mid,Fullstack,,,50904562,1797341349
-June,"['Spryker', 'PHP', 'TypeScript', 'React', 'AWS Lambda']",ONSITE,,False,Senior,Fullstack,AgriTech,,50906475,1797350186
-aboutGolf,"['C#', '.NET', 'JavaScript', 'TypeScript', 'Azure', 'Unreal Engine', 'Unity', 'Computer Vision', 'AI']",UNKNOWN,,False,Senior,Fullstack,Sports Tech,,50904448,1797340627
-Exponent,"['Ruby on Rails', 'Hotwire', 'PostgreSQL', 'Sidekiq', 'AWS']",UNKNOWN,182500.0,False,Senior,Fullstack,Fintech,https://exponentfi.com/careers,50922007,1797439074
-Ojin,"['TypeScript', 'Go', 'AWS']",EU_ONLY,,False,Staff,Backend,AI,https://ojin.ai,50919474,1797428339
-Osean Labs K.K.,"['Python', 'JavaScript', 'TypeScript', 'Go', 'Rust', 'Java', 'C++']",US_ONLY,,False,Mid,Fullstack,AI/ML,,50916734,1797411262
+company,tech_stack,remote_type,salary_year_usd,visa_sponsorship,experience_level,job_role,company_industry,application_url,hn_id,timestamp,apply_method,company_url
+Oklo,[],US_ONLY,,False,Mid,Backend,Nuclear Energy,,50340584,1793641540,,
+Distru,['AI'],GLOBAL,,False,Mid,Product,Cannabis Tech,,50340600,1793641605,,
+Albs Labs,"['Python', 'PyTorch', 'TensorFlow', 'HuggingFace', 'RLHF', 'ASR', 'TTS', 'LLM', 'Synthetic Data']",ONSITE,,False,Staff,ML/AI,AI,https://albslabs.com/careers,50340560,1793641420,,
+bracehealth,"['AWS', 'Kubernetes', 'React', 'Rust']",GLOBAL,,False,Mid,Fullstack,Healthtech,,50340480,1793641192,,
+Thunder Compute,['C++'],ONSITE,250000.0,True,Senior,Backend,Hardware,https://jobs.ashbyhq.com/thundercompute/2efae53b-817c-43e7-9da3-72694813f608,50340438,1793641045,,
+Mesmer,[],ONSITE,,True,Senior,Other,SaaS,,50340449,1793641095,,
+Helmsted,"['Python', 'ML/AI']",US_ONLY,180000.0,False,Senior,ML/AI,Fintech,https://helmsted.ai/careers/helmsted-founding-ai-engineer.pdf,50340551,1793641405,,
+Voluntas,['Rust'],UNKNOWN,,False,Mid,Backend,Fintech,,50340434,1793641028,,
+Pond AI,"['TypeScript', 'Python']",ONSITE,,False,Senior,Fullstack,AI,https://joinpond.ai,50339881,1793639018,,
+River,"['Elixir', 'GraphQL', 'Python', 'PyTorch', 'XGBoost', 'LLMs', 'React', 'React Native']",GLOBAL,225000.0,False,Staff,Fullstack,Crypto,https://jobs.ashbyhq.com/river?utm_source=Zp9nJyqvd4,50340101,1793639825,,
+Stream,['Go'],GLOBAL,,True,Staff,Backend,Video/Streaming,https://jobs.ashbyhq.com/stream/82b37457-3d54-4f7a-8a0e-ae52c0b67362?utm_source=5rrpvObp3r,50339750,1793638579,,
+Sidekick Labs,[],US_ONLY,200000.0,False,Senior,Product,Cybersecurity,,50340568,1793641466,,
+Peregrine,[],ONSITE,,False,Senior,Other,AI,https://grnh.se/h4368vl55us,50339454,1793637472,,
+Namespace,[],GLOBAL,,False,Mid,Other,SaaS,https://namespace.so/careers,50339735,1793638537,,
+Rune Labs,[],US_ONLY,,False,Senior,Backend,Healthtech,https://forms.gle/N57yNv7qgKJrmAVs6,50340242,1793640292,,
+Charly,[],ONSITE,,False,Unknown,Other,GovTech,https://hallocharly.de/en/careers/account-executive-govtech,50340113,1793639876,,
+Simple Analytics,"['Ansible', 'OpenTofu', 'Docker Compose', 'Grafana', 'GitHub Actions', 'TypeScript']",GLOBAL,,False,Mid,DevOps,SaaS,https://www.simpleanalytics.com/jobs/devops,50338732,1793635303,,
+Juro,"['TypeScript', 'Node.js', 'MongoDB', 'pgvector', 'AWS Bedrock', 'LiteLLM', 'Mastra', 'React']",UNKNOWN,,True,Senior,ML/AI,SaaS,,50339551,1793637835,,
+JPMorganChase,"['React', 'Angular', 'Java', 'Python', 'Oracle', 'Snowflake', 'Databricks']",ONSITE,,False,Senior,Fullstack,Finance,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800563,50340287,1793640408,,
+Equall,"['Python', 'Prefect', 'Postgres', 'Redis', 'Kubernetes', 'Go', 'Rust', 'Zig']",ONSITE,160000.0,False,Senior,Backend,Legaltech,https://jobs.ashbyhq.com/equall/48013ed1-8fab-4b49-b926-6d7e252c1086,50339511,1793637675,,
+PostHog,"['Python', 'ML/AI', 'Kubernetes', 'Docker']",GLOBAL,,False,Mid,Other,SaaS,https://posthog.com/careers,50338907,1793635788,,
+Mastra,['TypeScript'],US_ONLY,,False,Mid,Other,SaaS,,50339514,1793637704,,
+Tandem Health,[],ONSITE,,False,Mid,Other,Healthtech,https://tandemhealth.ai/about/careers,50339383,1793637210,,
+SwingVision,"['Python', 'TensorFlow', 'PyTorch', 'Swift']",ONSITE,,False,Mid,ML/AI,Sports Tech,https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-4c03-849e-d53e7567a3fd/overview,50339294,1793636982,,
+humans&,[],ONSITE,,False,Senior,Product,AI,,50339975,1793639326,,
+,"['LLM', 'AI', 'ML', 'Serverless']",ONSITE,,True,Senior,ML/AI,Industrial Services,https://zalvi.app,50339161,1793636537,,
+MONUMENTAL,[],ONSITE,,False,Senior,Other,Robotics,,50339468,1793637525,,
+FutureSearch,[],UNKNOWN,,False,Senior,Other,AI,https://futuresearch.ai/careers/,50339225,1793636733,,
+Starbridge,"['React', 'Typescript']",ONSITE,,False,Senior,Frontend,SaaS,https://starbridge.ai/careers,50339282,1793636933,,
+Lyra,[],US_ONLY,,False,Mid,Fullstack,SpaceTech,,50339441,1793637434,,
+NEO Holdings,"['Avalanche', 'On-chain contracts']",US_ONLY,200000.0,False,Senior,Backend,Crypto,,50338951,1793635934,,
+Shepherd,"['Python', 'React', 'Node.js']",GLOBAL,,False,Senior,Fullstack,Insurance,,50338792,1793635466,,
+Open Education Applications / Neon,"['Yjs', 'CRDT']",ONSITE,,False,Senior,Frontend,Educationtech,,50338775,1793635419,,
+We The Flywheel,[],UNKNOWN,,False,Mid,Other,Media,https://wetheflywheel.com/en/careers/brand-product-designer/,50338830,1793635601,,
+Better Stack,[],UNKNOWN,,False,Mid,Fullstack,SaaS,https://betterstack.com/careers/fullstack-engineer,50339853,1793638928,,
+CoVar,"['Python', 'Computer Vision', 'AI', 'ML']",ONSITE,,False,Mid,Fullstack,Defense,,50339364,1793637165,,
+Bridge AI Consulting,"['AI', 'Claude', 'Agents', 'Connectors', 'MCP']",US_ONLY,60000.0,True,Junior,ML/AI,AI Consulting,https://www.bridgeaiconsulting.com/careers?src=hn,50338809,1793635523,,
+Synteq,"['Proxmox', 'Ceph', 'Bare Metal', 'GPU', 'VPS', 'Storage', 'PaaS']",US_ONLY,,False,Mid,DevOps,SaaS,https://synteq.com/career/growth-lead,50338736,1793635313,,
+Kraus Hamdani Aerospace,"['TypeScript', 'C', 'C++', 'Rust']",US_ONLY,,False,Mid,Fullstack,Aerospace,,50339308,1793637026,,
+UMH,"['Benthos', 'Docker']",ONSITE,,False,Senior,Product,Manufacturing Tech,,50339895,1793639061,,
+myDataValue,[],ONSITE,,False,Senior,Fullstack,Travel Tech,https://www.mydatavalue.com/founding-product-engineer/,50339269,1793636881,,
+Opsin Security,[],US_ONLY,175000.0,True,Senior,Backend,Cybersecurity,https://www.opsinsecurity.com/jobs/backend-engineer,50340381,1793640840,,
+,"['C++', 'Python', 'PyTorch', 'TensorFlow', 'ONNX', 'TensorRT', 'Git']",GLOBAL,,False,Intern,ML/AI,AgTech,https://join.cnh.com/job/AI-Engineer-Intern/5686-en_US,50339641,1793638134,,
+ORFF Maestra,[],US_ONLY,,False,Mid,Frontend,Education Technology,https://orffmaestra.com,50339081,1793636305,,
+Kanmon,['TypeScript'],ONSITE,,False,Mid,Fullstack,Fintech,,50338943,1793635914,,
+Paramark,"['Python', 'ML']",US_ONLY,199000.0,False,Mid,Fullstack,MarketingTech,,50340419,1793640983,,
+Fusionality,"['Python', 'Machine Learning', 'Scientific Computing']",ONSITE,,False,Senior,Other,Energy,https://fusionality.com/careers/,50339036,1793636156,,
+CoreWeave,"['Kubernetes', 'Go', 'Rust']",GLOBAL,228500.0,False,Senior,DevOps,Cloud/AI Infrastructure,https://grnh.se/7j1kydde6us,50339042,1793636169,,
+University of Cambridge,[],ONSITE,,False,Intern,Other,Education,,50338768,1793635403,,
+Canopy Connect,[],US_ONLY,,False,Unknown,Other,SaaS,https://www.usecanopy.com/company/careers,50339835,1793638870,,
+United Risk,"['Python', 'SQL Server', 'Azure', 'Claude', 'OpenAI']",ONSITE,110000.0,False,Junior,Fullstack,Insurance,,50338822,1793635571,,
+Stratirus,"['Microsoft 365', 'Copilot', 'Copilot Studio', 'Gemini', 'Gemini Studio', 'Oracle OBI', 'systemd', 'Docker', 'Ubuntu']",US_ONLY,82500.0,False,Mid,Fullstack,AI/ML,,50340134,1793639944,,
+,"['Rust', 'Python', 'PyTorch', 'NumPy', 'Pandas', 'Flask', 'Django', 'Postgres', 'ClickHouse', 'Qdrant', 'Redis', 'Kafka', 'Docker', 'Kubernetes', 'vLLM', 'TensorRT', 'Ray', 'gRPC', 'Protobuf', 'Tokio', 'Axum', 'Actix', 'Polars', 'Arrow']",GLOBAL,,False,Senior,ML/AI,Fintech,,50339020,1793636124,,
+DigiKey,[],ONSITE,,False,Mid,Other,Electronics,https://digikey.wd5.myworkdayjobs.com/en-US/Digi-Key/details/Search-Experience-Manager_R6052-1,50353464,1793720903,,
+ControlPlane,['Go'],EU_ONLY,,False,Mid,Backend,Security,https://job-boards.eu.greenhouse.io/controlplane/jobs/5012527101,50353340,1793720295,,
+Clad,[],ONSITE,,False,Mid,Other,Construction Tech,https://www.ycombinator.com/companies/clad/jobs/YHGyRSf-software-engineer,50353098,1793719175,,
+Fly.io,[],GLOBAL,190000.0,False,Mid,Other,Cloud,,50342723,1793649324,,
+,"['Google Cloud Platform', 'Terraform', 'GitLab']",EU_ONLY,,False,Mid,DevOps,SaaS,,50352957,1793718489,,
+IMC Trading,"['PyTorch', 'CUDA', 'Python']",ONSITE,,False,Mid,ML/AI,Fintech,https://www.imc.com/eu/careers/jobs/4567047101,50352150,1793714762,,
+TheraPlug,"['React', 'Node.js', 'Swift', 'Kotlin', 'Python']",GLOBAL,,False,Senior,Fullstack,Healthtech,,50352937,1793718362,,
+Antithesis,[],UNKNOWN,,False,Mid,Other,AI,,50351981,1793713982,,
+RedSeal,['REST APIs'],UNKNOWN,,False,Senior,Other,Cybersecurity,https://redseal.applytojob.com/apply/GOBu1zg3ZL/Sales-Engineer?referrer=20261102192651LA30CQGIIEWOYH7X,50352541,1793716713,,
+EggAI,[],EU_ONLY,,False,Mid,Other,AI/ML,https://grnh.se/wr97lgu2teu,50351693,1793712296,,
+Encube,"['PyTorch', 'SkyPilot', 'MLflow']",ONSITE,,False,Mid,ML/AI,Hardware,https://www.getencube.com/ml-engineer-oct-2026,50349751,1793697284,,
+Proxima Fusion,"['Python', 'Linux', 'Kubernetes', 'Ray', 'Dask', 'CI/CD', 'IaC', 'Observability']",GLOBAL,,False,Senior,DevOps,Clean Energy,https://jobs.ashbyhq.com/proxima-fusion,50349037,1793690328,,
+Avoca,"['Python', 'React', 'Node.js']",ONSITE,,False,Mid,Fullstack,SaaS,https://www.avoca.ai/careers#open-roles,50352134,1793714706,,
+ProphetX,[],US_ONLY,,False,Senior,Other,Fintech,https://prophetexchange.pinpointhq.com/,50351346,1793709935,,
+Opsfleet,"['Python', 'AWS Bedrock', 'GCP Vertex AI', 'Strands Agents', 'LangChain', 'Agno', 'Deep Agents', 'Google ADK', 'Claude Agent SDK']",EU_ONLY,,False,Senior,ML/AI,AI,https://www.linkedin.com/jobs/view/4478769287/,50349129,1793691115,,
+Taxnova,[],ONSITE,,False,Senior,Other,Fintech,https://taxnova.notion.site/founding-product-engineer,50351794,1793712837,,
+AREO,['Ruby'],EU_ONLY,,False,Senior,Backend,Retail tech,https://goareo.com/,50351266,1793709477,,
+Proofline,"['Rust', 'Go', 'PostgreSQL', 'React', 'TypeScript', 'Terraform', 'AWS', 'GCP']",GLOBAL,,False,Staff,Fullstack,SaaS,https://proofline.sh/careers/founding-staff-principal-engineer/,50350810,1793706470,,
+Kanurra,"['Python', 'TypeScript', 'Postgres', 'GCP']",ONSITE,270000.0,False,Senior,Backend,Healthtech,https://www.kanurra.com/careers/founding-engineer,50344098,1793655147,,
+Zed Industries,[],GLOBAL,,False,Unknown,Other,SaaS,,50341570,1793645136,,
+Scento,"['Next.js', 'Medusa']",EU_ONLY,,False,Staff,Fullstack,E-commerce,https://www.scento.com/careers/staff-full-stack-engineer,50349294,1793692767,,
+Odoo,"['Python', 'PostgreSQL', 'JavaScript']",ONSITE,,True,Mid,Backend,SaaS,https://www.odoo.com/r/4zN,50348803,1793687963,,
+PlantingSpace,[],EU_ONLY,,False,Mid,Backend,Fintech,https://planting.space/joinus/,50350077,1793700416,,
+OpenRent,"['Python', 'React']",ONSITE,110000.0,False,Senior,Fullstack,Property Tech,https://www.openrent.co.uk/jobs,50349755,1793697312,,
+Splash Tech,"['AWS', 'Kubernetes', 'PostgreSQL', 'Trino', 'Flux', 'Terraform', 'GitHub Actions']",UNKNOWN,,False,Senior,DevOps,Gaming,https://splash.tech/,50348022,1793679671,,
+Marker Learning,"['TypeScript', 'React', 'Next.js']",US_ONLY,190000.0,False,Senior,Fullstack,Healthtech,,50350981,1793707656,,
+Charge Robotics,[],ONSITE,,False,Mid,Other,Renewable Energy,https://jobs.ashbyhq.com/charge-robotics,50347550,1793675391,,
+Modash.io,[],EU_ONLY,,False,Senior,Product,Marketing,https://modash.io,50349251,1793692328,,
+Beacon AI,[],GLOBAL,,False,Senior,Mobile,Aerospace/Defense,https://beaconai.co/careers,50345264,1793660334,,
+UNICEF,[],UNKNOWN,,False,Mid,Backend,Nonprofit,https://jobs.unicef.org/en-us/job/596538/consultancy-connectivity-credits-backend-software-engineering-consultantdigital-impact-divisiongeneva-ch6-months-remote,50349615,1793695910,,
+FusionAuth,['Java'],GLOBAL,185000.0,False,Senior,Backend,Auth/Identity,,50344646,1793657550,,
+Certara,"['CircleCI', 'Jenkins', 'AWS', 'Terraform', 'Chef']",US_ONLY,,False,Senior,DevOps,Life Sciences,https://careers.certara.com/jobs/2614/job,50347008,1793671010,,
+Enthought,['Python'],ONSITE,85000.0,False,Senior,DevOps,SaaS,https://careers.enthought.com/jobs/senior-infrastructure-engineer-2?utm_source=hackernews,50343313,1793651614,,
+Reddit,[],US_ONLY,,False,Staff,Fullstack,Social Media,https://job-boards.greenhouse.io/reddit/jobs/8180636,50347217,1793672858,,
+Sumble,"['Python', 'JavaScript']",GLOBAL,,False,Mid,Fullstack,SaaS,https://sumble-inc.workable.com,50342433,1793648222,,
+VIVA Finance,['React'],ONSITE,,False,Mid,Frontend,Fintech,,50340983,1793643003,,
+Return,[],ONSITE,,False,Senior,Other,Energytech,https://return.energy,50341447,1793644703,,
+Spanish National Cancer Research Centre (CNIO),"['Linux', 'Windows', 'Active Directory', 'M365', 'Bash', 'Python', 'PowerShell', 'Enterprise Storage', 'Backup', 'Tape', 'Virtualisation', 'Config Management', 'ENS', 'ISO 27001']",ONSITE,,False,Mid,DevOps,Healthtech,https://www.cnio.es/empleo/systems-administrator-infrastructure-storage-and-backup-for-the-it-scientific-com,50341371,1793644428,,
+SadServers,"['Django', 'Python', 'Node.js', 'React', 'Vite']",UNKNOWN,,False,Mid,Fullstack,SaaS,,50341345,1793644320,,
+America First Policy Institute,[],ONSITE,,False,Mid,Other,Public Policy,https://www.americafirstpolicy.com/careers,50345953,1793663437,,
+VALIS (Valis Insights),[],US_ONLY,140000.0,False,Mid,Data,Recycling,,50348145,1793680767,,
+Quantum Rise,"['Python', 'Machine Learning']",GLOBAL,,False,Mid,ML/AI,Consulting,https://www.quantumrise.com/,50344480,1793656886,,
+Memorang,"['TypeScript', 'React', 'React Native', 'Node.js', 'AWS Lambda', 'Postgres', 'Neo4j']",US_ONLY,,False,Mid,Fullstack,EdTech,,50340985,1793643007,,
+Enclave,[],GLOBAL,,False,Mid,Other,Cybersecurity,https://enclave.io/careers/technical-content-community-lead/,50350397,1793703302,,
+Diffusion,[],ONSITE,,False,Unknown,ML/AI,AI,,50349005,1793689927,,
+Justworks,[],ONSITE,,False,Senior,Other,HRtech,https://www.justworks.com/careers,50346890,1793669979,,
+GovStar,"['Python', 'SQL', 'PostgreSQL', 'CI/CD', 'Git', 'Docker', 'Snowflake', 'Databricks', 'AWS', 'Azure', 'GCP', 'IAM', 'RBAC', 'encryption', 'SIEM', 'vulnerability management', 'incident response', 'ATO', 'NIST 800-53', 'FedRAMP', 'FISMA']",US_ONLY,,False,Mid,Other,Government,,50346358,1793665997,,
+KSC Trading,"['Java', 'Google Cloud Platform', 'Postgres']",US_ONLY,225000.0,False,Senior,Backend,Fintech,,50347792,1793677503,,
+DigitalTolk,[],UNKNOWN,,False,Senior,Other,SaaS,https://talent.digitaltolk.com/candidate/jobs/senior-software-engineering-manager-remote,50349601,1793695756,,
+Odoo,"['Python', 'JavaScript']",ONSITE,,False,Junior,Backend,SaaS,https://www.odoo.com/r/zbNF,50341895,1793646249,,
+Hestus,"['Python', 'ML']",ONSITE,150000.0,False,Mid,ML/AI,Hardware,https://www.hestus.co/careers,50342280,1793647644,,
+Tech Mahindra,"['AWS', 'Azure', 'GCP', 'SRE', 'SecOps', 'FinOps', 'AI']",UNKNOWN,,False,Senior,Other,Cloud Services,,50348055,1793679961,,
+Flow Traders,"['Python', 'Ray', 'numpy', 'PyTorch', 'pandas']",GLOBAL,,True,Senior,ML/AI,Fintech,https://www.flowtraders.com/careers/job-description/7431246,50347596,1793675902,,
+Spade,[],GLOBAL,,False,Unknown,Other,Fintech,https://spade.com/careers/,50345424,1793660967,,
+Curai,"['Python', 'React', 'Node.js']",US_ONLY,192500.0,False,Senior,Fullstack,Healthtech,https://jobs.lever.co/curai/46e0dd2f-c1dd-4ca2-9095-5b45f477b656,50342579,1793648693,,
+Silkline,"['TypeScript', 'React', 'Next.js', 'GraphQL', 'Trigger.dev']",ONSITE,187500.0,False,Senior,Fullstack,SpaceTech,https://jobs.gem.com/silkline/am9icG9zdDrLwsEQTKKa02Ut_F9kgz,50344816,1793658263,,
+Mozilla,"['C++', 'Rust']",US_ONLY,,False,Senior,Backend,Browser,https://job-boards.greenhouse.io/mozilla/jobs/8265116,50340840,1793642461,,
+Curiosity Studio,"['C#', '.NET']",ONSITE,,True,Senior,DevOps,Industrial Tech,,50342797,1793649606,,
+Datadog,"['Go', 'Java', 'Python', 'Typescript', 'React']",ONSITE,,False,Mid,Backend,SaaS,https://dtdg.co/hnwhoshiring,50342996,1793650366,,
+Rootly,[],GLOBAL,,False,Unknown,Other,SaaS,https://rootly.com/careers,50343048,1793650599,,
+Scholarly,[],ONSITE,175000.0,False,Mid,Product,HR Tech,https://jobs.ashbyhq.com/Scholarly/1762c64d-6a6b-4f13-9267-c2b414295bd1,50343939,1793654464,,
+Fredrin,[],US_ONLY,130000.0,False,Mid,Other,SaaS,https://www.fredrin.com/careers/gtm-engineer?utm_source=hackernews&utm_medium=jobs&utm_campaign=whos-hiring-2026-11,50341328,1793644235,,
+Paradromics,"['Rust', 'Typescript', 'Bash', 'Yocto']",ONSITE,,False,Senior,Other,Healthtech,,50341026,1793643166,,
+Uncountable,[],ONSITE,175000.0,False,Mid,Fullstack,SaaS,https://www.uncountable.com/hiring/hn,50341284,1793644084,,
+Sudowrite,['React'],US_ONLY,170000.0,False,Senior,Mobile,AI,https://sudowrite.com/jobs/mobile,50342430,1793648211,,
+Telescope Partners,"['Python', 'Data Science', 'ML/AI']",US_ONLY,,False,Senior,Data,VC,,50346665,1793668114,,
+Jump,[],GLOBAL,150000.0,False,Mid,Other,Manufacturing/AI,https://jumpscientific.com/careers,50340958,1793642916,,
+Ledgebrook,['AWS'],UNKNOWN,,False,Senior,Fullstack,InsuranceTech,https://www.ledgebrook.com/careers,50340892,1793642693,,
+REVNODE,[],US_ONLY,,False,Mid,Other,SaaS,,50342365,1793647973,,
+Virtusan,"['Python', 'Machine Learning']",EU_ONLY,,False,Lead,ML/AI,Healthtech,https://join.com/companies/virtusan/16904650-ai-tech-lead-remote-based-in-europe,50343555,1793652776,,
+Mechanize,[],GLOBAL,300000.0,False,Junior,Other,AI/Software,https://www.mechanize.work/apply/,50346820,1793669405,,
+Postscript,['Rust'],US_ONLY,180000.0,False,Senior,Fullstack,MarketingTech,https://www.ycombinator.com/companies/postscript/jobs/ktOBqUe-senior-software-engineer-full-stack,50340820,1793642414,,
+yeet,[],UNKNOWN,,False,Mid,Other,Tech,,50344773,1793658111,,
+Vohuman,[],ONSITE,200000.0,False,Mid,Other,AI,https://agentastic.ai/careers,50347501,1793675075,,
+CreativeLens,[],US_ONLY,,False,Senior,Other,MarketingTech,,50342626,1793648919,,
+Stealth,[],ONSITE,,False,Unknown,Other,Insurance,,50350986,1793707704,,
+Data Micro Technologies,"['SONiC', 'Edgecore DCS202', 'SSE-C4632', 'Linux', 'GitOps', 'Proxmox SDN', 'Kubernetes', 'Allen-Bradley']",ONSITE,105000.0,False,Senior,Other,Industrial Automation,,50341800,1793645936,,
+Hatch,"['Java', 'Spring Boot', 'Python', 'AWS', 'MySQL', 'Ansible', 'Jenkins', 'ELK', 'Graphite', 'Docker']",US_ONLY,,False,Staff,Backend,Healthtech,https://hatch.co,50346184,1793664727,,
+eventfirst,"['Typescript', 'React', 'Next.js', 'Tailwind', 'Drizzle', 'Neon', 'Vercel', 'trigger.dev']",UNKNOWN,,False,Senior,Fullstack,EventTech,,50341824,1793646007,,
+Eleshop,['PHP'],GLOBAL,,False,Senior,Fullstack,Manufacturing,https://www.eleshop.nl/vacatures.html,50343534,1793652687,,
+Reducto,[],GLOBAL,200000.0,False,Senior,Other,AI,https://reducto.ai,50341662,1793645431,,
+Vivral (Nair Engineering),"['PyTorch', 'LLMs', 'CUDA', 'Triton', 'FPGA', 'C', 'C++']",ONSITE,,False,Junior,ML/AI,Healthtech,https://forms.gle/PrewX9oGEj7fCMR46,50344410,1793656570,,
+Sendery,"['Swift', 'SwiftUI', 'UIKit']",UNKNOWN,,False,Senior,Mobile,SaaS,,50345770,1793662549,,
+Middesk,[],ONSITE,148000.0,False,Mid,Backend,Fintech,https://jobs.ashbyhq.com/middesk/a72b1048-1001-49b1-92bd-9c44574f939b,50342990,1793650344,,
+SerpApi,"['Ruby', 'Rails', 'MongoDB', 'React']",GLOBAL,165000.0,False,Mid,Fullstack,SaaS,https://serpapi.com/careers,50342697,1793649204,,
+Blackbird,"['TypeScript', 'React', 'Postgres', 'AWS']",US_ONLY,,False,Senior,Fullstack,SaaS,,50342576,1793648679,,
+Perry,"['AI', 'Figma']",ONSITE,,False,Mid,Other,Fintech,https://useperry.com/career/,50349660,1793696326,,
+Baton,[],GLOBAL,305000.0,False,Staff,Backend,Logistics,https://grnh.se/55wbfa9g7us,50348423,1793683443,,
+telli,[],ONSITE,,False,Unknown,Other,,https://www.telli.com/careers,50349443,1793694197,,
+Relevant Healthcare,"['Rails', 'Typescript', 'Go', 'React', 'GraphQL', 'd3']",US_ONLY,,False,Senior,Fullstack,Healthcare,,50343258,1793651408,,
+Nivelo,[],US_ONLY,150000.0,False,Senior,Backend,Fintech,https://nivelo.io/careers,50343014,1793650442,,
+,['ROS 2'],US_ONLY,,False,Mid,Other,Robotics,https://tally.so/r/BzrbN7?source=hn,50342858,1793649847,,
+StudyTurtle,[],GLOBAL,,False,Mid,Other,Edutainment,,50344341,1793656255,,
+Strello Health,[],ONSITE,,False,Mid,Other,Healthtech,https://strello.health,50341753,1793645732,,
+DuckDuckGo,[],GLOBAL,,False,Senior,Other,Internet Security,https://jobs.ashbyhq.com/duck-duck-go/a447e823-fd8f-438f-909,50341745,1793645720,,
+Baserow,"['Airtable', 'n8n', 'APIs', 'Databases', 'Automation']",EU_ONLY,,False,Mid,Product,SaaS,https://baserow.io/jobs/product-specialist-baserow,50345251,1793660267,,
+Blockrotate,"['Rust', 'Tokio', 'Axum', 'Protobuf', 'WebSocket', 'SQLite']",UNKNOWN,150000.0,False,Senior,Backend,Crypto,,50349000,1793689888,,
+Rapiscan Systems,[],UNKNOWN,,False,Unknown,Other,,,50346871,1793669730,,
+Duranta,"['Python', 'OpenCV', 'TensorFlow']",ONSITE,,False,Mid,ML/AI,SaaS,https://jobs.lever.co/getduranta/141a5866-7c0e-40d3-b876-d1c3a4840956,50340942,1793642857,,
+Subimage,['Python'],ONSITE,200000.0,False,Senior,Backend,Security,https://subimage.io,50343546,1793652738,,
+Evaboot,"['Python', 'AWS', 'Langfuse']",GLOBAL,90000.0,False,Mid,Backend,SaaS,,50341833,1793646038,,
+Aloe,[],ONSITE,,False,Mid,ML/AI,AI/ML,https://aloe.inc/careers,50348566,1793685222,,
+ArtCraft,[],GLOBAL,200000.0,False,Senior,Other,SaaS,https://getartcraft.com,50342041,1793646862,,
+Credit Genie,[],ONSITE,,False,Senior,Other,Fintech,https://jobs.ashbyhq.com/creditgenie/2385c5a6-7f15-483e-9a30-2b8f66eb4a90,50344047,1793654929,,
+,[],UNKNOWN,,False,Unknown,Other,,,50350417,1793703453,,
+MixRank,"['Python', 'Rust', 'SQL', 'JavaScript']",GLOBAL,,False,Unknown,Backend,SaaS,,50339013,1793636114,,
+,['Python'],US_ONLY,,False,Mid,Backend,Consulting,,50343929,1793654423,,
+Kaveronix,"['Python', 'SQL', 'Apache Spark', 'Snowflake', 'AWS', 'Azure', 'Google Cloud', 'Databricks']",GLOBAL,90000.0,False,Senior,Data,SaaS,,50344339,1793656251,,
+Meta,[],US_ONLY,,False,Staff,Other,Social Media,https://www.metacareers.com/profile/job_details/1407457964247914/?env=prod,50344968,1793658839,,
+,"['C#', '.NET', 'TypeScript', 'React', 'PostgreSQL', 'Linux']",UNKNOWN,,False,Mid,Fullstack,SaaS,,50344555,1793657190,,
+Railway,"['AWS', 'Kubernetes', 'Docker', 'Virtio', 'Edge Proxy', 'IAM']",GLOBAL,,False,Senior,DevOps,SaaS,https://railway.com/careers,50345025,1793659045,,
+,"['Ruby on Rails', 'Python', 'FastAPI', 'TypeScript', 'Node.js', 'Go', 'PostgreSQL', 'AWS', 'Hotwire']",GLOBAL,,False,Senior,Fullstack,Healthtech,,50349800,1793697795,,
+Search Atlas,"['Python', 'TypeScript', 'SQL', 'Django', 'React', 'Next.js']",GLOBAL,,False,Mid,Product,SaaS,https://careers.searchatlas.com/jobs/599248-product-engineer-pm,50365279,1793799088,,
+Bubblehouse,"['Go', 'JavaScript']",GLOBAL,225000.0,False,Senior,Backend,SaaS,https://jobs.bubblehouse.com/principal-engineer/,50363483,1793787246,,
+Bikky,"['Data Engineering', 'AI', 'Analytics']",UNKNOWN,,False,Senior,Other,Fintech,https://jobs.gem.com/bikky/am9icG9zdDrig2-gSSfERF_im4MwYESW,50363693,1793788838,,
+Cocient,[],GLOBAL,,False,Senior,Other,AI/ML,https://work.cocient.com/opportunities,50357754,1793737844,,
+Radar Labs,"['Rust', 'TypeScript', 'Python', 'Scala', 'Terraform']",US_ONLY,,False,Mid,Fullstack,SaaS,,50357486,1793736599,,
+Coder,[],UNKNOWN,,False,Mid,Other,AI,,50360244,1793753338,,
+Solution Street,"['Java', 'Spring', 'Hibernate', 'Kubernetes', 'Helm', 'Javascript', 'WebdriverIO']",US_ONLY,,False,Mid,Fullstack,Consulting,https://solutionstreet.com/join.php,50356544,1793732441,,
+DealVectorAI,[],UNKNOWN,,False,Unknown,Other,Fintech,,50361287,1793763932,,
+ThreatMark,"['Python', 'TypeScript', 'Rust', 'Redis', 'PostgreSQL', 'AWS', 'Terraform']",GLOBAL,,False,Mid,Other,Fintech,,50353951,1793722776,,
+Exponent,"['Rails', 'Postgres', 'Sidekiq', 'TypeScript']",ONSITE,160000.0,False,Senior,Backend,Fintech,,50354142,1793723572,,
+Keet,"['JavaScript', 'React']",GLOBAL,,False,Senior,Fullstack,Messaging,https://tether.recruitee.com/o/product-engineering-lead-keet-100-remote-worldwide-12,50355834,1793729708,,
+Thankly,"['React', 'Vite', 'Express', 'TypeScript', 'Supabase', 'Postgres']",US_ONLY,,False,Mid,Fullstack,Ecommerce,https://thankly.ai/careers/founding-engineer,50357360,1793736075,,
+Apollo Research,[],UNKNOWN,,False,Unknown,Other,,,50357728,1793737729,,
+Lumen Labs,"['ROS2', 'LiDAR', 'Depth', 'IMU', 'Encoders']",GLOBAL,175000.0,False,Mid,Other,Robotics,https://lumenresearch.co,50361229,1793763251,,
+Special,[],ONSITE,250000.0,False,Senior,Other,AI,special.co/careers,50353641,1793721604,,
+Sphinx Defense,[],US_ONLY,,False,Mid,Backend,Defense,,50359595,1793748134,,
+Estuary,['Rust'],GLOBAL,,False,Senior,Backend,Data,https://estuary.dev/,50356058,1793730519,,
+,"['TypeScript', 'React', 'Next.js', 'Node.js', 'Fastify', 'React Native', 'PostgreSQL', 'Prisma', 'Supabase', 'Anthropic SDK', 'LLM pipelines', 'Vitest', 'Jest', 'CI/CD']",UNKNOWN,,False,Senior,Fullstack,Crypto,,50353980,1793722908,,
+VictoriaMetrics,[],GLOBAL,,False,Senior,Other,Observability,https://careers.victoriametrics.com/,50380208,1793891988,,
+ChainSecurity,[],UNKNOWN,,True,Intern,Other,Crypto,https://chainsecurity.com/,50380439,1793892947,,
+N26,"['SRE', 'Networking', 'Data Platform']",GLOBAL,,True,Senior,DevOps,Fintech,https://n26.com/en-eu/careers,50377000,1793870408,,
+ICEYE,"['Go', 'Python', 'Kubernetes', 'Terraform', 'Istio', 'Vault', 'OpenTelemetry']",GLOBAL,,False,Senior,DevOps,SpaceTech,https://jobs.ashbyhq.com/iceye/cf6ba0e9-a750-4ee7-9b0a-8cb519cb7c39,50376253,1793864144,,
+"COi Rubber Products, Inc.",[],US_ONLY,,False,Mid,Other,Industrial Manufacturing,,50377145,1793871445,,
+Furtim Modus,"['Java', 'Aeron', 'Artio', 'Agrona', 'Hydra']",ONSITE,150000.0,False,Mid,Backend,Fintech,https://www.furtimmodus.com/software-engineer,50372966,1793835539,,
+Matcha.fm,"['Python', 'Node.js']",GLOBAL,,False,Senior,Fullstack,SaaS,https://matcha.fm/apply/fse,50369728,1793817529,,
+Oscilar.com,"['Java', 'JavaScript', 'SQL']",UNKNOWN,,False,Senior,Backend,Fintech,https://jobs.ashbyhq.com/oscilar?utm_source=HackerNews,50369581,1793816882,,
+Kaida,['AI'],UNKNOWN,,False,Senior,Frontend,AI,,50370710,1793822366,,
+,[],GLOBAL,750000.0,False,Mid,Fullstack,Fintech,,50373706,1793840783,,
+SentiLink,"['Python', 'Go', 'Rust', 'Scala', 'PostgreSQL', 'Snowflake', 'Kafka', 'Redis', 'Terraform', 'Kubernetes', 'XGBoost', 'PyTorch']",GLOBAL,,False,Senior,Backend,Fintech,https://jobs.ashbyhq.com/sentilink?utm_source=hacker_news,50370932,1793823622,,
+Machine Age,[],GLOBAL,,False,Senior,Other,Robotics,,50393239,1793977687,,
+NetBird,"['Go', 'WireGuard']",GLOBAL,,False,Senior,Backend,Cybersecurity,https://netbird.io/careers,50392398,1793973732,,
+Zefr,"['CI/CD', 'Observability']",ONSITE,115000.0,False,Mid,DevOps,Marketing Tech,https://zefr.com,50386884,1793927253,,
+Piramidal,[],ONSITE,250000.0,False,Senior,Backend,Healthtech,https://grnh.se/uwaqx1xc9us,50384764,1793914472,,
+"iCallidus, Inc.","['AI', 'Azure', 'Microsoft Intune']",US_ONLY,145000.0,False,Mid,DevOps,Government IT,https://devitjobs.com/jobs/iCallidus-Azure-Intune-Engineer,50389352,1793951100,,
+,"['React', 'Next.js', 'TypeScript', 'Node.js', 'Python', 'PostgreSQL', 'MongoDB']",UNKNOWN,,False,Mid,Fullstack,Other,,50388471,1793941889,,
+,"['React', 'Next.js', 'TypeScript', 'Node.js', 'Python', 'PostgreSQL', 'MongoDB', 'Docker', 'LLM']",GLOBAL,,False,Mid,Fullstack,,,50382899,1793904894,,
+,[],ONSITE,,False,Mid,Other,Healthtech,https://docs.google.com/document/d/1KQbZwdXM0luk4z-cRHPG7oXY90F9Kf0G/edit?usp=sharing&ouid=108916183801110194164&rtpof=true&sd=true,50387346,1793931821,,
+Sortrace,"['Python', 'PyTorch', 'TensorFlow', 'TypeScript', 'React', 'Tailwind', 'Git']",GLOBAL,,False,Mid,Other,Cleantech,https://sortrace.com,50384008,1793910323,,
+Odette Technologies,['Python'],UNKNOWN,,False,Senior,ML/AI,Defense,https://odettetechnologies.com,50385049,1793915855,,
+Nirvana Robotics,[],ONSITE,260000.0,False,Senior,Other,Robotics,https://app.niuro.io/source/H4yYHesP?ref=ps_EBRp88zU7jcdRZm8VJc8s6Wt_yVsmnoS1d4y2CMGR1k&utm_source=hacker-news&utm_medium=job-board&utm_campaign=mechanical-engineer-newyork-onsite&utm_content=hn-whoishiring-202611,50383984,1793910224,,
+BCDRPulse,[],GLOBAL,,False,Senior,Other,SaaS,https://bcdrpulse.com,50402383,1794035822,,
+,"['React', 'Vue', 'Next.js', 'Nuxt.js', 'TypeScript', 'SCSS', 'CSS3', 'Tailwind CSS', 'Redux', 'Zustand']",UNKNOWN,,False,Senior,Frontend,,,50403646,1794051358,,
+Prior Labs,"['Python', 'FastAPI', 'React', 'TypeScript', 'Slurm', 'GCP']",ONSITE,,False,Mid,Fullstack,AI/ML,https://priorlabs.ai,50398420,1793998621,,
+3ive,"['Python', 'TypeScript', 'React', 'AI Agents']",EU_ONLY,,False,Senior,Backend,AI/Engineering,,50398466,1793998870,,
+Sparcle,[],UNKNOWN,,False,Mid,Other,AI,,50398375,1793998418,,
+BuildQ,"['Rails', 'Python', 'React', 'TypeScript', 'Postgres', 'AWS']",UNKNOWN,140000.0,False,Senior,Fullstack,Fintech,https://buildq.ai/careers/founding-engineer,50396245,1793989582,,
+Epsilon,[],ONSITE,150000.0,False,Lead,Backend,,https://careers.publicisgroupe.com/epsilon/jobs/151072?lang=en-us,50441512,1794323517,,
+LiveKit,"['VoiceAI', 'webRTC']",UNKNOWN,,False,Mid,Other,SaaS,https://jobs.ashbyhq.com/livekit/63cec43b-4627-4494-b70d-cb7f8041a4b1?utm_source=1bpyr8q375,50433727,1794266106,,
+Tecla IO,[],GLOBAL,,False,Mid,Other,SaaS,,50427828,1794241832,,
+AetherGrid,[],GLOBAL,,False,Senior,Other,AI,,50423766,1794220709,,
+Sunsave,[],ONSITE,,False,Senior,Fullstack,Renewable Energy,,50427924,1794242173,,
+Polymath,"['TypeScript', 'React', 'Python', 'FastAPI', 'AWS', 'GCP', 'Terraform', 'CloudFormation', 'Kubernetes', 'ECS', 'Auth0', 'Stripe']",ONSITE,160000.0,False,Senior,Fullstack,Manufacturing,https://polymathmade.com,50432950,1794262059,,
+OpenTrain AI,"['Python', 'Java', 'Node.js', 'Go', 'Rust', 'TypeScript', 'C++']",US_ONLY,,False,Mid,Backend,AI/ML,,50420399,1794192487,,
+Seal (YC S20),[],ONSITE,,False,Mid,Fullstack,Healthtech,https://docs.google.com/forms/d/e/1FAIpQLSfcS1I3eaCac9aV7F3ntA_vXPWoz0DIzraqvRCTPRiPV3Qjww/viewform,50424162,1794223892,,
+Collabify,"['TypeScript', 'React', 'Next.js', 'Node.js', 'PostgreSQL']",GLOBAL,42000.0,False,Senior,Fullstack,SaaS,https://forms.gle/yJAabKvLKtJmfz21A,50428062,1794242780,,
+Amodo Design,[],ONSITE,,False,Lead,DevOps,Hardware,https://amododesign.com/career/compute-infrastructure-lead/,50426542,1794236334,,
+Stealth Health-Tech Startup,"['TypeScript', 'Next.js', 'AWS', 'Lambda', 'Aurora Postgres', 'SQS', 'Step Functions', 'CDK']",ONSITE,,False,Senior,Backend,Healthtech,https://forms.gle/N9U7zkz2zaUUtunV7,50429861,1794250431,,
+,"['TypeScript', 'Node.js', 'Go', 'Python', 'React', 'PostgreSQL', 'MongoDB', 'Redis', 'RabbitMQ', 'BullMQ', 'AWS', 'Docker', 'WebSockets', 'WebRTC', 'GraphQL', 'OpenAI', 'RAG', 'Vector DBs', 'ONNX Runtime', 'Grafana', 'Loki']",GLOBAL,,True,Senior,Backend,AI/Tech,,50430411,1794252285,,
+,[],GLOBAL,,False,Mid,Other,,,50437037,1794294572,,
+,"['NVIDIA', 'CUDA', 'ROCm', 'vLLM', 'Triton Inference Server', 'Llama', 'Mistral', 'GitHub Actions', 'GitLab CI', 'ArgoCD', 'Terraform', 'Pulumi', 'AWS', 'GCP', 'Azure']",ONSITE,,False,Mid,DevOps,AI/ML,,50425675,1794232629,,
+,"['Java', 'Python', 'C++', 'JavaScript', 'Spring Boot', 'Spring MVC', 'Spring Data JPA', 'Hibernate', 'FastAPI', 'PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'AWS', 'Docker', 'Nginx', 'Git', 'GitHub Actions', 'Kafka', 'Spring Security', 'JWT', 'OAuth2', 'Microservices', 'LangChain', 'LangGraph']",GLOBAL,,False,Mid,Backend,,,50454490,1794410470,,
+Makeshift Software,[],UNKNOWN,,False,Unknown,Other,Foodtech,https://gist.github.com/hjoseph96/50cdaf37cef7de91a84537cdaac1387d,50453290,1794404381,,
+Quaisr,[],ONSITE,,False,Mid,Other,Scientific Tech,https://quaisr.com/careers/devops-site-reliability-engineer-junior-mid-senior-m-f,50452319,1794397885,,
+RAIDS AI,"['Python', 'Django', 'FastAPI', 'React', 'TypeScript']",GLOBAL,,False,Senior,Fullstack,AI,https://www.linkedin.com/jobs/view/4483409995/,50451710,1794392224,,
+Odin,"['GCP', 'GKE', 'Postgres']",UNKNOWN,,False,Senior,DevOps,Construction Tech,https://job-boards.greenhouse.io/odinlabs/jobs/4451905009,50447035,1794348841,,
+Nevral Forensics Intelligence (NFI),[],GLOBAL,,False,Unknown,Other,Digital Forensics,,50449027,1794363184,,
+Native,[],UNKNOWN,,False,Mid,Other,SaaS,,50466168,1794486214,,
+Kroo,[],ONSITE,197500.0,False,Mid,Backend,Construction Tech,https://app.loxo.co/job/MTA5OTQtOXlxejM5ZG9lY3Y2MjF0NQ==,50460238,1794438437,,
+Landlord,[],GLOBAL,80000.0,False,Mid,ML/AI,Self-storage,,50461075,1794442914,,
+,"['Python', 'Data Analytics']",UNKNOWN,,False,Mid,Backend,Bioinformatics,,50456889,1794422468,,
+Foji,"['TypeScript', 'React', 'Node.js']",US_ONLY,110000.0,False,Mid,Fullstack,Healthtech,https://wellfound.com/company/fojisoft/jobs,50460895,1794441827,,
+Footprint,['Rust'],ONSITE,,False,Mid,Fullstack,Fintech,,50456061,1794418499,,
+Confidential Healthcare AI Startup,"['React', 'TypeScript', 'Python', 'FastAPI', 'Django']",ONSITE,180000.0,False,Senior,Fullstack,Healthtech,,50484305,1794581269,,
+Bechtel,[],GLOBAL,145000.0,False,Mid,Other,Construction,https://bechtel.jobs.hr.cloud.sap/job-invite/300797/,50483905,1794579707,,
+Elm AI,[],GLOBAL,,False,Mid,Fullstack,AI,,50481529,1794566615,,
+CERN,"['Python', 'PyTorch', 'TensorFlow', 'JAX', 'scikit-learn']",UNKNOWN,,False,Mid,ML/AI,Healthtech,,50480454,1794560678,,
+,"['React', 'TypeScript', 'Python', 'Kotlin', 'Spring Boot', 'GraphQL', 'FastAPI', 'Snowflake', 'C++']",UNKNOWN,,False,Senior,Fullstack,Fintech,,50479091,1794550646,,
+,[],GLOBAL,,False,Unknown,Other,,,50479794,1794556016,,
+Genentech,"['Python', 'PyTorch']",ONSITE,,False,Intern,Data,Healthcare,https://go.gene.com/PDD-SSF-DigitalAI-Intern,50477398,1794537451,,
+Alternative Payments,"['Go', 'TypeScript', 'Python', 'Postgres']",UNKNOWN,,False,Senior,Fullstack,Fintech,https://jobs.ashbyhq.com/alternativepayments/76a7a829-d08d-4a0f-9a88-7d471a5a1e49,50474550,1794518927,,
+,"['Next.js', 'TypeScript', 'Node.js', 'NestJS', 'Shopify', 'AI', 'WebGL', 'Three.js', 'GSAP']",GLOBAL,,False,Senior,Fullstack,SaaS,,50495944,1794653431,,
+Common Prefix,"['Rust', 'Go', 'TypeScript']",UNKNOWN,,False,Senior,Backend,Crypto,,50488627,1794598677,,
+Bonfire Analytics,"['Python', 'SQL', 'AI']",ONSITE,140000.0,False,Staff,Data,Healthtech,,50487397,1794593359,,
+Brain,"['Python', 'ML/AI']",ONSITE,175000.0,False,Mid,ML/AI,AI,https://www.linkedin.com/jobs/view/4488617935/,50487782,1794594864,,
+,"['Python', 'SQL']",US_ONLY,100000.0,False,Mid,Other,SaaS,,50500910,1794691040,,
+,[],ONSITE,,False,Mid,Other,Events,https://idealjob.app/jobs/outgoing/1?utm_source=hackernews&utm_campaign=whoishiring,50518905,1794844175,,
+,"['CSS', 'Tailwind', 'Bootstrap', 'HTML', 'HTMX', 'JS', 'Go', 'Python', 'Postgres', 'GraphQL', 'Supabase', 'GCP', 'Azure', 'AWS', 'Monolith', 'SPA', 'JWT']",UNKNOWN,,False,Senior,Fullstack,Fintech,,50508598,1794762707,,
+,"['Swift', 'Kotlin', 'TypeScript', 'Python', 'React', 'Next.js', 'Node.js', 'NestJS', 'Redis', 'YOLO', 'Core ML', 'TensorFlow Lite']",UNKNOWN,,False,Senior,Fullstack,Fintech,https://sobabear.com/career,50725362,1796188973,,
+,"['Go', 'Python', 'FastAPI', 'TypeScript', 'Node.js', 'React', 'Next.js', 'PostgreSQL', 'Redis', 'AWS', 'Terraform', 'Docker', 'Kubernetes', 'Supabase', 'OpenAI API', 'n8n', 'Make.com', 'Zapier']",UNKNOWN,,False,Mid,Backend,,,50725050,1796185941,,
+WorkWhile,"['Python', 'Postgres', 'GCP', 'React', 'React Native']",ONSITE,200000.0,False,Senior,Fullstack,HRTech,https://jobs.ashbyhq.com/workwhilejobs?departmentId=065f00c2-5d4c-44b4-8197-69b6ac7e7d53&utm_source=Zwk73d1EJQ,50724853,1796184227,link,
+MONUMENTAL,[],ONSITE,,False,Senior,Other,Robotics,https://www.monumental.co/jobs,50724935,1796184993,link,
+Quiet Computing,[],ONSITE,,False,Mid,Other,Mobile,,50725019,1796185681,email,
+Robo OI,"['Python', 'MATLAB', 'R']",GLOBAL,,False,Intern,Other,Biotech,https://robooi.bio/careers,50723980,1796176283,link,
+Artefact,[],GLOBAL,,False,Mid,Other,Tech Consulting,,50723695,1796173990,email,
+StarBox,[],ONSITE,,False,Junior,Other,Construction,,50724173,1796177962,email,
+Sluicebox,"['Python', 'Postgres', 'TypeScript', 'React', 'Kubernetes', 'AWS']",US_ONLY,,False,Senior,Backend,Manufacturing,https://sluicebox.ai/careers/senior-ai-product-engineer,50722965,1796169499,link,
+Covenant Biosciences,"['Machine Learning', 'Physics-based Modeling', 'Molecular Dynamics', 'Generative Chemistry', 'Protein Design', 'Drug Discovery']",US_ONLY,,False,Senior,ML/AI,Biotech,,50724170,1796177947,email,https://thecovenant.bio
+Hand,"['Linux', 'VM', 'Networking']",ONSITE,,False,Senior,DevOps,Cloud,,50723179,1796170643,none,
+,['Golang'],UNKNOWN,,False,Senior,Backend,,,50724367,1796179667,,
+ML6,"['Python', 'TensorFlow', 'PyTorch', 'GCP', 'AWS', 'Azure']",ONSITE,,False,Senior,ML/AI,AI/ML,https://jobs.ml6.eu/,50722054,1796164598,link,
+Grist Labs,"['TypeScript', 'Node.js', 'Python', 'SQL']",UNKNOWN,110000.0,False,Mid,Fullstack,SaaS,https://www.getgrist.com/job-software-engineer/,50716993,1796142307,link,
+Radar Labs,"['Rust', 'TypeScript', 'Python', 'Scala', 'Terraform']",GLOBAL,,False,Mid,Fullstack,Tech,https://radar.com/jobs#jobs,50721824,1796163392,link,
+Prophet Town LLC,"['Python', 'ML/AI']",GLOBAL,200000.0,False,Senior,ML/AI,Tech Agency,https://forms.gle/uyihGNVmXpFSDB1u7,50723126,1796170300,link,
+AUREVIA,[],GLOBAL,,False,Mid,Other,AI,,50724032,1796176745,,
+CX2,"['DSP', 'Embedded C', 'FPGA', 'GPU']",ONSITE,165000.0,False,Senior,Other,Defense,https://jobs.lever.co/cx2/54e50140-ec8b-4e1d-913d-f3e7d4745a0b,50723336,1796171724,,
+Microcom Group,"['Python', 'SQL', 'PostgreSQL', 'pgvector']",UNKNOWN,,False,Mid,Backend,IT Services,,50723810,1796174753,email,
+Clio,[],US_ONLY,,False,Senior,Other,Legaltech,https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Remote---USA/Senior-C--Developer_REQ-4797,50721944,1796163972,link,
+PostHog,"['Python', 'Go', 'Kubernetes', 'Docker']",GLOBAL,,False,Mid,Other,SaaS,https://posthog.com/careers,50720459,1796156225,link,
+Uncountable,[],ONSITE,140000.0,False,Mid,Fullstack,SaaS,https://www.uncountable.com/hiring/hn,50720042,1796154425,link,
+Peregrine,[],ONSITE,,False,Senior,Other,AI/ML,https://grnh.se/h4368vl55us,50721870,1796163607,link,
+SwingVision,"['Python', 'PyTorch', 'TensorFlow', 'OpenCV']",ONSITE,,False,Mid,ML/AI,Sports Tech,https://jobs.deel.com/swingvision/job-details/c2cc0f23-3e59-4c03-849e-d53e7567a3fd/overview,50719309,1796151328,link,
+,[],UNKNOWN,,False,Unknown,Other,,,50724790,1796183588,,
+Beacon AI,[],GLOBAL,,False,Senior,Mobile,Aerospace/Defense,https://beaconai.co/careers,50718089,1796146529,link,
+SAF Group,"['TypeScript', 'Next.js', 'React', 'Prisma', 'PostgreSQL']",ONSITE,,False,Mid,Fullstack,Fintech,https://safgroup.ca/our-careers/software-developer,50717132,1796142943,link,
+Baton,"['Python', 'ML/AI']",GLOBAL,189000.0,False,Mid,ML/AI,Logistics,https://grnh.se/770pgzv17us,50717667,1796145015,link,
+TrueBiz,"['Python', 'ML/AI']",GLOBAL,195000.0,False,Senior,ML/AI,Fintech,https://www.ycombinator.com/companies/truebiz/jobs/5bRPy5C-senior-applied-scientist,50717876,1796145818,link,
+ClearWatt,"['TypeScript', 'React', 'Next.js', 'Python', 'PostgreSQL']",ONSITE,,False,Mid,Product,Automotive,https://clearwatt.co.uk/careers/3?utm_source=hackernews&utm_medium=jobboard,50717068,1796142678,link,
+Distru,[],GLOBAL,,False,Mid,Other,Cannabis,,50718897,1796149588,homepage,https://www.distru.com
+CoVar,"['Python', 'Machine Learning', 'Computer Vision']",ONSITE,,False,Mid,Fullstack,Defense,,50721436,1796161386,homepage,https://covar.com/
+FUTO,[],GLOBAL,,False,Senior,Backend,Decentralized Social,https://careers.futo.tech/jobs/harbor/senior-p2p-media-developer-harbor/,50717623,1796144823,link,
+Hightouch,"['Python', 'Snowflake', 'Databricks', 'LLM']",US_ONLY,180000.0,False,Mid,Backend,SaaS,https://hightouch.com/careers/83b879e6-628e-41b4-a601-191e2dc69a54,50718533,1796148081,link,
+Affitor,"['Python', 'JavaScript']",GLOBAL,,False,Intern,Other,Marketing Tech,https://affitor.com/careers/engineer-intern?utm_source=hn,50716810,1796141522,link,
+Klara Systems,"['FreeBSD', 'OpenZFS', 'Unix']",UNKNOWN,,False,Senior,Other,Storage,https://klarasystems.com/careers/technical-sales-manager/,50717496,1796144371,link,
+Thinkwell,"['Python', 'JavaScript', 'TypeScript', 'React', 'Node.js', 'Databases', 'APIs']",US_ONLY,,False,Mid,Other,AI Consulting,https://tally.so/r/EqQ524,50717205,1796143181,link,
+We The Flywheel,[],GLOBAL,,False,Mid,Other,Tech,https://wetheflywheel.com/en/careers/agentic-qa-engineer/?utm_source=hackernews&utm_medium=whoishiring&utm_campaign=hn-2026-12,50716636,1796140973,link,
+Dexa,[],ONSITE,100000.0,False,Senior,Other,Aerospace,https://www.linkedin.com/jobs/view/4491162732/,50716829,1796141577,link,
+Prowork,"['AWS', 'Temporal']",ONSITE,,False,Senior,DevOps,Fintech,https://jobs.ashbyhq.com/prowork.ai/75141699-0666-4baa-b03f-1f12d5708e05,50716855,1796141663,link,
+Mastra,['TypeScript'],GLOBAL,,False,Mid,Product,AI,https://jobs.ashbyhq.com/mastra/531a3fe8-556f-4b83-bee7-20374f67f980,50717119,1796142907,link,
+Sumble,[],GLOBAL,,False,Mid,Fullstack,Data,https://sumble-inc.workable.com,50717821,1796145646,link,
+Synteq,"['Arista', 'EVPN', 'VXLAN', 'BGP', 'Proxmox', 'Ceph', 'VPS', 'GPU', 'Bare-metal', 'Storage', 'PaaS']",US_ONLY,,False,Junior,Other,Infrastructure,https://synteq.com/career,50717722,1796145251,link,
+Namespace,[],GLOBAL,,False,Mid,Other,SaaS,https://namespace.so/careers,50718432,1796147686,link,
+Checkly,"['OpenTelemetry', 'Playwright']",UNKNOWN,,False,Senior,Product,SaaS,https://jobs.ashbyhq.com/checkly?utm_source=hn,50717885,1796145844,link,
+Mesmer,[],ONSITE,,True,Senior,Other,SaaS,https://www.ycombinator.com/companies/mesmer/jobs/YaeucRb-founding-engineer,50716965,1796142187,link,
+Shepherd,[],GLOBAL,,False,Senior,Fullstack,Insurance,https://shepherdinsurance.com/careers,50716634,1796140969,link,
+PlantingSpace,[],UNKNOWN,,False,Mid,Backend,Fintech,https://planting.space/joinus/,50717107,1796142873,link,
+Brokurz,"['Next.js', 'TypeScript', 'PostgreSQL']",US_ONLY,,False,Senior,Fullstack,PropTech,,50717528,1796144489,,
+Tasig,['Python'],US_ONLY,,False,Senior,Backend,Fintech,,50716612,1796140920,homepage,https://tasig.ai
+Applied Physics Laboratory University of Washington,"['C', 'C++']",ONSITE,,False,Mid,Other,Marine,https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Software-Engineer_REQ-0000138000-1,50718667,1796148614,link,
+Leny,"['Python', 'React']",ONSITE,,False,Senior,Fullstack,Fintech,https://leny.com/careers,50723260,1796171235,link,
+Provectus,"['Python', 'TypeScript', 'AWS']",ONSITE,215000.0,False,Senior,Backend,Fintech,https://jobs.lever.co/provectus/00cf447c-2d4b-4567-937f-a2e0119d188c/apply,50717006,1796142356,link,
+Pond AI,"['TypeScript', 'Python']",ONSITE,,False,Senior,Fullstack,AI,,50717643,1796144940,email,https://joinpond.ai
+Coveo,"['Python', 'HuggingFace', 'Pandas', 'Polars', 'MLFlow']",UNKNOWN,,False,Senior,ML/AI,SaaS,https://grnh.se/288mdz8m2us,50716639,1796140976,link,
+Lyra,"['Python', 'React', 'Node.js']",US_ONLY,,False,Mid,Fullstack,SpaceTech,,50718427,1796147668,,
+qSpark,[],GLOBAL,,False,Mid,DevOps,Fintech,https://www.comeet.com/jobs/qspark/98.001/data-center-operations-engineer/AF.577?coref=1.10.r9F_02B&t=1796152694353,50721524,1796161707,link,
+,[],UNKNOWN,,False,Mid,Other,EventTech,https://idealjob.app/jobs/outgoing/1?utm_source=hackernews&utm_campaign=whoishiringdecember,50721228,1796160375,link,
+InterviewSparrow,"['React', 'Node.js', 'MongoDB', 'Express', 'LangChain']",UNKNOWN,,False,Staff,Fullstack,Recruiting Tech,https://interviewsparrow.ai/careers/staff-software-engineer?utm_source=hackernews&utm_medium=job,50719210,1796150852,link,
+BREAKFAST Studio,"['Python', 'Bash', 'C', 'AWS', 'Linux']",GLOBAL,185000.0,False,Senior,Backend,Arttech,https://theartistbreakfast.com/jobs,50716799,1796141499,link,
+Kernal AI,['Python'],US_ONLY,,False,Mid,Backend,AI,,50716988,1796142267,,
+Polaron,"['Python', 'Machine Learning', 'Data Processing']",ONSITE,,False,Senior,Backend,Materials Science,https://polaron.ai/careers,50716990,1796142289,link,
+Enthought,"['Python', 'AI']",ONSITE,,False,Senior,DevOps,Scientific Software,https://careers.enthought.com/jobs/senior-infrastructure-engineer-2?utm_source=hackernews,50717287,1796143514,link,
+Eagle,[],ONSITE,,False,Staff,Other,Infrastructure,,50720867,1796158371,homepage,https://www.eagleeng.com/#careers
+Furnace Direct,[],ONSITE,,False,Mid,Other,HVAC,https://hiring.furnace.direct/automation-engineer,50716976,1796142226,link,
+WireScreen,"['Python', 'Django', 'Machine Learning', 'LLM']",GLOBAL,202000.0,False,Senior,Backend,Security,https://jobs.ashbyhq.com/wirescreen/a45da573-ba69-4481-bdc7-ccf82eee8f42?utm_source=xgRXlw271G,50716658,1796141017,link,
+,"['C#', '.NET', 'TypeScript', 'React', 'PostgreSQL', 'Linux', 'AI-assisted development']",UNKNOWN,,False,Mid,Fullstack,SaaS,,50722404,1796166761,,
+Pensa,"['AI', 'ML']",ONSITE,,False,Senior,ML/AI,Aerospace,,50716680,1796141092,email,
+One Digital Solution,"['Next.js', 'React', 'React Native', 'TypeScript', 'Node.js', 'Supabase', 'PostgreSQL', 'WordPress', 'OpenAI']",UNKNOWN,,False,Mid,Fullstack,SaaS,,50723353,1796171813,,
+Mary & Pip,"['Node.js', 'React Native', 'AWS', 'Postgres', 'Plaid', 'Alpaca', 'Clerk']",US_ONLY,,False,Mid,Fullstack,Fintech,https://maryandpip.com/careers/full-stack-engineer,50722370,1796166540,link,
+Newtyn Management,"['Python', 'TypeScript']",ONSITE,200000.0,False,Senior,ML/AI,Fintech,https://www.linkedin.com/jobs/view/4496615516/,50717457,1796144177,,
+Qualcomm,"['C', 'C++', 'Rust']",UNKNOWN,,False,Junior,Backend,Semiconductors,https://qualcomm.wd12.myworkdayjobs.com/External/job/Toronto-CAN/Engineer_3098722,50716653,1796141007,link,
+The Smyth Group,"['React', 'Redux', 'TypeScript', 'Node.js', 'Express', 'AWS', 'Lambda', 'API Gateway', 'SQS', 'SNS', 'DynamoDB', 'Cognito', 'PostgreSQL', 'GitHub Actions']",US_ONLY,165000.0,False,Senior,Fullstack,Healthtech,https://hire.thesmythgroup.com/careers/sr-fullstack-software-engineer,50718246,1796147073,link,
+Starbridge,"['React', 'TypeScript', 'Python']",ONSITE,,False,Senior,Fullstack,AI,https://starbridge.ai/careers,50716888,1796141817,link,
+"Fairstone Bank, N.A.","['Kubernetes', 'Terraform', 'CI/CD']",GLOBAL,200000.0,False,Senior,DevOps,Fintech,https://fairstonebank.us/en/careers/devops-sre.html,50717072,1796142688,,
+DuckDuckGo,[],GLOBAL,,False,Senior,Other,Internet,https://jobs.ashbyhq.com/duck-duck-go/12b7b49c-ee06-4d70-8504-657343ebe4d0?utm_source=1DKZJgG9d9,50720036,1796154396,link,
+Sidekick Labs,[],US_ONLY,170000.0,False,Senior,Product,Cybersecurity,https://jobs.sidekicklabs.com,50718784,1796149120,link,
+Bit Complete,[],UNKNOWN,,False,Senior,Other,SaaS,https://hiringloop.net/jobs/bitcomplete/engineering-manager-2c666201ed33?src=hackernews,50717033,1796142499,link,
+,"['Agents', 'RAG', 'Knowledge Graphs', 'LLMs', 'TypeScript', 'React']",UNKNOWN,,False,Senior,ML/AI,AI/ML,,50717524,1796144474,,
+Middesk,[],UNKNOWN,,False,Mid,Other,Fintech,https://jobs.ashbyhq.com/middesk/a72b1048-1001-49b1-92bd-9c44574f939b,50719566,1796152352,link,
+Pagyz,"['React', 'TypeScript', 'Supabase', 'Postgres', 'pgvector', 'edge functions', 'GROBID', 'OpenAlex', 'Crossref', 'LLM']",ONSITE,,False,Senior,Fullstack,SaaS,https://pagyz.com/join-team,50716875,1796141763,,
+Paramark,[],US_ONLY,199000.0,False,Mid,ML/AI,MarketingTech,https://paramark.com/careers/software-engineer-l4,50718847,1796149347,link,
+,['Python'],US_ONLY,,False,Mid,Backend,Consulting,,50722686,1796168062,email,https://dutc.io
+Plainwork Studio,"['React', 'JavaScript', 'Vite', 'Node.js', 'REST APIs', 'Claude API', 'OpenAI', 'Redis', 'Vercel', 'GitHub', 'MapLibre', 'AI integration', 'multilingual applications']",GLOBAL,,False,Senior,Fullstack,SaaS,https://www.plainwork.website/,50717278,1796143480,,
+,[],EU_ONLY,120000.0,False,Senior,Other,SaaS,https://pastebin.com/KkmCaebJ,50720857,1796158301,link,
+,"['Python', 'Rust', 'SQL', 'PyTorch', 'Anthropic/OpenAI APIs', 'MCP', 'open-weight LLMs', 'Postgres', 'Kafka', 'Spark', 'Databricks', 'Airflow', 'Prefect', 'FastAPI', 'Docker', 'Kubernetes', 'Terraform', 'Pulumi', 'Azure', 'GCP']",UNKNOWN,,False,Senior,Data,AI,,50718717,1796148826,,
+,"['Java', 'Python', 'AWS', 'Kafka', 'PostgreSQL', 'Docker', 'Kubernetes', 'Terraform', 'RAG Architecture', 'AI Agents', 'llamaindex', 'langchain', 'langgraph']",GLOBAL,,False,Senior,Backend,,,50716744,1796141320,,
+Literal Labs,[],EU_ONLY,,False,Mid,Fullstack,AI,https://www.literal-labs.ai/careers/,50743008,1796289592,link,
+Odoo,"['Python', 'JavaScript']",UNKNOWN,,True,Mid,Fullstack,SaaS,https://www.odoo.com/r/hgt,50742971,1796289334,link,
+LINKIT,"['Kubernetes', 'IaC', 'GitOps']",ONSITE,,False,Mid,DevOps,IT Services,https://careers.linkit.nl/o/platform-engineer,50742494,1796286036,link,
+Artificial Analysis,"['Typescript', 'Node.js', 'React', 'Python']",ONSITE,,False,Mid,Fullstack,AI,https://jobs.ashbyhq.com/artificialanalysis,50738834,1796257495,link,
+StaysUp,"['Go', 'TypeScript', 'React']",UNKNOWN,,False,Mid,Fullstack,AI,https://staysup.io/apply,50742258,1796284472,link,
+Phaselaw,[],GLOBAL,,False,Mid,Other,LegalTech,https://jobs.ashbyhq.com/Pear-VC/fc578cd2-471b-4ca8-82ab-0d1822ff36cc?departmentId=f9f1244a-95a6-481d-bfd2-699a6552f43f,50741856,1796281545,link,
+Tether,['Node.js'],GLOBAL,,False,Senior,Backend,Crypto,https://careers.tether.io/o/senior-nodejs-software-engineer-holepunch-100-remote-worldwide,50718487,1796147904,link,
+Artificial Analysis,"['TypeScript', 'React', 'Next.js', 'Node.js', 'Python']",ONSITE,,False,Senior,Fullstack,AI/ML,https://jobs.ashbyhq.com/artificialanalysis,50740289,1796267935,link,
+Cribl,[],US_ONLY,,False,Staff,ML/AI,SaaS,https://tally.so/r/jeQ5J9,50740610,1796270724,link,
+Thunder Compute,['C++'],ONSITE,287500.0,True,Senior,Backend,Cloud,https://jobs.ashbyhq.com/thundercompute/2efae53b-817c-43e7-9da3-72694813f608,50732431,1796232691,link,
+Opendoor,"['Ruby on Rails', 'Go', 'Python']",ONSITE,,False,Mid,Backend,Real Estate,https://ats.rippling.com/opendoor/jobs/9bc276c6-f2c0-4775-98f5-e01d22dfcb47/apply,50740032,1796265961,link,
+Pump Up,['n8n'],UNKNOWN,,False,Mid,Other,SaaS,,50739801,1796263934,homepage,https://pumpup.com
+Axelar,"['Rust', 'Go', 'TypeScript']",UNKNOWN,,False,Senior,Backend,Crypto,https://commonprefix.notion.site/2b7bf672de828051b53cdd37811f0d0a,50728350,1796215441,link,
+Runway,[],GLOBAL,,False,Mid,Other,AI,https://jobs.ashbyhq.com/runway-ml/0de946b6-757b-48b1-a0a7-694db51c7eb1,50734057,1796238200,link,
+Charge Robotics,[],ONSITE,,False,Mid,Other,Renewable Energy,https://jobs.ashbyhq.com/charge-robotics,50735055,1796241624,link,
+Bantor,[],ONSITE,,False,Senior,Fullstack,Healthtech,,50735147,1796241936,email,
+Tutor Intelligence,[],ONSITE,,False,Unknown,Other,Robotics/Manufacturing,https://tutorintelligence.com/jobs/8038158d-8875-4dbd-a2b1-d7bec224a82b,50739298,1796260755,link,
+Channable,[],ONSITE,,False,Unknown,Other,SaaS,https://jobs.channable.com/o/senior-engineering-manager-core,50727317,1796206635,link,
+Scripbox,"['Elixir', 'Ruby']",ONSITE,,False,Mid,Backend,Fintech,https://scripbox.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b001248e13fd?from=all&utm_source=hackernews&utm_medium=job_board,50739101,1796259432,link,
+Relativity Space,"['React', 'Go', 'Postgres']",ONSITE,,False,Unknown,Fullstack,Aerospace,https://www.relativityspace.com/jobs?gh_jid=8949325002,50737828,1796252498,link,
+CLASSIC.COM,"['TypeScript', 'Node.js', 'Elixir', 'Phoenix', 'GraphQL']",US_ONLY,,False,Mid,Fullstack,Automotive,,50737149,1796249482,homepage,https://www.classic.com
+Stellar Science,"['AI/ML', 'Computer Vision', 'Image Processing', 'High Performance Computing', 'Computer-Aided Design']",ONSITE,,False,Senior,Other,Scientific Software,https://www.stellarscience.com/careers/,50736914,1796248584,link,
+46elks,"['Linux', 'API', 'SMS', 'Voice', 'AI']",ONSITE,,False,Mid,DevOps,Telecom,https://46elks.se/jobb/drifttekniker,50735329,1796242501,link,
+Scorecard,"['TypeScript', 'Node.js']",ONSITE,,False,Senior,Backend,AI/ML,https://jobs.ashbyhq.com/scorecard/51abb435-7b78-4a0d-bd01-ff20cbd33712,50734973,1796241331,link,
+Springshare,"['Python', 'Docker', 'Podman', 'Linux', 'AWS']",GLOBAL,,False,Mid,ML/AI,SaaS,,50737649,1796251702,email,
+Buildforce,['Typescript'],ONSITE,,False,Mid,Fullstack,Construction Tech,,50737380,1796250550,,
+NX1 Capital,[],ONSITE,215000.0,False,Senior,ML/AI,Finance,,50737644,1796251685,email,
+Rho,[],ONSITE,220000.0,False,Senior,Fullstack,Fintech,https://jobs.ashbyhq.com/rho/6a9e17f7-7239-44f8-afc0-3988a237d8d4?utm_source=1kod3ZGGpq,50734347,1796239108,link,
+"XENOPS Manufacturing Technologies, Inc.",[],ONSITE,,False,Senior,Fullstack,Manufacturing,,50739384,1796261371,email,
+OpenRent,"['Python', 'Django', 'React', 'Node.js']",ONSITE,110000.0,False,Senior,Fullstack,Property Tech,https://www.openrent.co.uk/jobs,50726705,1796200928,link,
+Proofline,"['Rust', 'Terraform', 'Kubernetes', 'AWS', 'Google Cloud', 'Python', 'TypeScript']",GLOBAL,,False,Senior,Backend,SaaS,https://proofline.sh/careers/founding-staff-principal-engineer,50730705,1796226614,link,
+Perpetual Automata,"['ML', 'AI', 'Graph Neural Networks', 'MLOps', 'Linux', 'macOS', 'Security', 'Compliance']",ONSITE,300000.0,False,Mid,Other,AI Research,https://perpetualautomata.com/careers,50718260,1796147118,link,
+AREO,"['Ruby', 'Rails']",EU_ONLY,,False,Senior,Backend,SaaS,,50736551,1796247090,email,https://goareo.com/
+FutureSearch,[],GLOBAL,,False,Senior,ML/AI,AI,https://futuresearch.ai/careers/,50734886,1796241071,link,
+via-agentic.io,"['Python', 'TypeScript', 'n8n']",ONSITE,190000.0,False,Senior,Backend,Real Estate Tech,,50740373,1796268664,email,https://via-agentic.io
+Grafana Labs,"['Golang', 'Typescript', 'Kubernetes']",US_ONLY,,False,Senior,Fullstack,SaaS,https://job-boards.greenhouse.io/grafanalabs/jobs/6226999004,50726835,1796202168,link,
+Rangeview,['Linux'],ONSITE,115000.0,False,Junior,DevOps,Manufacturing,https://grnh.se/8z0r0j1g9us,50734621,1796240077,link,
+Relevant Healthcare,"['Rails', 'Typescript', 'Go', 'React', 'GraphQL', 'd3']",US_ONLY,,False,Senior,Fullstack,Healthcare,https://relevant.healthcare/jobs/,50732638,1796233526,link,
+ArtCraft,[],GLOBAL,227500.0,False,Senior,Backend,Tech,,50741134,1796275838,email,https://getartcraft.com
+,"['C#', '.NET', 'LLM API']",GLOBAL,110000.0,False,Senior,Backend,Healthtech,,50725637,1796191211,email,
+Desana,['Python'],UNKNOWN,,False,Mid,Backend,Real Estate Tech,https://desana.notion.site/Intermediate-Software-Developer-Business-Ops-Automation-429db9ccf63f8011b7f0f2ed29aacaee,50726196,1796196193,link,
+Odoo,"['Python', 'JavaScript']",ONSITE,,False,Junior,Backend,SaaS,https://www.odoo.com/r/zbNF,50726907,1796202853,,
+Seeing Systems,"['OCaml', 'Python', 'TypeScript']",ONSITE,,False,Intern,Fullstack,Robotics,https://www.ycombinator.com/companies/seeing-systems/jobs/pBZFivv-software-engineering-intern,50725947,1796193875,link,
+Immersive Gamebox,"['Astro', 'TypeScript', 'GitHub', 'Cloudflare', 'AWS']",UNKNOWN,,False,Mid,Fullstack,Gaming,https://www.immersivegamebox.com,50731465,1796229193,,
+SpruceID,[],GLOBAL,,False,Mid,Other,Identity & Access Management,https://jobs.ashbyhq.com/spruceid,50735422,1796242813,link,
+Marker Learning,"['TypeScript', 'React', 'Next.js']",US_ONLY,200000.0,False,Senior,Fullstack,Healthtech,,50735998,1796244828,email,https://www.markerlearning.com
+Autodesk,[],ONSITE,,False,Senior,Other,Software,https://jobs.autodesk.com/careers/job/1443153857731,50737585,1796251429,link,
+,"['Next.js', 'React', 'TypeScript', 'Mapbox', 'H3', 'tRPC', 'GraphQL', 'Prisma', 'PostgreSQL', 'Python', 'FastAPI', 'Strawberry GraphQL', 'BigQuery', 'Apache Beam', 'Dataflow', 'dbt', 'Airflow', 'Google Workflows', 'Batch', 'SQL']",GLOBAL,,False,Senior,Fullstack,Geospatial SaaS,,50732742,1796233983,email,https://huq.io/
+Silkline,"['TypeScript', 'React', 'Next.js', 'GraphQL', 'Trigger.dev']",ONSITE,200000.0,False,Senior,Fullstack,Aerospace,https://jobs.gem.com/silkline/am9icG9zdDrLwsEQTKKa02Ut_F9kgz,50735983,1796244750,link,
+Prior Labs,"['Python', 'PyTorch', 'TensorFlow', 'GCP', 'Slurm']",ONSITE,,False,Senior,ML/AI,Healthtech,https://jobs.ashbyhq.com/prior-labs,50729361,1796221289,link,
+yeet,[],UNKNOWN,,False,Mid,Other,Tech,https://yeet.cx/careers,50734402,1796239314,link,
+VENNE,"['Python', 'ML/AI']",ONSITE,,False,Senior,Other,Fintech,https://careers.venne.tech/,50734772,1796240641,link,
+Sustaind,[],UNKNOWN,,False,Senior,Product,LegalTech,https://join.com/companies/sustaindde/16980867-senior-product-engineer,50727692,1796209950,link,
+StudyTurtle,[],GLOBAL,,False,Mid,Other,Edutainment,,50729012,1796219482,email,
+Perry Street Software,['Ruby'],GLOBAL,,False,Senior,Backend,Dating / Social,https://www.perrystreet.com/careers,50733390,1796236298,link,
+Virtusan,"['Python', 'FastAPI', 'LangGraph', 'Azure']",EU_ONLY,,False,Senior,ML/AI,Healthtech,,50727185,1796205528,email,
+Trivium China,['AWS'],GLOBAL,,False,Senior,Fullstack,Consulting,,50729251,1796220691,email,
+Baserow,"['Airtable', 'n8n', 'API', 'Database']",EU_ONLY,,False,Mid,Product,SaaS,https://baserow.io/jobs/product-specialist-baserow,50737541,1796251200,link,
+"ClickHouse, Inc.","['ClickHouse', 'Kubernetes', 'Cassandra', 'etcd']",UNKNOWN,,False,Senior,Backend,SaaS,,50733954,1796237806,email,
+,"['TypeScript', 'Python', 'Ruby', 'Go', 'SQL', 'Postgres', 'AWS', 'GCP', 'Kafka', 'Kubernetes', 'React']",US_ONLY,,False,Mid,Backend,AI,,50729097,1796219957,email,
+Ajax,"['React', 'Python']",ONSITE,210000.0,False,Mid,Fullstack,LegalTech,,50729452,1796221768,email,
+Tuneping,[],GLOBAL,,False,Unknown,Other,Musictech,https://tuneping.com,50728622,1796217145,,
+Pulse,[],US_ONLY,,False,Mid,Other,Fintech,,50724841,1796184119,homepage,https://faint-sandal-65qf.here.now/
+Tapelark,[],GLOBAL,,False,Unknown,Other,Software,,50728576,1796216869,email,https://tapelark.com
+,"['Python', 'PyTorch', 'Scikit-learn', 'OpenAI API', 'LlamaIndex', 'LangChain', 'RAG', 'AI agents', 'Qdrant', 'YOLO', 'OpenCV', 'FastAPI', 'PostgreSQL', 'Docker', 'AWS', 'TypeScript', 'React', 'GitHub Actions']",GLOBAL,,False,Mid,ML/AI,Tech,,50762690,1796400447,,
+Intrinio,"['Ruby', '.NET Core', 'Python', 'Vue', 'Postgres', 'Redis', 'Snowflake', 'S3', 'GitHub Actions', 'CircleCI']",US_ONLY,,False,Senior,Fullstack,Fintech,https://intrinio.com,50761026,1796393516,,
+GovStar,"['Python', 'SQL', 'PostgreSQL', 'Git', 'CI/CD', 'Docker', 'Snowflake', 'Databricks', 'AWS', 'Azure', 'Qlik']",US_ONLY,,False,Senior,Data,Government,,50760453,1796390951,email,https://govstar.us
+Enveritas,"['Python', 'PostgreSQL', 'PostGIS', 'Docker', 'AWS', 'Terraform']",GLOBAL,145000.0,False,Mid,Backend,AgriTech,https://enveritas.org/jobs/backend-software-eng/#10d7adef8us,50759755,1796386497,link,
+Axion Lab,[],EU_ONLY,,False,Senior,Fullstack,Sustainability Tech,https://axionlab.notion.site/founding-product-engineer,50757835,1796371621,link,
+CORTEX,"['Distributed Systems', 'AI Infrastructure', 'Model Training', 'Security', 'Maps', 'Graphs', 'Collaborative Documents']",GLOBAL,,False,Staff,Other,Defense Tech,https://www.cortex-labs.ai/careers,50759507,1796384661,link,
+Eureka DevSecOps,[],UNKNOWN,,False,Senior,Other,Security,https://www.eurekadevsecops.com/about/founding-head-of-growth-marketing?utm_source=hackernews&utm_medium=community&utm_campaign=hiring_growth,50758564,1796377034,link,
+Agoda,"['IAM', 'SSO', 'PAM', 'DLP', 'Cloud Security']",ONSITE,,True,Senior,Other,Travel,https://careersatagoda.com/job/8405378-head-of-security-engineering-operations/,50756161,1796355812,link,
+Tilt Rips,[],ONSITE,230000.0,False,Senior,Fullstack,Gaming,,50756745,1796361575,email,https://tiltrips.com
+Nova Credit,"['Node.js', 'React', 'TypeScript', 'Python', 'PostgreSQL', 'AWS']",US_ONLY,,False,Senior,Fullstack,Fintech,https://job-boards.greenhouse.io/novacredit,50753328,1796336573,link,
+Solution Street,"['Java', 'Spring', 'Hibernate', 'Kubernetes', 'Helm', 'C#', '.NET']",US_ONLY,,False,Mid,Fullstack,Consulting,https://solutionstreet.com/join.php,50752398,1796331582,link,
+Somana,"['Security', 'Devices', 'OTA', 'Apps', 'Agent', '3D', 'Robotics', 'Perception', 'RL', 'Manipulation', 'PCB', 'High-speed']",ONSITE,,False,Staff,Other,Robotics,https://jobs.ashbyhq.com/somana.tech,50748914,1796317707,link,
+Zoo,"['C++', 'Rust', 'TypeScript']",US_ONLY,,False,Senior,Fullstack,Hardware,https://zoo.dev/careers,50748231,1796315196,link,
+WorldReplica,"['AWS', 'Terraform', 'Python']",GLOBAL,,False,Senior,Backend,AI,https://www.linkedin.com/jobs/view/4491049806/,50745427,1796304975,link,
+Tandem Health,[],ONSITE,,False,Mid,Other,Healthtech,https://tandemhealth.ai/about/careers,50745014,1796303078,link,
+Watershed,"['Python', 'ML/AI']",ONSITE,,False,Staff,ML/AI,ClimateTech,https://watershed.com/en-GB/careers/04da72b7-staff-software-engineer-ai-product,50744801,1796301901,link,
+,[],UNKNOWN,,False,Unknown,Other,,,50743585,1796293583,none,
+Root Managed Services,[],ONSITE,,False,Senior,Other,Cybersecurity,,50748366,1796315660,email,https://rootmanagedservices.com
+Mokarran Industries,"['Python', 'numpy', 'Gymnasium', 'Stable-Baselines3']",US_ONLY,,False,Mid,ML/AI,Defense,,50753951,1796340210,email,
+SentiLink,"['Python', 'Go', 'Rust', 'Scala', 'PostgreSQL', 'Snowflake', 'Kafka', 'Redis', 'Terraform', 'Kubernetes', 'XGBoost', 'PyTorch']",GLOBAL,,False,Senior,Fullstack,Fintech,https://jobs.ashbyhq.com/sentilink?utm_source=hacker_news,50749969,1796321357,link,
+ARiA,"['Linux', 'HPC', 'Kubernetes', 'RKE2', 'GitLab', 'GPU', 'High-performance storage', 'Networking']",ONSITE,128000.0,False,Senior,DevOps,Scientific Research,,50750609,1796323889,email,https://www.ariacoustics.com
+Fortech,['Python'],UNKNOWN,,False,Senior,Fullstack,Construction Tech,,50756603,1796359980,email,
+UW Medicine IT Services,"['BGP', 'OSPF', 'Firewalls', 'VPN', 'Data Center Switching', 'Load Balancers', 'Palo Alto', 'Check Point', 'Juniper']",US_ONLY,158730.0,False,Senior,Other,Healthcare,https://uw.wd5.myworkdayjobs.com/uwhires/job/seattle-wa/network-engineer-3_req-0000138757-1,50751766,1796328927,,
+Topcalls,[],UNKNOWN,,False,Mid,Other,SaaS,,50748941,1796317779,email,https://www.topcalls.ai
+ChainSecurity,[],UNKNOWN,,True,Intern,Other,Crypto,https://www.chainsecurity.com/jobs/blockchain-security-engineer/,50746669,1796309820,link,
+Taskade,[],GLOBAL,,False,Mid,Other,SaaS,https://www.taskade.com/jobs/ai-forward-deployed-engineer,50746187,1796307994,link,
+FAVSTAR TECH,['ML'],UNKNOWN,,False,Junior,Fullstack,,,50753656,1796338433,email,
+Kadoa,['Python'],GLOBAL,,False,Mid,Backend,Fintech,https://www.kadoa.com/careers/web-scraping-engineer,50744204,1796297861,,
+Evenstamp,"['Rust', 'TypeScript', 'Next.js', 'SQLite', 'eBPF', 'WebGPU', 'WASM', 'Axum']",UNKNOWN,,False,Mid,Backend,Cybersecurity,,50743521,1796293068,email,https://evenstamp.com
+DocsDocs Technologies,"['TypeScript', 'Node.js', 'PostgreSQL']",UNKNOWN,41600.0,False,Mid,Backend,Healthtech,,50769237,1796434614,email,https://docs-docs.com
+Oscilar.com,['Java'],UNKNOWN,,False,Senior,Backend,Fintech,https://jobs.ashbyhq.com/oscilar?utm_source=HackerNews,50763415,1796403256,link,
+LettrLabs,[],ONSITE,,False,Senior,Other,Manufacturing,https://job-boards.greenhouse.io/lettrlabs/jobs/4301732009?gh_src=xlw1ad439us,50769124,1796433418,link,
+Braid Technologies,"['AWS', 'CloudFormation', 'VPC', 'VPN', 'Route 53', 'TLS', 'WAF', 'CloudFront', 'FortiGate', 'Java', 'Spring Boot', 'Python']",US_ONLY,122500.0,False,Senior,DevOps,Fintech,https://wellfound.com/jobs/5192532-devops-engineer,50766939,1796418765,link,
+AI Sound Lab,"['TypeScript', 'Next.js', 'React', 'Cloudflare Workers', 'Hono', 'PostgreSQL', 'RunPod']",UNKNOWN,36000.0,False,Senior,Fullstack,Musictech,,50785111,1796574702,email,
+REX,[],EU_ONLY,,False,Senior,Backend,Fintech,https://www.rex.de/jobs/senior-platform-engineer,50783625,1796563507,link,
+Sovrano AI,[],UNKNOWN,,False,Senior,Other,AI,https://clera-labs.com/projects/coding-expert-ai-trainer,50779278,1796514517,link,
+Akademeia Technologies,"['React', 'TypeScript', 'Supabase', 'Postgres']",GLOBAL,,False,Senior,Fullstack,Nonprofit Tech,,50779805,1796519346,homepage,https://akademeiatech.com
+Veridue,[],ONSITE,,False,Senior,ML/AI,Climate Tech,https://veridue-careers.notion.site/AI-Product-Engineer-M-A-London-hybrid-Climate-Tech-42f64f55eb8580338055e345868b2a5c,50800554,1796676961,,
+Better Stack,"['JavaScript', 'React', 'Node.js']",UNKNOWN,,False,Mid,Fullstack,SaaS,https://betterstack.com/careers/fullstack-engineer,50798280,1796666609,link,
+Coder,[],ONSITE,,False,Unknown,Other,AI,,50798459,1796667452,homepage,https://coder.com/
+LiveKit,"['VoiceAI', 'webRTC']",UNKNOWN,,False,Mid,Backend,SaaS,https://jobs.ashbyhq.com/livekit/63cec43b-4627-4494-b70d-cb7f8041a4b1?utm_source=1bpyr8q375,50798628,1796668215,link,
+Aspire Fiber,[],ONSITE,,False,Mid,Fullstack,Telecom,,50797945,1796664869,email,
+ZYAKU LLC,"['Machine Learning', 'AI', 'Bluetooth', 'Wi-Fi', 'Service Workers', 'Geospatial']",ONSITE,,False,Senior,Other,Media,https://zyaku.com/armenia/careers,50797863,1796664457,link,
+Bitonic,[],ONSITE,,False,Mid,DevOps,Crypto,https://bitonic.homerun.co/sysops-engineer-2/en,50793973,1796643217,link,
+Matcha.fm,[],GLOBAL,,False,Senior,Other,SaaS,https://matcha.fm/apply/fse,50795478,1796652905,link,
+Straitly,[],US_ONLY,,False,Mid,Other,AI/Tech,https://forms.gle/gn5JxUV9o1Y13RhL8,50791313,1796619701,link,
+buzzabout,[],UNKNOWN,,False,Mid,Backend,SaaS,,50797843,1796664352,,
+Memorang,[],ONSITE,,False,Staff,Other,EdTech,,50799046,1796670262,email,
+TransCore,"['C#', '.NET', 'Azure', 'Angular', 'TypeScript', 'Kubernetes', 'Prometheus']",GLOBAL,,False,Mid,Fullstack,Mobility,https://recruiting2.ultipro.com/TRA1034TNSC/JobBoard/0885e26f-46c3-45cc-8f3a-b849c09d3bdd/OpportunityDetail?opportunityId=1b969fe4-4bb5-45ab-9bb7-62a3bee7404b,50813488,1796759079,link,
+DataSF,"['SQL', 'Python', 'Terraform', 'CI/CD', 'dbt', 'Snowflake']",ONSITE,,False,Mid,Data,Public Sector,https://careers.sf.gov/role/?id=3743990017296046,50812696,1796756009,link,
+Acquill,"['Electron', 'Windows Desktop Automation', 'AI']",UNKNOWN,102500.0,False,Senior,Other,Fintech,https://acquill.com/careers/accounting-product-specialist-cpa,50808083,1796737031,link,
+N26,[],GLOBAL,,False,Senior,DevOps,Fintech,https://n26.com/en-eu/careers,50806211,1796723318,link,
+Serendy,"['React Native', 'Expo', 'Supabase', 'Postgres']",UNKNOWN,,False,Senior,Mobile,Consumer App,,50807781,1796735550,email,
+Stride,"['Python', 'Machine Learning']",ONSITE,,False,Lead,ML/AI,Healthtech,https://apply.workable.com/stride-health-1/j/57210414EC,50807923,1796736262,link,
+Order Editing,[],UNKNOWN,,False,Senior,Fullstack,E-commerce SaaS,,50804501,1796706407,,
+Mercurius Advisory Services (Maspartner),"['QuickBooks Online', 'Xero', 'NetSuite']",ONSITE,,False,Mid,Other,Accounting,https://maspartner.com/en-us/careers/,50807236,1796732110,link,
+,"['Python', 'Google Workspace']",ONSITE,,False,Mid,Backend,Fintech,,50802916,1796691488,email,
+Kaveronix,"['React', 'Node.js', 'Python', 'Java', '.NET', 'TypeScript']",US_ONLY,,False,Mid,Fullstack,Tech,,50801938,1796684581,email,
+Coders Collective,"['Python', 'TypeScript', 'React', 'PHP', 'Go', 'AI']",UNKNOWN,,False,Senior,Fullstack,Tech Services,,50802703,1796689960,,
+Sphinx Defense,[],ONSITE,,False,Senior,Backend,Defense Technology,https://grnh.se/z0jox39h8us,50801849,1796683929,link,
+,"['Python', 'TypeScript', 'React', 'Next.js', 'Fastify', 'SQL', 'Stripe', 'GitHub Actions']",UNKNOWN,,False,Senior,Fullstack,Translation/Localization,,50828528,1796849037,email,https://www.naturespen.com
+NetBird,['Go'],EU_ONLY,,False,Senior,Backend,Cybersecurity,https://netbird.io/careers,50827860,1796846018,link,
+Turquoise,"['Vue', 'Django', 'HTMX']",US_ONLY,200000.0,False,Senior,Other,Healthtech,https://jobs.ashbyhq.com/turquoise-health,50823862,1796830434,link,
+Machina,[],GLOBAL,400000.0,False,Senior,Other,AI/Engineering,https://www.machina.how/hiring?utm_source=hackernews&utm_medium=comment&utm_campaign=swe_jan2027&utm_content=50828100,50828100,1796846891,link,
+,"['Odoo', 'Python', 'Playwright', 'n8n', 'Flask', 'PostgreSQL', 'Supabase', 'REST APIs', 'Pandas', 'Excel', 'Linux', 'Google Apps Script', 'TypeScript', 'React']",UNKNOWN,,False,Mid,Backend,Fintech,,50826948,1796842441,none,
+Vasona,"['Python', 'React']",ONSITE,225000.0,False,Senior,Fullstack,SaaS,https://hiringcafe.com/work-here/founding-engineer-product-fullstack,50821599,1796817971,link,
+Defense Technology Institute (ETH Zurich),[],ONSITE,,False,Senior,ML/AI,Defense Technology,,50820279,1796806872,,
+CalibtOS,"['TypeScript', 'React', 'Node.js', 'NestJS', 'PostgreSQL']",UNKNOWN,,False,Mid,Fullstack,Software Consulting,,50824515,1796833135,none,
+TalentGro Global,"['Next.js', 'React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Drizzle', 'Redis', 'AWS', 'Cloudflare', 'Docker', 'GitHub Actions', 'Turborepo', 'Claude Code', 'Anthropic', 'OpenAI APIs']",UNKNOWN,,False,Senior,Fullstack,Edtech,https://talentg.io,50818380,1796790265,,
+Director Of Coders,[],UNKNOWN,,False,Senior,Other,SaaS,,50814157,1796761943,,
+iodyne,[],GLOBAL,195000.0,False,Mid,Backend,Hardware,https://www.linkedin.com/jobs/view/4499095082/,50817850,1796785084,link,
+Navi AI,[],ONSITE,,False,Senior,Backend,Aerospace/Defense,https://jobs.ashbyhq.com/navi,50846955,1796949520,link,
+Multifactor,['TypeScript'],ONSITE,,False,Senior,Fullstack,Cybersecurity,https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure,50844602,1796937319,link,
+,[],GLOBAL,750000.0,False,Junior,Other,Fintech,,50843259,1796931943,email,
+Footprint,"['Rust', 'Python', 'Postgres', 'React', 'Typescript']",ONSITE,170000.0,False,Mid,Fullstack,Fintech,https://jobs.ashbyhq.com/footprint?utm_source=q45WkBQbbg,50842596,1796929515,link,
+Taskdesk,"['TypeScript', 'Node.js', 'React', 'Electron', 'Swift', 'Kotlin', 'Linux']",GLOBAL,87000.0,False,Mid,Fullstack,SaaS,https://taskdesk.dev/careers,50841946,1796926819,link,
+Lucia Protocol,[],GLOBAL,,False,Unknown,Other,SaaS,https://www.indeed.com/job/director-corporate-development-5dcfee6de9d8550b,50837783,1796908434,link,
+Pango.ai,[],ONSITE,,True,Mid,Fullstack,E-commerce,,50836431,1796900238,email,
+Alternative Funding Group (AFG),"['Python', 'JavaScript', 'Supabase', 'Vercel', 'AWS', 'OpenAI', 'Claude']",GLOBAL,140000.0,False,Mid,Backend,Fintech,,50838670,1796912885,email,
+MLT Business Consulting,[],GLOBAL,,False,Unknown,Other,Consulting,https://tally.so/r/Z96aMo,50838749,1796913232,link,
+,"['React Native', 'Expo', 'EAS', 'TypeScript', 'React', 'Next.js', 'Tailwind', 'TanStack Query', 'Zod', 'Supabase', 'PostgreSQL', 'Firebase', 'Socket.IO', 'Paystack', 'Vitest', 'Sentry']",UNKNOWN,,False,Senior,Mobile,Fintech,,50835252,1796891182,email,
+Stealth AI agents startup (Brazil),[],UNKNOWN,,False,Mid,Other,AI,https://muse.ai/s/concurso-agentes-de-ia-pagina-publica-xjh6xixixu1z1xar/0819h2sRW-U6cRBFRhU3uwBobY66XxeuLsNFCFBWK_c,50840520,1796920727,link,
+,"['React Native', 'TypeScript', 'Swift', 'Kotlin', 'TanStack Query', 'Zustand', 'GraphQL', 'SQLite', 'Drizzle', 'EAS', 'Fastlane', 'OpenAI', 'Gemini']",GLOBAL,,False,Senior,Mobile,,,50833268,1796874667,email,
+,[],UNKNOWN,,False,Mid,Other,Logistics,,50861456,1797037419,email,
+,"['React', 'Next.js', 'Vue.js', 'Nuxt.js', 'TypeScript', 'Node.js', 'Tailwind CSS', 'SCSS', 'Redux', 'Zustand', 'Vitest', 'CI/CD']",GLOBAL,,False,Senior,Frontend,Gaming,,50856553,1797011603,,
+Global Development Incubator (GDI),[],GLOBAL,,False,Mid,Other,GovTech,https://jobs.ashbyhq.com/GDI/96aae89c-4214-46e6-b5c5-624ec67fdce2,50858355,1797019002,link,
+,"['Azure', 'SQL Server', 'PostgreSQL', 'Log Analytics (KQL)', 'Application Insights', 'PowerShell', 'Bash', 'Docker', 'Azure DevOps', 'GitHub Actions', 'Linux']",UNKNOWN,,False,Senior,DevOps,SaaS,,50858341,1797018950,,
+Kaida,[],UNKNOWN,,False,Mid,Other,AI,,50850868,1796983167,email,https://kaida.dev/
+,"['TypeScript', 'Cloudflare Workers', 'Postgres', 'Expo', 'React Native', 'Next.js']",ONSITE,,False,Senior,Fullstack,Social Media,,50854406,1797002945,none,
+SumerSports,[],US_ONLY,185000.0,False,Senior,ML/AI,Sportstech,https://sumersports.com/careers/?jobId=65f3a402-7cba-40ac-aa47-d0e1a447fb1f,50848540,1796962865,link,
+,"['SQL', 'Figma', 'Jira']",GLOBAL,,False,Junior,Product,E-commerce,,50848537,1796962841,email,https://joy-thomas-pm-portfolio.lovable.app
+,"['React Native', 'React', 'Node.js']",UNKNOWN,,False,Senior,Fullstack,Fintech,,50849380,1796970474,none,
+,"['React', 'Next.js', 'TypeScript', 'JavaScript', 'Python', 'Flask', 'SQL', 'Cloudflare Workers', 'Cloudflare D1', 'REST APIs']",GLOBAL,,False,Intern,Fullstack,Healthtech,,50865310,1797081087,,
+Stradem,"['TypeScript', 'React', 'Cloudflare Workers', 'Vitest', 'Playwright']",UNKNOWN,,False,Mid,Fullstack,SaaS,,50862074,1797043556,email,https://stradem.com
+Habi Labs,[],US_ONLY,,False,Junior,Other,AI,,50880351,1797191463,homepage,https://habi-labs.com/
+AgentHub,[],US_ONLY,,False,Mid,Other,SaaS,,50868109,1797100378,,
+SpendAi,[],ONSITE,,False,Senior,Other,Fintech,https://spendai.com/jobs/customer-success-lead,50899456,1797295605,link,
+InstaSupply,"['Supabase', 'PostgreSQL', 'Stripe', 'React Native', 'Expo']",UNKNOWN,,False,Senior,Backend,E-commerce,,50899659,1797297166,email,https://instasupply.ca
+MANI,[],GLOBAL,,False,Senior,Other,Manufacturing Automation,https://docs.google.com/forms/d/e/1FAIpQLSdcK767Xm55e59Wm4zb1Ytml56iRJJ4FqTEBVgRKTC5dM9vCA/viewform?usp=publish-editor,50895401,1797276277,link,
+half radiation llc,"['Python', 'TypeScript', 'Next.js', 'PostgreSQL', 'Cloudflare Workers', 'Linux']",GLOBAL,,False,Senior,Other,Fintech,,50893107,1797268157,email,
+Revieve,"['Python', 'Node.js']",GLOBAL,,False,Senior,DevOps,Beautytech,https://www.revieve.com/about/careers,50889573,1797254711,link,
+SalesJack,"['TypeScript', 'React', 'Next.js', 'Node.js', 'PostgreSQL', 'BullMQ']",ONSITE,,False,Senior,Fullstack,SaaS,,50914156,1797389200,,
+New Lantern,"['Google Cloud', 'Kubernetes', 'Terraform', 'Python', 'Django']",ONSITE,220000.0,True,Senior,Backend,Healthtech,https://jobs.ashbyhq.com/newlantern/adce896c-3fbe-4345-875d-ead3b48e6cef,50911461,1797372331,link,
+Starloom AI,"['Go', 'Temporal']",GLOBAL,,False,Senior,Backend,Fintech,,50905278,1797344652,,
+,"['Python', 'SQL']",US_ONLY,120000.0,False,Mid,Fullstack,,,50904562,1797341349,email,
+June,"['Spryker', 'PHP', 'TypeScript', 'React', 'AWS Lambda']",ONSITE,,False,Senior,Fullstack,AgriTech,,50906475,1797350186,email,
+aboutGolf,"['C#', '.NET', 'JavaScript', 'TypeScript', 'Azure', 'Unreal Engine', 'Unity', 'Computer Vision', 'AI']",UNKNOWN,,False,Senior,Fullstack,Sports Tech,https://aboutgolf.jobspage.co/SWhComR2-senior-software-systems-engineer-full-stack,50904448,1797340627,link,
+Exponent,"['Ruby on Rails', 'Hotwire', 'PostgreSQL', 'Sidekiq', 'AWS']",UNKNOWN,182500.0,False,Senior,Fullstack,Fintech,https://exponentfi.com/careers,50922007,1797439074,link,
+Ojin,"['TypeScript', 'Go', 'AWS']",EU_ONLY,,False,Staff,Backend,AI,,50919474,1797428339,homepage,https://ojin.ai
+Osean Labs K.K.,"['Python', 'JavaScript', 'TypeScript', 'Go', 'Rust', 'Java', 'C++']",US_ONLY,,False,Mid,Fullstack,AI/ML,,50916734,1797411262,email,https://oseanlabs.com
