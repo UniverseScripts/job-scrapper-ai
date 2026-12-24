@@ -5,6 +5,8 @@ import os
 import plotly.express as px
 from typing import List, Dict
 
+from links import classify
+
 # Constants
 PROCESSED_DATA_PATH = os.path.join("data", "processed", "jobs.csv")
 
@@ -15,6 +17,12 @@ def load_data() -> pd.DataFrame:
         # But primarily we just return empty
         return pd.DataFrame()
     return pd.read_csv(PROCESSED_DATA_PATH)
+
+def has_direct_link(df: pd.DataFrame) -> pd.Series:
+    """True for rows with a real apply or careers link; a bare homepage doesn't count."""
+    if 'application_url' not in df.columns:
+        return pd.Series(False, index=df.index)
+    return df['application_url'].map(lambda url: isinstance(url, str) and url.startswith("http") and classify(url) != "homepage").astype(bool)
 
 def render_metrics(df: pd.DataFrame):
     """Renders key metrics at the top of the dashboard."""
@@ -117,9 +125,10 @@ def main():
     # Slice for Free Tier
     df_teaser = df.head(50).copy()
     
-    # Mask Application URL in Teaser
+    # Mask Application URL in Teaser. Rows without a link stay empty, so nothing is offered that isn't there.
+    direct_links = has_direct_link(df)
     if 'application_url' in df_teaser.columns:
-        df_teaser['application_url'] = "🔒 Upgrade to Unlock"
+        df_teaser['application_url'] = direct_links.head(50).map({True: "🔒 Upgrade to Unlock", False: None})
     
     st.warning(f"🔒 **Free Tier Preview:** Showing the first {min(50, total_jobs)} of {total_jobs} jobs in the full dataset.")
 
@@ -127,7 +136,7 @@ def main():
     st.sidebar.header("🔓 Unlock Full Access")
     st.sidebar.markdown(f"""
     Get the complete **{total_jobs}-job** dataset with:
-    *   ✅ Direct Application Links
+    *   ✅ Direct Application Links for **{int(direct_links.sum())} of {total_jobs}** jobs
     *   ✅ Full Salary Data
     *   ✅ Daily Updates
     """)
@@ -234,6 +243,8 @@ def main():
         column_config={
             "hn_id": st.column_config.LinkColumn("HN Link", display_text="View on HN"),
             "application_url": st.column_config.TextColumn("Apply (Locked)", help="Upgrade to unlock direct links"), # Changed to TextColumn
+            "apply_method": st.column_config.TextColumn("Apply Via", help="How the post asks you to apply. For email, open the HN post."),
+            "company_url": st.column_config.LinkColumn("Company Site"),
             "salary_year_usd": st.column_config.NumberColumn("Salary (USD)", format="$%d"),
             "experience_level": "Experience",
             "job_role": "Role",
