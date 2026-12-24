@@ -8,6 +8,8 @@ from tenacity import retry, wait_exponential, stop_after_attempt, retry_if_not_e
 from groq import Groq, RateLimitError, NotFoundError, AuthenticationError
 from dotenv import load_dotenv
 
+import links
+
 # Load environment variables
 load_dotenv()
 # Explicitly try loading from current directory if implicit fails
@@ -52,6 +54,9 @@ MAX_ROW_AGE_DAYS = int(os.getenv("JOB_MAX_AGE_DAYS", "62"))
 
 # Posts the model could not turn into a single job, so they are never sent again.
 SKIPPED_PATH = os.path.join("data", "processed", "skipped.csv")
+
+# What HN returns as the text of a post it has removed.
+REMOVED_POST_TEXTS = {"[flagged]", "[dead]", "[deleted]", "[delayed]"}
 
 
 class NotSingleJobError(Exception):
@@ -264,7 +269,10 @@ class JobAnalyzer:
             if data.get("remote_type") != "GLOBAL":
                 if any(x in txt_lower for x in ["asia", "apac", "vietnam", "world", "anywhere"]):
                     data["remote_type"] = "GLOBAL"
-            
+
+            # Apply link: read from the whole post, because the model only sees its first part.
+            data.update(links.resolve(comment.get("text", ""), data.get("application_url")))
+
             return data
         except (RateLimitError, NotFoundError, AuthenticationError, NotSingleJobError):
             # Handled by process_comments(): wait, stop for the day, fail the run, or skip the post.
@@ -414,6 +422,37 @@ def load_jobs(path: str = JOBS_PATH) -> pd.DataFrame:
         return pd.DataFrame()
 
 
+def refresh_links(existing: pd.DataFrame, comments: List[Dict]) -> Tuple[pd.DataFrame, int]:
+    """
+    Re-reads the apply link of rows whose post is in `comments`, without calling the model.
+
+    Returns (dataset, number of rows changed). Rows from other threads, and rows whose post HN has
+    removed, are left as they are.
+    """
+    if existing.empty or "hn_id" not in existing.columns:
+        return existing, 0
+
+    texts = {str(comment.get("id")): comment.get("text", "") for comment in comments}
+    refreshed = existing.copy()
+    for column in ("application_url", "apply_method", "company_url"):
+        if column not in refreshed.columns:
+            refreshed[column] = None
+        refreshed[column] = refreshed[column].astype(object)
+
+    changed = 0
+    for index, hn_id in refreshed["hn_id"].astype(str).items():
+        if not texts.get(hn_id) or texts[hn_id].strip() in REMOVED_POST_TEXTS:
+            continue
+        current = {column: None if pd.isna(refreshed.at[index, column]) else refreshed.at[index, column]
+                   for column in ("application_url", "apply_method", "company_url")}
+        resolved = links.resolve(texts[hn_id], current["application_url"])
+        if resolved != current:
+            for column, value in resolved.items():
+                refreshed.at[index, column] = value
+            changed += 1
+    return refreshed, changed
+
+
 def merge_jobs(existing: pd.DataFrame, new_rows: List[Dict], max_age_days: int = MAX_ROW_AGE_DAYS) -> pd.DataFrame:
     """Adds new rows to the dataset, de-duplicates by hn_id, and drops rows past max_age_days."""
     new_df = pd.DataFrame(new_rows)
@@ -484,6 +523,12 @@ if __name__ == "__main__":
         known_ids = set(existing["hn_id"].astype(str)) if "hn_id" in existing.columns else set()
         print(f"Existing dataset: {len(existing)} jobs.")
 
+        # Saved right away, so rows get their link even when the model adds nothing today.
+        existing, relinked = refresh_links(existing, comments)
+        if relinked:
+            save_jobs(existing, JOBS_PATH)
+        print(f"Apply links re-checked without the model: {relinked} rows updated.")
+
         existing_skipped = load_skipped(SKIPPED_PATH)
         skipped_ids = set(existing_skipped["hn_id"].astype(str)) if "hn_id" in existing_skipped.columns else set()
 
@@ -496,7 +541,7 @@ if __name__ == "__main__":
             save_jobs(merged, JOBS_PATH)
             print(f"Added {len(new_rows)} new jobs; dataset now {len(merged)} jobs (stop: {stop_reason}).")
         else:
-            print(f"No new jobs added; {JOBS_PATH} unchanged (stop: {stop_reason}).")
+            print(f"No new jobs added (stop: {stop_reason}).")
 
         if new_skips:
             save_skipped(existing_skipped, new_skips, SKIPPED_PATH)

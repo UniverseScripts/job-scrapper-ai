@@ -133,3 +133,68 @@ def test_skip_list_round_trip_and_dedupe(tmp_path):
     assert sorted(saved["hn_id"]) == ["1", "2"]
     # The first sighting is kept for a post skipped twice.
     assert int(saved.loc[saved["hn_id"] == "1", "first_seen"].iloc[0]) == 1
+
+
+LATE_LINK_TEXT = (
+    JOB_TEXT + "<p>" + "We build useful software. " * 60
+    + '<p>Apply: <a href="https:&#x2F;&#x2F;jobs.lever.co&#x2F;acme&#x2F;1" rel="nofollow">jobs.lever.co...</a>'
+)
+
+
+def test_new_row_gets_the_link_the_model_could_not_see(fake_client, tmp_path):
+    fake_client(json.dumps({"company": "Acme", "application_url": None}))
+
+    results, _, _, _ = run(tmp_path, [comment(7, LATE_LINK_TEXT)])
+
+    assert results[0]["application_url"] == "https://jobs.lever.co/acme/1"
+    assert results[0]["apply_method"] == "link"
+
+
+def test_refresh_links_fills_old_rows_and_leaves_other_threads_alone(fake_client):
+    completions = fake_client("unused")
+    existing = pd.DataFrame([
+        {"company": "Acme", "application_url": None, "hn_id": "7", "timestamp": 1},
+        {"company": "Older", "application_url": "https://older.com", "hn_id": "3", "timestamp": 1},
+    ])
+
+    refreshed, changed = analyzer.refresh_links(existing, [comment(7, LATE_LINK_TEXT), comment(8)])
+
+    assert changed == 1 and completions.calls == 0
+    assert list(refreshed["hn_id"]) == ["7", "3"]
+    assert refreshed.loc[0, "application_url"] == "https://jobs.lever.co/acme/1"
+    assert refreshed.loc[0, "apply_method"] == "link"
+    assert refreshed.loc[1, "application_url"] == "https://older.com"
+    assert pd.isna(refreshed.loc[1, "apply_method"])
+    assert list(refreshed.columns) == [
+        "company", "application_url", "hn_id", "timestamp", "apply_method", "company_url"
+    ]
+    # The input frame is not modified.
+    assert "apply_method" not in existing.columns
+
+
+def test_refresh_links_is_stable_across_a_csv_round_trip(tmp_path):
+    comments = [comment(7, LATE_LINK_TEXT), comment(8)]
+    existing = pd.DataFrame([{"application_url": None, "hn_id": "7"}, {"application_url": "https://x.com", "hn_id": "8"}])
+    path = str(tmp_path / "jobs.csv")
+
+    refreshed, changed = analyzer.refresh_links(existing, comments)
+    analyzer.save_jobs(refreshed, path)
+    again, changed_again = analyzer.refresh_links(analyzer.load_jobs(path), comments)
+
+    assert changed == 2 and changed_again == 0
+    assert len(again) == 2
+
+
+def test_refresh_links_accepts_an_empty_dataset():
+    refreshed, changed = analyzer.refresh_links(pd.DataFrame(), [comment(7)])
+    assert refreshed.empty and changed == 0
+
+
+@pytest.mark.parametrize("placeholder", ["[flagged]", "[dead]", "[deleted]"])
+def test_refresh_links_keeps_the_row_when_hn_removed_the_post(placeholder):
+    existing = pd.DataFrame([{"application_url": "https://jobs.lever.co/acme/1", "hn_id": "7"}])
+
+    refreshed, changed = analyzer.refresh_links(existing, [comment(7, placeholder)])
+
+    assert changed == 0
+    assert refreshed.loc[0, "application_url"] == "https://jobs.lever.co/acme/1"
